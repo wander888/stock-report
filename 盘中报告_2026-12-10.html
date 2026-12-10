@@ -1,100 +1,166 @@
-<!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8">
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>盘中报告 2026-12-10</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;padding:18px;background:#f5f6f8;color:#1a1a1a;
-font:15px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
-h1{font-size:20px;margin:0 0 4px} h2{font-size:16px;margin:26px 0 10px;
-padding-left:9px;border-left:4px solid #1565c0}
-.hd{background:#fff;border-radius:12px;padding:16px;box-shadow:0 1px 3px #0001}
-.banner{margin-top:10px;padding:10px 12px;border-radius:9px;font-weight:600;
-background:#1565c014;color:#1565c0}
-.grid{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
-.kv{flex:1 1 150px;background:#fafbfc;border:1px solid #eceff1;border-radius:9px;padding:9px 11px}
-.kv b{display:block;font-size:12px;color:#78909c;font-weight:500}
-.kv span{font-size:17px;font-weight:700}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;
-overflow:hidden;box-shadow:0 1px 3px #0001}
-th,td{padding:9px 10px;text-align:left;border-bottom:1px solid #eee;font-size:14px}
-th{background:#eceff1;font-weight:600;color:#37474f}
-.card{background:#fff;border-radius:12px;padding:13px 15px;margin-bottom:10px;
-box-shadow:0 1px 3px #0001}
-.cardhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.rk{display:inline-flex;width:22px;height:22px;border-radius:50%;background:#1565c0;
-color:#fff;align-items:center;justify-content:center;font-size:12px;font-weight:700}
-.code{font-weight:700} .nm{font-weight:600}
-.tag{margin-left:auto;font-size:12px;padding:2px 8px;border-radius:20px;
-background:#1565c018;color:#1565c0;font-weight:600}
-.meta{font-size:13px;color:#607d8b;margin-top:5px}
-.why{font-size:13px;color:#455a64;margin-top:7px;padding-top:7px;border-top:1px dashed #eceff1}
-ul{margin:0;padding-left:20px} li{margin:5px 0}
-.muted{color:#90a4ae;font-size:13px}
-.ok{color:#2e7d32;font-weight:600} .bad{color:#c62828;font-weight:600}
-.foot{margin-top:26px;font-size:12px;color:#90a4ae}
-a{color:#1565c0}
-code{background:#eef1f4;padding:1px 4px;border-radius:3px;font-size:12.5px}
-</style></head><body>
-<div class="hd"><h1>盘中报告 · 2026-12-10</h1>
-<div class="muted">共振龙头 · 题材前排低吸/接力（不打板）｜新口径 · 雪球俗称分组</div>
-<div class="banner">竞价纪律执行有效：1 到价成交（中国长城 · 低开回踩买入区）· 2 未到价放弃（海洋王高开 5.36% 不追）· 无追高坏账</div>
-<div class="grid">
-  <div class="kv"><b>情绪阶段</b><span>退潮（冰点边缘）</span></div>
-  <div class="kv"><b>涨停 / 跌停</b><span>59 / 1</span></div>
-  <div class="kv"><b>1进2 晋级率</b><span>0.042（分位 0.0）</span></div>
-  <div class="kv"><b>最高连板</b><span>4 板（会稽山·黄酒）</span></div>
-  <div class="kv"><b>炸板率</b><span>0.337</span></div>
-  <div class="kv"><b>出手开关</b><span style="font-size:14px">低吸禁 · 接力禁 · cap 0.20</span></div>
-</div></div>
+<meta http-equiv="Cache-Control" content="no-cache,no-store,must-revalidate">
+<title>A股智能研究·盘中作战报告 2026-12-10</title><style>
+:root{
+  --bg:#f6f7fa;--surface:#ffffff;--surface-sunk:#f4f6f9;
+  --tx-1:#101828;--tx-2:#475467;--tx-3:#8a94a6;--tx-4:#c6cdd8;
+  --up:#e0393e;--up-bg:#fdf1f1;--dn:#12a05c;--dn-bg:#eefaf3;--flat:#8a94a6;--flat-bg:#f2f4f7;
+  --brand:#2563eb;--brand-deep:#1d4ed8;--brand-bg:#edf3fe;
+  --warn:#b45309;--warn-bg:#fdf6ec;--risk:#b91c1c;--info:#0e7490;
+  --bd:#eceff4;--bd-strong:#dde2ea;
+  --r-sm:6px;--r-md:10px;--r-lg:14px;--r-xl:20px;
+  --sh-1:0 1px 2px rgba(16,24,40,.04);--sh-2:0 1px 2px rgba(16,24,40,.05);--sh-3:0 8px 24px rgba(16,24,40,.10);
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--pad-page:12px;--pad-card:14px;--gap-sec:10px;
+  --fs-xs:11px;--fs-sm:12px;--fs-md:13px;--fs-base:14px;--fs-lg:15px;--fs-xl:17px;--fs-2xl:20px;--lh:1.5;
+  --ff:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+  --tap:44px;--safe-b:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:hidden;max-width:100%}
+body{background:var(--bg);color:var(--tx-1);font-family:var(--ff);font-size:var(--fs-base);line-height:var(--lh);-webkit-font-smoothing:antialiased;padding-bottom:calc(64px + var(--safe-b))}
+.wrap{max-width:560px;margin:0 auto;padding:0 var(--pad-page)}
+a{color:inherit;text-decoration:none}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum";letter-spacing:-.01em}
+.up{color:var(--up)}.dn{color:var(--dn)}.flat{color:var(--flat)}
+small,sub,.meta{font-size:11px;color:var(--tx-3)}
+h2,h3{margin:0}
+.nav{position:sticky;top:0;z-index:30;background:rgba(246,247,250,.9);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--bd);padding:calc(var(--s2) + env(safe-area-inset-top,0px)) var(--pad-page) var(--s2)}
+.nav-in{max-width:560px;margin:0 auto;display:flex;align-items:center;gap:var(--s2)}
+.nav-tt{flex:1;min-width:0}
+.nav-tt b{display:block;font-size:15px;font-weight:700}
+.nav-tt span{display:block;font-size:var(--fs-xs);color:var(--tx-3)}
+.mbar{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-top:var(--gap-sec);-webkit-overflow-scrolling:touch}
+.mbar::-webkit-scrollbar{display:none}
+.mbar>span{flex:none;font-size:11.5px;font-weight:600;background:var(--surface);border:1px solid var(--bd);border-radius:999px;padding:5px 12px;color:var(--tx-2);box-shadow:var(--sh-1);white-space:nowrap}
+.mbar>span a{color:var(--tx-2)}
+.mbar>span>b{color:var(--tx-1)}
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 85% -10%,rgba(56,130,246,.35) 0%,rgba(56,130,246,0) 55%),linear-gradient(160deg,#0d1526 0%,#12203c 60%,#0f2d3f 100%);border-radius:var(--r-xl);padding:var(--s4);margin-top:var(--gap-sec);color:#fff;box-shadow:var(--sh-3)}
+.hero .h-top{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s2);flex-wrap:wrap;row-gap:6px}
+.hero .h-meta{display:flex;align-items:center;gap:8px;margin-left:auto}
+.hero h1{font-size:var(--fs-xl);font-weight:700;letter-spacing:-.01em;color:#fff}
+.hero .h-date{font-size:var(--fs-xs);color:rgba(255,255,255,.72)}
+.hero .h-lead{margin-top:var(--s2);font-size:13.5px;line-height:1.75;font-weight:500;color:rgba(255,255,255,.94)}
+.hero .h-kpi{display:flex;margin-top:var(--s3);padding-top:var(--s3);border-top:1px solid rgba(255,255,255,.18)}
+.hero .h-kpi>div{flex:1;min-width:0}
+.hero .h-kpi i{display:block;font-style:normal;font-size:10.5px;color:rgba(255,255,255,.72);margin-bottom:3px;white-space:nowrap}
+.hero .h-kpi b{font-size:19px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.hero .h-kpi small{font-size:11px;font-weight:600;margin-left:2px;color:rgba(255,255,255,.75)}
+.sec{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-lg);padding:var(--pad-card);margin-top:var(--gap-sec);box-shadow:var(--sh-2)}
+.sec-t{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s2);margin-bottom:var(--s3)}
+.sec-t h2,.sec-t h3{font-size:15px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:6px}
+.sec-t h2::before,.sec-t h3::before{content:'';width:3px;height:12px;border-radius:2px;background:var(--brand);flex:none}
+.subh{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--tx-2);background:var(--surface-sunk);border-radius:var(--r-sm);padding:5px 10px;margin:8px 0 6px}
+.subh::before{content:'';width:3px;height:11px;border-radius:2px;background:var(--brand);flex:none}
+.odet{font-size:11.5px;color:var(--tx-2);background:var(--surface-sunk);border-radius:var(--r-sm);padding:6px 10px;margin:4px 0 6px;line-height:1.7;word-break:break-word;overflow-wrap:anywhere}
+.sec2{margin-top:var(--gap-sec)}
+.sec2>summary{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-lg);padding:13px var(--pad-card);font-size:14px;font-weight:700;color:var(--tx-1);box-shadow:var(--sh-2);list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;min-height:var(--tap)}
+.sec2>summary::-webkit-details-marker{display:none}
+.sec2>summary::after{content:'';width:7px;height:7px;flex:none;border-right:2px solid var(--tx-3);border-bottom:2px solid var(--tx-3);transform:rotate(-45deg)}
+.sec2[open]>summary::after{transform:rotate(45deg)}
+.sec2[open]>summary{border-radius:var(--r-lg) var(--r-lg) 0 0}
+.sec2>.sec{margin-top:0;border:1px solid var(--bd);border-top:none;border-radius:0 0 var(--r-lg) var(--r-lg);box-shadow:var(--sh-2)}
+.idxbar{display:flex;margin-top:var(--gap-sec);background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-lg);box-shadow:var(--sh-2);overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.idxbar::-webkit-scrollbar{display:none}
+.idx{flex:1 0 25%;min-width:88px;padding:12px 13px 11px;position:relative;display:flex;flex-direction:column;gap:2px}
+.idx+.idx::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:1px;background:var(--bd)}
+.idx::after{content:'';position:absolute;left:10px;right:10px;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--tx-4);opacity:.85}
+.idx.up::after{background:var(--up)} .idx.dn::after{background:var(--dn)} .idx.flat::after{background:var(--tx-4)}
+.idx i{display:block;font-style:normal;font-size:var(--fs-xs);color:var(--tx-3);white-space:nowrap}
+.idx b{display:block;font-size:16px;font-weight:700;margin-top:1px;white-space:nowrap}
+.idx em{font-style:normal;font-size:var(--fs-sm);font-weight:600}
+.gateok{background:var(--dn-bg);border:1px solid #bbf7d0;color:#15803d;border-radius:var(--r-md);padding:7px 11px;margin-top:8px;font-size:11.5px;font-weight:700;line-height:1.6}
+.gatewarn{background:var(--warn-bg);border:1px solid #fcd34d;color:#92400e;border-radius:var(--r-md);padding:7px 11px;margin-top:8px;font-size:11.5px;font-weight:700;line-height:1.6}
+.card-list{display:flex;flex-direction:column;gap:var(--s2);margin-top:6px}
+.sc{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-md);padding:11px 14px 11px}
+.sc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--tx-4)}
+.sc.buy::before{background:var(--up)} .sc.watch::before{background:var(--warn)} .sc.avoid::before{background:var(--tx-4)}
+.sc-h{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.sc-h .nm{font-size:15px;font-weight:700;color:var(--tx-1);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sc-h .code{font-size:10.5px;color:var(--tx-3);font-weight:500;white-space:nowrap}
+.sc-h .sp{flex:1 1 0}
+.sc-h .badge{flex:none}
+.sc-px{display:flex;align-items:baseline;justify-content:flex-end;gap:6px;margin-top:1px}
+.sc-px b{font-size:17px;font-weight:700}
+.sc-px em{font-style:normal;font-size:var(--fs-sm);font-weight:600}
+.sc-meta{font-size:10.5px;color:var(--tx-3);margin-top:2px;display:flex;gap:6px;flex-wrap:wrap}
+.rail{margin-top:12px;padding-top:8px;position:relative}
+.rail .track{position:relative;height:6px;border-radius:3px;background:#e6eaf0}
+.rail .zone{position:absolute;top:0;bottom:0;border-radius:3px;background:linear-gradient(90deg,rgba(37,99,235,.28),rgba(37,99,235,.75));border:1px solid rgba(37,99,235,.4)}
+.rail .cursor{position:absolute;top:-4px;width:2px;height:14px;border-radius:1px;background:var(--up);box-shadow:0 0 0 2.5px rgba(224,57,62,.18);transform:translateX(-1px)}
+.rail .cursor::after{content:'';position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);border:4px solid transparent;border-top-color:var(--up);border-bottom:none}
+.rail .lbls{display:flex;justify-content:space-between;gap:4px;margin-top:7px;font-size:10px;color:var(--tx-3);line-height:1.4}
+.rail .lbls>span{white-space:nowrap}
+.rail .lbls b{display:block;font-size:11px;font-weight:700}
+.rail .lbls .c-dn b{color:var(--dn)} .rail .lbls .c-bz b{color:var(--brand)} .rail .lbls .c-tg b{color:var(--warn)}
+.rail .lbls .c-bz{text-align:center} .rail .lbls .c-tg{text-align:right}
+.sc-foot{display:flex;align-items:center;gap:var(--s2) var(--s3);flex-wrap:wrap;margin-top:10px;padding-top:9px;border-top:1px dashed var(--bd);font-size:var(--fs-xs);color:var(--tx-3)}
+.sc-foot .sp{flex:1}
+.sc-reason{margin-top:var(--s2);font-size:var(--fs-sm);color:var(--tx-2);line-height:1.65;word-break:break-word;overflow-wrap:anywhere}
+.tag{display:inline-flex;align-items:center;gap:2px;font-size:10.5px;font-weight:600;border-radius:999px;padding:2px 6px;background:var(--surface-sunk);color:var(--tx-3);border:1px solid var(--bd);line-height:1.4}
+.tag::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--tx-4);flex:none}
+.tag.up::before{background:var(--up)} .tag.dn::before{background:var(--dn)} .tag.warn::before{background:var(--warn)}
+.tag-red{background:var(--up-bg);color:var(--up);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
+.tag-green{background:var(--dn-bg);color:var(--dn);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
+.tag-amber{background:var(--warn-bg);color:var(--warn);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700;white-space:nowrap}
+.tag-gray{background:var(--flat-bg);color:var(--tx-2);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
+.badge{display:inline-flex;align-items:center;gap:3px;font-size:10.5px;font-weight:600;border-radius:5px;padding:1.5px 6px;white-space:nowrap;line-height:1.5}
+.badge.up{background:var(--up-bg);color:var(--up)} .badge.dn{background:var(--dn-bg);color:var(--dn)}
+.badge.flat{background:var(--flat-bg);color:var(--tx-2)} .badge.brand{background:var(--brand-bg);color:var(--brand)}
+.badge.warn{background:var(--warn-bg);color:var(--warn)} .badge.ghost{background:transparent;color:var(--tx-3);border:1px solid var(--bd-strong)}
+.ssr{display:grid;grid-template-columns:minmax(96px,auto) 1fr;gap:4px 10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--bd)}
+.ssr:last-child{border-bottom:none}
+.ssr .ssn{font-weight:800;color:var(--tx-1);font-size:12.5px;line-height:1.35;word-break:break-word;overflow-wrap:anywhere}
+.ssr .ssn small{font-weight:600;color:var(--tx-3);font-size:10.5px}
+.ssr .ssm{display:flex;align-items:center;gap:8px;min-width:0;font-size:11.5px;line-height:1.6}
+.ssr .ssm b{font-size:12.5px;font-weight:700;white-space:nowrap;min-width:52px;text-align:right}
+.ssr .ssbar{flex:1;height:7px;background:var(--surface-sunk);border-radius:4px;overflow:hidden;min-width:40px}
+.ssr .ssbar i{display:block;height:100%;border-radius:4px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{padding:7px 8px;text-align:left;border-bottom:1px solid var(--bd);vertical-align:top}
+th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11px}
+.dstat{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-lg);padding:9px 13px;margin-top:8px;display:flex;flex-wrap:wrap;gap:5px 14px;font-size:12px;box-shadow:var(--sh-2)}
+.dstat b{font-weight:800;font-size:13px}
+.dstat i{font-style:normal;color:var(--tx-3);font-size:11px;margin-left:2px}
+.disclaimer{font-size:10.5px;color:var(--tx-3);margin-top:12px;line-height:1.7}
+.homebtn{text-decoration:none;background:var(--surface);border:1px solid var(--bd);border-radius:999px;padding:4px 11px;font-size:12px;font-weight:700;color:var(--brand-deep);white-space:nowrap;box-shadow:var(--sh-1)}
+.rules{list-style:none;padding:0;margin:4px 0}
+.rules li{position:relative;padding:4px 0 4px 16px;font-size:12px;color:var(--tx-2);line-height:1.7}
+.rules li::before{content:'';position:relative;left:2px;top:9px;width:6px;height:6px;border-radius:50%;background:var(--brand)}
+</style></head>
+<body id="top"><div class="wrap">
+<div class="hero"><div class="h-top"><h1>盘中实时校验报告</h1><span class="h-meta"><span class="h-date">报告生成 2026-12-10 15:10</span><a href="#top" class="homebtn">首页</a></span></div><p class="h-lead">行情基准 <b>2026-12-10 收盘</b>（hist_kline.db 当日事实回填） · 无实时源：以下为当日收盘快照 · 新口径</p><div class="h-kpi"><div><i>到价成交</i><b class="num">1</b><small>/3 只</small></div><div><i>未到价放弃</i><b class="num">2</b><small>只</small></div><div><i>主线封板</i><b class="num">59</b><small>涨停</small></div></div></div>
+<div class="mbar"><span><a href="盘前报告_2026-12-10.html?v=20261211063000">盘前报告</a></span><span><b>盘中报告（当前）</b></span><span><a href="收盘报告_2026-12-10.html?v=20261211063000">收盘报告</a></span></div>
 
-<h2>一、盘前候选实时检验</h2>
-<table><thead><tr><th>代码</th><th>名称</th><th>昨收</th><th>今开（高开）</th><th>当日最低</th><th>买区</th><th>判定</th></tr></thead><tbody>
-<tr style="background:#e8f5e9"><td><b>000066</b></td><td>中国长城</td><td>14.61</td><td>14.23（−2.60%）</td><td><b>13.86</b></td><td>13.90~14.17</td><td class="ok"><b>到价·成交</b>（低开回踩触及买区；收盘 14.35）</td></tr>
-<tr><td><b>002724</b></td><td>海洋王</td><td>10.44</td><td>11.00（+5.36%）</td><td>10.82</td><td>9.89~10.13</td><td>未到价（竞价走强，按纪律放弃，正确）</td></tr>
-<tr><td><b>002268</b></td><td>电科网安</td><td>22.51</td><td>22.48（−0.13%）</td><td>22.30</td><td>21.03~21.83（仅深水）</td><td>未到价（未破深水，放弃，正确）</td></tr>
-</tbody></table>
-<p class="muted">行情来源：hist_kline.db kline_day_2026（当日收盘事实回填）；执行口径 = A 低吸档「竞价 ≤+2% 且回踩触及买区不破昨低」。</p>
+<section class="sec">
+<div class="sec-t"><h3>盘中速览</h3></div>
+<div class="odet"><b>执行纪律</b>：<b>有效</b> · 高开走强的不追（海洋王 +5.36% 未到价即放弃）、低开回踩才接（中国长城 −2.60% 触及买区）——<b>无追高坏账</b></div>
+<div class="odet"><b>题材层面</b>：真实结构 = 黄酒（会稽山 4 板）+ 乳业 + 冰雪文旅（峨眉山A 2板）+ AI应用，<b>各自独立、无共振主线</b>；初版"光通信梯队完整首选"当日经多渠道逐票校验证伪，作废</div>
+<div class="odet"><b>情绪层面</b>：涨停 59 但 1进2 仅 <b>4.21%</b>（分位 0.0）、断板率 88% → 退潮延续，盘中不新开任何仓位</div>
+</section>
 
-<h2>二、竞价/开盘验证分箱（系统口径）</h2>
-<table><thead><tr><th>代码</th><th>开盘涨幅</th><th>分箱</th><th>系统判定</th><th>执行</th></tr></thead><tbody>
-<tr><td>000066 中国长城</td><td>−2.60%</td><td>低开</td><td class="bad">溢价失败·弃（仅作情绪参考）</td><td class="ok">按低吸体系回踩成交（价位纪律为准）</td></tr>
-<tr><td>002724 海洋王</td><td>+5.36%</td><td>≈6%</td><td class="bad">鸡肋·弃</td><td>未到价，放弃 — 一致</td></tr>
-<tr><td>002268 电科网安</td><td>−0.13%</td><td>0~3%</td><td>弱·需量能确认</td><td>未到深水买区，继续等 — 一致</td></tr>
-</tbody></table>
-<p><b>口径冲突说明</b>：竞价分箱判「低开=溢价失败·弃」，但低吸体系以「回踩到买区」为成交条件而非竞价高低——
-两者口径不同，<b>以价位纪律（买区成交）为准</b>，分箱只作情绪参考。</p>
+<details class="sec2" open><summary>块A · 盘前候选实时检验（1 到价 / 2 未到价）</summary>
+<div class="sec">
+<div class="card-list"><div class="sc buy"><div class="sc-h"><span class="nm">1. 中国长城</span><span class="code">000066</span><span class="badge up">到价·成交</span></div><div class="sc-px"><b class="up">14.35</b><em class="dn">-1.78%</em></div><div class="sc-meta">昨收 14.61<small class="meta"> · 今开 14.23（−2.60%） · 最低 <b>13.86</b></small></div><div class="rail"><div class="track"><div class="cursor" style="left:82.0%"></div><div class="zone" style="left:63.4%;width:13.6%"></div></div><div class="lbls"><span class="c-dn"><small>买区下沿</small><b>13.90</b></span><span class="c-bz"><small>买区</small><b>13.90~14.17</b></span><span class="c-tg"><small>收盘</small><b>14.35</b></span></div></div><div class="sc-foot"><span>买区成交 · 收盘 <b>高于买区上沿</b></span><span class="sp"></span><span>触发 <b>低开回踩</b></span></div><div class="sc-reason"><b>为什么成交：</b>竞价 −2.60% 满足 A 档「竞价 ≤+2%」，开盘 30 分钟内回踩触及买区且不破昨低 → 挂单成交。收盘 14.35 高于买区上沿，符合"低开接、修复卖"剧本。</div></div><div class="sc watch"><div class="sc-h"><span class="nm">2. 海洋王</span><span class="code">002724</span><span class="badge warn">未到价·放弃</span></div><div class="sc-px"><b class="up">11.15</b><em class="up">+6.80%</em></div><div class="sc-meta">昨收 10.44<small class="meta"> · 今开 11.00（+5.36%） · 最低 10.82</small></div><div class="rail"><div class="track"><div class="cursor" style="left:89.7%"></div><div class="zone" style="left:58.0%;width:14.9%"></div></div><div class="lbls"><span class="c-dn"><small>买区下沿</small><b>9.89</b></span><span class="c-bz"><small>买区</small><b>9.89~10.13</b></span><span class="c-tg"><small>收盘</small><b>11.15</b></span></div></div><div class="sc-foot"><span>全天最低 10.82 未及买区上沿 10.13</span><span class="sp"></span><span>判定 <b>不追高，正确</b></span></div><div class="sc-reason"><b>为什么放弃：</b>竞价 +5.36% 高开走强（竞价分箱「≈6% 鸡肋·弃」），盘中最低 10.82 亦未回踩到买区——按纪律不追，放弃正确。</div></div><div class="sc watch"><div class="sc-h"><span class="nm">3. 电科网安</span><span class="code">002268</span><span class="badge warn">未到价·放弃</span></div><div class="sc-px"><b class="up">23.40</b><em class="up">+3.96%</em></div><div class="sc-meta">昨收 22.51<small class="meta"> · 今开 22.48（−0.13%） · 最低 22.30</small></div><div class="rail"><div class="track"><div class="cursor" style="left:87.5%"></div><div class="zone" style="left:56.3%;width:13.3%"></div></div><div class="lbls"><span class="c-dn"><small>买区下沿</small><b>21.03</b></span><span class="c-bz"><small>买区</small><b>21.03~21.83</b></span><span class="c-tg"><small>收盘</small><b>23.40</b></span></div></div><div class="sc-foot"><span>未破深水买区</span><span class="sp"></span><span>判定 <b>继续等，正确</b></span></div><div class="sc-reason"><b>为什么放弃：</b>仅深水接的指令票全天最低 22.30 未触及深水买区——不满足"仅深水接"条件，继续等。收盘 23.40 收红（+3.96%）但未封板（涨停价 24.76），若明日回封则按预案离场纪律处理。</div></div></div>
+<div class="odet" style="margin-top:8px"><b>口径说明</b>：竞价分箱判「低开=溢价失败·弃」，但低吸体系以「回踩到买区」为成交条件而非竞价高低——两者口径不同，<b>以价位纪律（买区成交）为准</b>，分箱只作情绪参考。</div>
+</div></details>
 
-<h2>三、核心股实时（重点观察个股）</h2>
-<div class="card">
-  <div class="cardhead"><span class="rk">1</span>
-    <span class="code">601579</span><span class="nm">会稽山</span>
-    <span class="tag">黄酒 · 4板</span></div>
-  <div class="meta">业绩+产品升级催化 · 成交 23.04 亿 · 认可度 0.80</div>
-  <div class="why">全场最强个股，但<b>独苗结构</b>（同线无跟涨）——个股逻辑非板块共振；若 5 板且黄酒板块跟涨才升级为板块机会。</div>
-</div>
-<div class="card">
-  <div class="cardhead"><span class="rk">2</span>
-    <span class="code">000888</span><span class="nm">峨眉山A</span>
-    <span class="tag">冰雪文旅 · 2板</span></div>
-  <div class="meta">冰雪温泉季真实催化 · 成交 6.20 亿 · 龙虎榜净买 1.46 亿</div>
-  <div class="why">剔除西安饮食（重组逻辑）后的真实文旅龙头；若 3 板带动西藏旅游跟涨则升级。</div>
-</div>
-<div class="card">
-  <div class="cardhead"><span class="rk">3</span>
-    <span class="code">603360</span><span class="nm">百傲化学</span>
-    <span class="tag">国产芯片 · 3板</span></div>
-  <div class="meta">线内 front 第一 · 成交 10.17 亿</div>
-  <div class="why">12-10 芯片线唯一高度提供者；断层未修复（3→0→3），只观察不预判。</div>
-</div>
-<p class="muted">盘中暴露的归属勘误：初版把快克智能（实为先进封装）、宏柏新材（实为硅基材料）、望变电气（实为重卡超充）挂进光通信线——<b>「光通信梯队完整首选」当场作废</b>，详见收盘报告 §勘误。</p>
+<details class="sec2" open><summary>块B · 核心股实时（重点观察个股）</summary>
+<div class="sec">
+<div class="card-list"><div class="sc buy"><div class="sc-h"><span class="nm">会稽山</span><span class="code">601579</span><span class="badge brand">黄酒·4板</span></div><div class="sc-px"><b class="up">23.04</b><em class="up">+10.00%</em></div><div class="sc-meta">成交 23.04 亿 · 认可度 0.80<small class="meta"> · 业绩+产品升级</small></div><div class="sc-reason"><b>全场最强个股</b>，但<b>独苗结构</b>（同线无跟涨）——个股逻辑非板块共振；若 5 板且黄酒板块跟涨才升级为板块机会。</div></div><div class="sc buy"><div class="sc-h"><span class="nm">峨眉山A</span><span class="code">000888</span><span class="badge brand">冰雪文旅·2板</span></div><div class="sc-px"><b class="up">6.20</b><em class="up">+10.00%</em></div><div class="sc-meta">成交 6.20 亿 · 龙虎榜净买 1.46 亿<small class="meta"> · 冰雪温泉季真实催化</small></div><div class="sc-reason">剔除西安饮食（重组逻辑）后的<b>真实文旅龙头</b>；若 3 板带动西藏旅游跟涨则升级。</div></div><div class="sc buy"><div class="sc-h"><span class="nm">百傲化学</span><span class="code">603360</span><span class="badge brand">国产芯片·3板</span></div><div class="sc-px"><b class="up">10.17</b><em class="up">+10.00%</em></div><div class="sc-meta">线内 front 第一<small class="meta"> · 断层未修复（3→0→3）</small></div><div class="sc-reason">12-10 芯片线唯一高度提供者；断层未修复，只观察不预判。</div></div><div class="sc avoid"><div class="sc-h"><span class="nm">西安饮食</span><span class="code">000721</span><span class="badge dn">实为资产重组·勘误</span></div><div class="sc-px"><b class="up">5.51</b><em class="up">+10.00%</em></div><div class="sc-meta">4 板<small class="meta"> · 芝麻AI：资产剥离+减亏增效+老字号重组</small></div><div class="sc-reason"><b>4 板是重组逻辑，不是旅游行情</b>——归属已修正剔除，不参与旅游线判定。</div></div><div class="sc avoid"><div class="sc-h"><span class="nm">华东重机</span><span class="code">002685</span><span class="badge dn">算力·勘误</span></div><div class="sc-px"><b class="up">8.33</b><em class="up">+10.00%</em></div><div class="sc-meta">首板成交线内第一<small class="meta"> · 勘误：原挂国产芯片</small></div><div class="sc-reason"><b>算力独立逻辑</b>（双主业芯片设计独自涨停），与芯片板块非共振——已修正归属。</div></div></div>
+<div class="odet" style="margin-top:8px"><b>归属勘误（多渠道逐票校验）</b>：快克智能=先进封装、宏柏新材=硅基材料、望变电气=重卡超充（原被共现法挂进光通信线）；诚邦=半导体存储。<b>「光通信线」不存在板块共振，作废</b>。5 条归属修正已落库（stock_line_override，可回滚）。</div>
+</div></details>
 
-<h2>盘中结论</h2>
-<ul>
+<details class="sec2" open><summary>块C · 盘中结论</summary>
+<div class="sec">
+<ul class="rules">
 <li><b>执行层面</b>：买区纪律运行正常（1 成交 / 2 放弃，无追高坏账）；</li>
 <li><b>题材层面</b>：真实结构 = 黄酒 + 乳业 + 冰雪文旅 + AI应用，各自独立、无共振主线；</li>
-<li><b>情绪层面</b>：涨停 59 但 1进2 仅 4.2%、断板率 88% → 退潮延续，盘中不新开任何仓位。</li>
+<li><b>情绪层面</b>：涨停 59 但 1进2 仅 4.2%、断板率 88% → 退潮延续，<b>盘中不新开任何仓位</b>；</li>
+<li><b>机制层面</b>：共现法把"同日涨停但逻辑无关"的票挂进同一条线 → 家数虚高→假梯队→假主线三级失真；修复方向：归属当日真实催化校验（知识库 §14.2.1/§15.4 已登记）。</li>
 </ul>
+</div></details>
 
-<div class="foot">产物由 script 生成 · 数据日期 2026-12-10 · 参数见 params.json · 三形态：<a href="盘前报告_2026-12-10.html">盘前</a> ｜ <a href="盘中报告_2026-12-10.html">盘中</a> ｜ <a href="收盘报告_2026-12-10.html">收盘</a></div>
-</body></html>
+<p class="disclaimer">免责声明：本报告由确定性研究程序生成，仅供学习与研究参考，不构成投资建议。股市有风险，投资需谨慎。行情来自 hist_kline.db 当日事实，非实时分时。</p>
+</div></body></html>
