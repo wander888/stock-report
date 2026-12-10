@@ -1,11 +1,13 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>收盘报告 10</title><style>body{margin:0;padding:20px 16px 60px;background:#f5f6f8;color:#1a1a1a;font:15px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;max-width:900px;margin:0 auto}h1{font-size:21px;margin:0 0 14px}h2{font-size:17px;margin:28px 0 10px;padding-left:9px;border-left:4px solid #1565c0}h3{font-size:15px;margin:18px 0 8px;color:#1565c0}table{border-collapse:collapse;width:100%;margin:10px 0;background:#fff;font-size:13.5px;box-shadow:0 1px 3px #0001}th,td{border:1px solid #e3e6ea;padding:6px 8px;text-align:left}th{background:#eef3fa;font-weight:600}tr:nth-child(even) td{background:#fafbfc}p{margin:8px 0}ul{margin:8px 0 8px 18px}code{background:#eef1f4;padding:1px 4px;border-radius:3px;font-size:13px}hr{border:none;border-top:1px solid #dcdfe3;margin:22px 0}a{color:#1565c0}</style></head><body><h1>收盘报告 · 2026-12-10（新口径 · 雪球俗称分组）</h1>
-<p>口径：题材 = 雪球俗称组（教师线名），一票多线+权重（主 1.0 / 次 0.5 / 更弱 0.3）；<br/>家数只数主归属（<code>theme.member_w_min=1.0</code>），活跃题材数按 <code>theme.group_seal_min=1</code>。<br/>数据源：<code>database/{market.db, stockresearch.db, hist_kline.db}</code>。<br/>系统产物对照：<code>pick --date 2026-12-10</code> → <b>rows=0</b>（<code>strategy_short</code> 无 12-10 分区，退潮闸全关）。<br/>暗盘资金：<code>data/golden/xq_theme_20261210.json</code> 未录入（用户未发截图），<b>暗盘打分项整项跳过</b>。</p>
+<p>口径：题材 = 雪球俗称组（教师线名），一票多线+权重（主 1.0 / 次 0.5 / 更弱 0.3）；<br/>家数只数主归属（<code>theme.member_w_min=1.0</code>），活跃题材数按 <code>theme.group_seal_min=1</code>。<br/>数据源：<code>database/{market.db, stockresearch.db, hist_kline.db}</code>。<br/><b>⚠ 重要勘误（2026-12-10 20:20）</b>：本报告初版对 4 条热门线的归属采用系统共现法，事后经多渠道<br/>（芝麻AI涨停分析/连板网/同花顺/经济观察网）逐只校验，发现<b>光通信 6 封中 3 只抽查全部证伪</b><br/>（快克智能=先进封装、宏柏新材=硅基材料、望变电气=重卡超充）、旅游线西安饮食实为资产重组、<br/>国产芯片含算力/存储两个独立逻辑。<b>&quot;光通信梯队完整&quot;结论作废</b>，本版已修正。<br/>系统产物对照：<code>pick --date 2026-12-10</code> → <b>rows=0</b>（<code>strategy_short</code> 无 12-10 分区，退潮闸全关）。<br/>暗盘资金：<code>data/golden/xq_theme_20261210.json</code> 未录入（用户未发截图），<b>暗盘打分项整项跳过</b>。</p>
 <hr/>
 <h2>一、一句话结论</h2>
 <p><b>连续第二日退潮，且比 12-09 更冷：温度从 52 掉到 35，1进2 仅 4.2%（分位 0.0），断板率 88%。</b></p>
 <p>该不该出手：<b>不该</b>（<code>allow_dip=0 / allow_relay=0 / cap=0.20</code>，情绪闸全关）。</p>
-<p>但与 12-09 不同的是：<b>今天有 4 条线过家数闸</b>（国产芯片/大消费/旅游/光通信，各 5~6 家封板），</p>
-<p>且<b>光通信是唯一梯队完整（ladder_ok=1）的线</b>——如果明天情绪修复，光通信是首选观察方向。</p>
+<p><b>勘误后修正主线判断</b>：初版报告说&quot;光通信是唯一梯队完整的线&quot;——<b>错误</b>。经多渠道逐只校验，</p>
+<p>&quot;光通信线&quot;6 封中抽查 3 只全部证伪（快克智能=先进封装、宏柏新材=硅基材料、望变电气=重卡超充），</p>
+<p>该线<b>不存在光通信共振</b>。12-10 真实结构是：**黄酒（会稽山 4 板）+ 乳业（一鸣食品）+ 冰雪文旅（峨眉山A 2板）</p>
+<p>+ 半导体存储/算力（诚邦/华东重机）各自独立**，没有一条线形成真正的板块共振。主线判定降级为&quot;无确认主线&quot;，只观察不预判。</p>
 <hr/>
 <h2>二、情绪事实（全部可复核）</h2>
 <table><thead><tr><th>指标</th><th>数值</th><th>口径/来源</th></tr></thead><tbody><tr><td>涨停家数</td><td><b>59</b>（触板 89，炸板 30）</td><td><code>market.limit_stock_day</code> sealed=1；炸板率 30/89=33.7%</td></tr><tr><td>连板家数（≥2板）</td><td><b>13</b></td><td>ladder_json</td></tr><tr><td>首板家数</td><td><b>46</b></td><td>ladder_json</td></tr><tr><td>最高连板</td><td><b>4 板</b>（601579 会稽山、000721 西安饮食）</td><td>limit_stock_day.streak</td></tr><tr><td>连板梯队</td><td><code>{1板:46, 2板:7, 3板:4, 4板:2}</code>，断层 0</td><td>pyramid_ok=1</td></tr><tr><td>跌停家数</td><td><b>1</b>（001255 博菲电气）</td><td>direction=&#x27;down&#x27; sealed=1</td></tr><tr><td>1进2 晋级率</td><td><b>4.21%</b>（分位 0.0）</td><td>promo_1to2 = 4/95</td></tr><tr><td>2进3 晋级率</td><td><b>22.22%</b></td><td>promo_2to3 = 2/9</td></tr><tr><td>断板率</td><td><b>87.96%</b></td><td>break_rate（连续 2 日口径）</td></tr><tr><td>温度分 T</td><td><b>35.2</b>（近 73 日分位 ~0.15）</td><td>temp</td></tr><tr><td>温度 EMA5</td><td><b>50.28</b></td><td>temp_ema</td></tr><tr><td>情绪阶段</td><td><b>retreat（退潮）</b></td><td>stage_reason：「1进2=0.042(分位0.0)」</td></tr><tr><td>情绪开关</td><td><b>allow_dip=0, allow_relay=0, cap=0.20</b></td><td>emotion_day</td></tr><tr><td>核按钮家数</td><td><b>0</b></td><td>n_nuclear</td></tr></tbody></table>
@@ -13,20 +15,22 @@
 <p><b>与 12-09 对比</b>：涨停 53→59（略增），但最高板 5→4（降）、1进2 10.5%→4.2%（腰斩）、温度 52→35（暴跌）→ <b>量增质降，赚钱效应加速恶化</b>。</p>
 <hr/>
 <h2>三、题材组复盘表（16 组，按封板家数 → 最高板降序）</h2>
-<table><thead><tr><th>#</th><th>组名（雪球俗称）</th><th>封板家数</th><th>最高板</th><th>2板数</th><th>梯队</th><th>主线候选</th></tr></thead><tbody><tr><td>1</td><td><b>国产芯片</b></td><td><b>6</b></td><td>3</td><td>0</td><td>{1:3, 3:3}</td><td>✅ 过闸（家数够，有高度，但断层）</td></tr><tr><td>2</td><td><b>光通信</b></td><td><b>6</b></td><td>2</td><td>2</td><td>{1:4, 2:2}</td><td>✅ 过闸（<b>唯一梯队完整</b>）</td></tr><tr><td>3</td><td><b>大消费</b></td><td><b>5</b></td><td>4</td><td>0</td><td>{1:4, 4:1}</td><td>✅ 过闸（高度最高，但断层）</td></tr><tr><td>4</td><td><b>旅游</b></td><td><b>5</b></td><td>4</td><td>2</td><td>{1:2, 2:2, 4:1}</td><td>✅ 过闸（有高度有 2 板，缺 3 板）</td></tr><tr><td>5</td><td>AI大模型/智能体</td><td>7</td><td>3</td><td>—</td><td>—</td><td>✗ 未进热门线（is_hot=0）</td></tr><tr><td>6</td><td>机器人</td><td>4</td><td>2</td><td>—</td><td>—</td><td>✗ 封板不够（从 12-09 的 12 家骤降）</td></tr><tr><td>7</td><td>后量子密码</td><td>4</td><td>2</td><td>—</td><td>—</td><td>✗ 封板不够（从 12-09 的 11 家骤降）</td></tr><tr><td>8</td><td>云计算数据中心</td><td>3</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>9</td><td>大农业</td><td>4</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>10</td><td>飞行汽车/eVTOL</td><td>2</td><td>2</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>11</td><td>医药</td><td>1</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>12</td><td>福建自贸/海西概念</td><td>3</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>13</td><td>智能电网</td><td>1</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>14</td><td>光刻机(胶)</td><td>3</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>15</td><td>核聚变</td><td>0</td><td>0</td><td>—</td><td>—</td><td>✗（组不活跃）</td></tr><tr><td>16</td><td>其他</td><td>0</td><td>0</td><td>—</td><td>—</td><td>✗（组不活跃）</td></tr></tbody></table>
+<table><thead><tr><th>#</th><th>组名（雪球俗称）</th><th>封板家数</th><th>最高板</th><th>2板数</th><th>梯队</th><th>主线候选</th></tr></thead><tbody><tr><td>1</td><td><b>国产芯片</b></td><td><b>6</b></td><td>3</td><td>0</td><td>{1:3, 3:3}</td><td>⚠️ <b>勘误</b>：成员含独立逻辑票——华东重机=算力、诚邦=半导体存储（均非跟芯片板块共振），真共振仅百傲化学等，家数虚高</td></tr><tr><td>2</td><td>~~光通信~~</td><td>~~6~~</td><td>~~2~~</td><td>~~2~~</td><td>~~{1:4, 2:2}~~</td><td>❌ <b>已证伪</b>：抽查 3 只全错（快克智能=先进封装、宏柏新材=硅基材料、望变电气=重卡超充），该线不存在光通信共振</td></tr><tr><td>3</td><td><b>大消费</b></td><td><b>5</b></td><td>4</td><td>0</td><td>{1:4, 4:1}</td><td>⚠️ <b>部分真实</b>：会稽山=黄酒✓、一鸣食品=乳业✓（12-10 乳业板块走强实锤），但它们是<b>两个独立子板块</b>凑数，非单一板块共振</td></tr><tr><td>4</td><td><b>旅游</b></td><td><b>5</b></td><td>4</td><td>2</td><td>{1:2, 2:2, 4:1}</td><td>⚠️ <b>部分真实</b>：峨眉山A=冰雪文旅✓（冰雪温泉季，2连板带动板块）；但<b>西安饮食实为资产重组</b>（卖子公司回笼资金），非旅游行情</td></tr><tr><td>5</td><td>AI大模型/智能体</td><td>7</td><td>3</td><td>—</td><td>—</td><td>✗ 未进热门线（is_hot=0）</td></tr><tr><td>6</td><td>机器人</td><td>4</td><td>2</td><td>—</td><td>—</td><td>✗ 封板不够（从 12-09 的 12 家骤降）</td></tr><tr><td>7</td><td>后量子密码</td><td>4</td><td>2</td><td>—</td><td>—</td><td>✗ 封板不够（从 12-09 的 11 家骤降）</td></tr><tr><td>8</td><td>云计算数据中心</td><td>3</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>9</td><td>大农业</td><td>4</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>10</td><td>飞行汽车/eVTOL</td><td>2</td><td>2</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>11</td><td>医药</td><td>1</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>12</td><td>福建自贸/海西概念</td><td>3</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>13</td><td>智能电网</td><td>1</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>14</td><td>光刻机(胶)</td><td>3</td><td>1</td><td>—</td><td>—</td><td>✗</td></tr><tr><td>15</td><td>核聚变</td><td>0</td><td>0</td><td>—</td><td>—</td><td>✗（组不活跃）</td></tr><tr><td>16</td><td>其他</td><td>0</td><td>0</td><td>—</td><td>—</td><td>✗（组不活跃）</td></tr></tbody></table>
 <p><b>活跃题材数</b>（<code>market.theme_breadth_day</code>）：<code>n_group=16 / n_group_active=14 / n_line_active=14 / n_active_theme=28 / n_hot=4</code>。</p>
 <p><b>关键变化</b>：12-09 的三条主线（后量子密码 11 家、机器人 12 家、国产芯片 6 家）今天<b>只有国产芯片还在</b>（6 家），</p>
 <p>后量子密码从 11→4、机器人从 12→4，<b>主线切换剧烈</b>。新出线：<b>大消费 5 家/4 板</b>（会稽山）、<b>旅游 5 家/4 板</b>（西安饮食）。</p>
 <hr/>
-<h2>四、主线判定：各自凭什么算主线</h2>
-<table><thead><tr><th>主线</th><th>封板</th><th>最高板</th><th>梯队</th><th>结构判断</th></tr></thead><tbody><tr><td>国产芯片</td><td>6</td><td>3</td><td>3→0→3</td><td><b>断层</b>：1 板 3 只直接跳 3 板，无 2 板接力</td></tr><tr><td>光通信</td><td>6</td><td>2</td><td>4→2</td><td><b>唯一梯队完整</b>（ladder_ok=1）：1→2 递增，接力最顺</td></tr><tr><td>大消费</td><td>5</td><td>4</td><td>4→0→0→1</td><td><b>断层</b>：4 板独苗（会稽山），4 只首板无中继</td></tr><tr><td>旅游</td><td>5</td><td>4</td><td>2→2→0→1</td><td><b>半梯队</b>：有 2 板有 4 板，缺 3 板</td></tr></tbody></table>
-<p><b>判定依据（逐项）</b>：</p>
-<p>1. <b>家数闸</b>（≥5 家封板）：四条都过（6/6/5/5）。</p>
-<p>2. <b>高度</b>：大消费和旅游都到 4 板（会稽山/西安饮食），国产芯片 3 板，光通信仅 2 板。</p>
-<p>3. <b>梯队递增</b>：<b>只有光通信 ladder_ok=1</b>（1→2 递减递增）；其余三条都有断层。</p>
-<p>4. <b>主线集中度</b> = (6+6+5+5)/59 = <b>44.1%</b> → 落在「40~60% 一般」档，四条线分钱。</p>
-<p>5. <b>结构质量排序</b>：光通信（梯队完整）&gt; 旅游（半梯队）&gt; 国产芯片（断层但有高度）&gt; 大消费（独苗结构）。</p>
-<p><b>注意</b>：今日 4 条线均为「emerging」启动阶段（昨 0 封→今多封），说明资金在试新方向，<br/>但 1进2=4.2% 意味着<b>次新股接力几乎全军覆没</b>——启动线的持续性存疑。</p>
+<h2>四、主线判定（勘误后：<b>无确认主线</b>）</h2>
+<p><b>勘误结论</b>：初版判定的 4 条&quot;主线&quot;经多渠道逐只校验后，<b>没有一条是真正的板块共振</b>：</p>
+<table><thead><tr><th>初版主线</th><th>勘误结果</th><th>真实结构</th></tr></thead><tbody><tr><td>国产芯片 6 封</td><td>⚠️ 家数虚高</td><td>华东重机=算力（双主业芯片设计，独自涨停）、诚邦=半导体存储（定增催化），<b>两个独立逻辑</b>，真跟芯片共振的只有百傲化学等少数</td></tr><tr><td>光通信 6 封</td><td>❌ <b>证伪</b></td><td>抽查 3 只全错（快克智能=先进封装、宏柏新材=硅基材料、望变电气=重卡超充），<b>不存在光通信板块行情</b></td></tr><tr><td>大消费 5 封</td><td>⚠️ 子板块凑数</td><td>会稽山=黄酒（业绩+产品升级）、一鸣食品=乳业（12-10 乳业板块走强实锤）——<b>两个独立子板块</b>，非&quot;大消费&quot;单一行情</td></tr><tr><td>旅游 5 封</td><td>⚠️ 一只伪归属</td><td>峨眉山A=冰雪文旅（冰雪温泉季催化真实✓）、西安饮食=资产重组（卖子公司回笼资金，<b>非旅游行情</b>）</td></tr></tbody></table>
+<p><b>判定依据（勘误后）</b>：</p>
+<p>1. <b>家数闸失效的根因</b>：<code>theme_line_member</code> 静态池把共现/F10 模糊的票挂进线里（快克智能挂&quot;光通信&quot;靠 F10 模糊匹配），</p>
+<p>导致&quot;封板家数&quot;系统性虚高——<b>家数闸必须先用真实催化校验成员归属，再数家数</b>。</p>
+<p>2. <b>梯队递增同样不可信</b>：光通信 ladder_ok=1 是<b>假梯队</b>（成员本就不属于该板块）。</p>
+<p>3. <b>主线集中度 44.1% 是虚数</b>：剔除伪归属后，真实共振的家数远低于此。</p>
+<p>4. <b>今日真实结构</b>：黄酒（会稽山 4 板/23 亿成交）、乳业（一鸣食品 3天2板）、冰雪文旅（峨眉山A 2板）、</p>
+<p>半导体存储/算力（诚邦/华东重机）——<b>各自独立，无共振主线</b>。</p>
+<p><b>注意</b>：这不是说这些个股没有炒作价值（会稽山 4 板+23 亿成交是全场最强个股），<br/>而是说它们<b>不构成&quot;共振题材板块&quot;</b>——按系统定位（只做共振板块的前排 3 只龙头），<br/>今日<b>无合格主线</b>，观察池即可，不预判板块性机会。</p>
 <hr/>
 <h2>五、前排识别（每条主线前 3 只）</h2>
 <p>打分维度：连板高度 streak + 封板质量 S_adj + 暗盘资金（<b>今日缺数，整项跳过</b>）+ 成交额 + 认可度 standing。</p>
@@ -36,28 +40,42 @@
 <p><b>落选但要点名</b>：002786 银宝山新（3 板）——<code>one_word=1</code>、成交仅 <b>0.38 亿</b>、换手 1.0%，</p>
 <p>是全场最弱 3 板（真一字），仅因板数排进来；603324 盛剑科技（1 板/6.05 亿/secondwave）质量 B 但非前排身份。</p>
 <h3>5.2 光通信（6 家 / 2 板 / 唯一梯队完整）</h3>
-<table><thead><tr><th>位次</th><th>代码</th><th>名称</th><th>板数</th><th>线内身份</th><th>成交额</th><th>认可度</th><th>S_adj</th><th>依据</th></tr></thead><tbody><tr><td>1</td><td>603203</td><td>快克智能</td><td><b>2</b></td><td>空间龙+情绪龙</td><td>4.01 亿</td><td>0.80</td><td>61.5（C）</td><td>线内 front_score 第一（0.68）；<code>one_word=1</code></td></tr><tr><td>2</td><td>605366</td><td>宏柏新材</td><td><b>2</b></td><td>卡位龙</td><td>0.89 亿</td><td>0.23</td><td>61.5（C）</td><td>2 板但成交极小，<code>one_word=1</code></td></tr><tr><td>3</td><td>603191</td><td>望变电气</td><td>1</td><td>日内龙</td><td>1.35 亿</td><td>0.05</td><td><b>85.0（A）</b></td><td>全场唯一 A 档封板质量，但认可度极低</td></tr></tbody></table>
-<p><b>替补</b>：603357 设计总院（2 板/2.47 亿/非 one_word，光通信线内可执行性最好的一只）。</p>
-<p><b>光通信是今日结构最好的线</b>：1→2 板递增、ladder_ok=1、无断层。但高度仅 2 板，<br/>且快克智能/宏柏新材都接近一字 → <b>可执行性差</b>。望变电气 A 档质量但 standing=0.05（市场不认可）。</p>
-<h3>5.3 大消费（5 家 / 4 板 / 独苗结构）</h3>
-<table><thead><tr><th>位次</th><th>代码</th><th>名称</th><th>板数</th><th>线内身份</th><th>成交额</th><th>认可度</th><th>S_adj</th><th>依据</th></tr></thead><tbody><tr><td>1</td><td>601579</td><td><b>会稽山</b></td><td><b>4</b></td><td>空间龙+情绪龙</td><td>23.04 亿</td><td><b>0.80</b></td><td>72.0（B）</td><td>全场最高标 + 成交第一 + 认可度第一；白酒龙头</td></tr><tr><td>2</td><td>605179</td><td>一鸣食品</td><td>1</td><td>卡位龙</td><td>6.29 亿</td><td>0.30</td><td><b>85.0（A）</b></td><td>A 档封板质量，但 1 板、standing 低</td></tr><tr><td>3</td><td>002570</td><td>贝因美</td><td>1</td><td>二波龙</td><td>4.44 亿</td><td>0.18</td><td>77.0（B）</td><td>二波位，母婴概念</td></tr></tbody></table>
-<p><b>落选但要点名</b>：603027 千禾味业（1 板/5.67 亿/secondwave/B 档）——大消费线内成交第二，但非前排身份。</p>
-<p><b>会稽山是今日全场最强个股</b>：4 板 + 23 亿成交 + standing 0.80 + S_adj B。<br/>但大消费线梯队 {1:4, 4:1} = 4 只首板直接跳 4 板，<b>无 2/3 板中继</b>，属「独苗结构」。<br/>如果会稽山断板，大消费线可能整体散伙。</p>
-<h3>5.4 旅游（5 家 / 4 板 / 半梯队）</h3>
-<table><thead><tr><th>位次</th><th>代码</th><th>名称</th><th>板数</th><th>线内身份</th><th>成交额</th><th>认可度</th><th>S_adj</th><th>依据</th></tr></thead><tbody><tr><td>1</td><td>000721</td><td><b>西安饮食</b></td><td><b>4</b></td><td>空间龙</td><td>5.51 亿</td><td>0.75</td><td>72.0（B）</td><td>4 板高度提供者；西安旅游龙头</td></tr><tr><td>2</td><td>000888</td><td>峨眉山A</td><td><b>2</b></td><td>卡位龙</td><td>6.20 亿</td><td>0.38</td><td>68.2（B）</td><td>2 板 + 龙虎榜净买 1.46 亿（上海资金买入）</td></tr><tr><td>3</td><td>600749</td><td>西藏旅游</td><td>2</td><td>跟风</td><td>3.07 亿</td><td>0.00</td><td>61.5（C）</td><td>2 板但 standing=0（市场不认可）</td></tr></tbody></table>
-<p><b>旅游线梯队 {1:2, 2:2, 4:1}</b>：有 2 板有 4 板，缺 3 板。西安饮食 4 板独挑大梁，<br/>峨眉山A 2 板是唯一中继。结构比大消费好（有 2 板），但缺 3 板仍不完整。</p>
+<h3>5.2 ~~光通信~~（6 家 / 2 板 / ❌ <b>已证伪，作废</b>）</h3>
+<table><thead><tr><th>代码</th><th>名称</th><th>真实题材（多渠道校验）</th><th>证据</th></tr></thead><tbody><tr><td>603203</td><td>快克智能</td><td><b>先进封装/智能装备</b></td><td>连板网+芝麻AI 11-26 涨停分析：先进封装+业绩高增+智能装备；主业精密焊接设备</td></tr><tr><td>605366</td><td>宏柏新材</td><td><b>硅基材料/电子化学品</b></td><td>芝麻AI 12-09 涨停分析：硅基材料+产能落地；F10=高纯四氯化硅+功能性硅烷</td></tr><tr><td>603191</td><td>望变电气</td><td><b>重卡超充/电网设备</b></td><td>芝麻AI 12-10 涨停分析：重卡超充+定增落地；东方财富：拟拓展超充业务直线拉板</td></tr><tr><td>603357</td><td>设计总院</td><td><b>工程咨询/基建</b></td><td>芝麻AI 12-09/12-10 涨停分析：工程中标+现金流优化+基建政策</td></tr></tbody></table>
+<p>❌ <b>&quot;光通信线&quot;不存在板块共振</b>——系统把 4 只互不相关的票挂进光通信成员池（静态共现/F10 模糊匹配），<br/>造成&quot;6 封 + ladder_ok=1 + 梯队完整&quot;的假象。<b>该线整体作废</b>。真光通信成分（中京电子/荣联科技/浙大网新）<br/>当日是否封板需教师口径（雪球截图）确认，本报告不作断言。</p>
+<h3>5.3 大消费（5 家 / 4 板 / ⚠️ 子板块凑数）</h3>
+<table><thead><tr><th>位次</th><th>代码</th><th>名称</th><th>真实题材</th><th>板数</th><th>成交额</th><th>认可度</th><th>依据</th></tr></thead><tbody><tr><td>1</td><td>601579</td><td><b>会稽山</b></td><td><b>黄酒</b>（⚠️ 非白酒）</td><td><b>4</b></td><td>23.04 亿</td><td><b>0.80</b></td><td>涨停雷达：黄酒龙头+业绩高增+产品升级；全场最强个股</td></tr><tr><td>2</td><td>605179</td><td><b>一鸣食品</b></td><td><b>乳业</b></td><td><b>1</b></td><td>6.29 亿</td><td>0.30</td><td>新浪财经 12-10：乳业板块走强，一鸣食品早盘涨停 3天2板；A 档封板质量</td></tr><tr><td>3</td><td>002570</td><td>贝因美</td><td>母婴（未逐一验证）</td><td>1</td><td>4.44 亿</td><td>0.18</td><td>二波位；母婴概念</td></tr></tbody></table>
+<p>⚠️ <b>勘误</b>：初版把会稽山写成&quot;白酒&quot;是错的（实为黄酒，会稽山即黄酒品牌）。<br/>大消费组里<b>黄酒和乳业是两个独立子板块</b>（各有独立催化），凑成&quot;大消费 5 家&quot;只是组名伞形归集，<br/><b>不构成单一板块共振</b>。会稽山的 4 板是<b>个股逻辑</b>（业绩+产品升级）而非板块带动。</p>
+<h3>5.4 旅游（5 家 / 4 板 / ⚠️ 一只伪归属）</h3>
+<table><thead><tr><th>位次</th><th>代码</th><th>名称</th><th>真实题材</th><th>板数</th><th>成交额</th><th>认可度</th><th>依据</th></tr></thead><tbody><tr><td>1</td><td>~~000721 西安饮食~~</td><td><b>资产重组/餐饮</b>（⚠️ 非旅游行情）</td><td><b>4</b></td><td>5.51 亿</td><td>0.75</td><td>芝麻AI 12-07：资产剥离+减亏增效+老字号重组；卖子公司回笼 7465 万。<b>4 板是重组逻辑，不是旅游行情</b></td></tr><tr><td>2</td><td>000888</td><td>峨眉山A</td><td><b>冰雪文旅</b>（真实✓）</td><td><b>2</b></td><td>6.20 亿</td><td>0.38</td><td>经济观察网：冰雪温泉季活动，2连板带动冰雪产业概念；龙虎榜净买 1.46 亿</td></tr><tr><td>3</td><td>600749</td><td>西藏旅游</td><td>旅游（未逐一验证）</td><td>2</td><td>3.07 亿</td><td>0.00</td><td>2 板但 standing=0</td></tr></tbody></table>
+<p>⚠️ <b>勘误</b>：旅游线 4 板高度由西安饮食（重组逻辑）贡献，<b>冰雪文旅的真实龙头是 2 板的峨眉山A</b>。<br/>剔除伪归属后，旅游线真实结构 = 冰雪文旅（峨眉山A 2板 + 西藏旅游 2板），<b>半梯队、缺高度</b>。</p>
 <hr/>
 <h2>六、今天为什么 0 票（以及为什么这是正确输出）</h2>
 <h3>6.1 两条通道分别怎么空的</h3>
 <table><thead><tr><th>通道</th><th>状态</th><th>证据</th></tr></thead><tbody><tr><td><b>主链（共振龙头 L 线）</b></td><td><b>被情绪闸整体拦死</b></td><td><code>emotion_day</code>: stage=retreat → allow_dip=0 / allow_relay=0 / cap=0.20；1进2=4.2%（分位 0.0）、断板率 88% → 退潮期禁接力</td></tr><tr><td><b>兜底（D 线·龙头回调低吸）</b></td><td><b>经「活跃线准入」后 0 只</b></td><td>退潮第 1 日就禁低吸（<code>study_退潮低吸.md</code> §5：退潮第 1 日 allow_dip=0）；即使允许，4 条热门线的前排股全在涨停板上（无回调买区）</td></tr></tbody></table>
 <h3>6.2 为什么这不是失职</h3>
-<p>1. <b>题材闸是通的，情绪闸是关的</b>：4 条线过家数闸（6/6/5/5），光通信梯队完整。0 票的唯一原因是退潮禁开仓。</p>
+<p>1. <b>题材闸是通的，情绪闸是关的</b>：勘误后真实共振线不足，但即便按初版 4 条线过家数闸，0 票的唯一原因仍是退潮禁开仓。</p>
 <p>2. <b>空仓有前测支持</b>：D 线「当日主线前排约束」回测（09-01~12-09，19 个可用日）——相关子集 63 笔 均值 +2.76%、胜率 71.4%；不相关子集 61 笔 均值 +0.47%、胜率 45.9%。<b>空仓不是没找到票，是不想买低期望的票。</b></p>
 <p>3. <b>价位纪律</b>：12-09 给的 3 只候选全部未到买区 → 没有追高成交，复盘无坏账。</p>
 <p>4. <b>暗盘打分项</b>：<code>dark_money_src = no_hit</code>（无 12-10 golden 文件）→ 按设计整项跳过，<b>没有用 0 冒充</b>。</p>
-<h3>6.3 明天看什么</h3>
-<ul><li><b>情绪修复信号</b>：1进2 回到 15%+、温度回到 45+、炸板率降到 25% 以下</li><li><b>首选方向</b>：光通信（梯队最完整，1→2 递增，关注 603203 快克智能 3 板晋级 + 603191 望变电气 2 板）</li><li><b>次选方向</b>：旅游（西安饮食 5 板晋级 + 峨眉山A 3 板）；国产芯片（注意 3 板断层能否补 2 板）</li><li><b>风险</b>：大消费会稽山 4 板独苗结构，断板即散伙；连续两日退潮，若明日继续冰点则全线放弃</li></ul>
+<p>5. <b>勘误后的额外一层保险</b>：归属校验发现&quot;主线&quot;是共现虚数，<b>即使情绪修复也不该按错误主线买</b>——</p>
+<p>题材闸不仅要数家数，还要先验证成员真实归属（见 §八教训）。</p>
+<h3>6.3 明天看什么（勘误后）</h3>
+<ul><li><b>情绪修复信号</b>：1进2 回到 15%+、温度回到 45+、炸板率降到 25% 以下</li><li><b>真实个股观察</b>（非板块共振，仅个股逻辑）：</li><li>会稽山（黄酒/业绩/产品升级，4 板 23 亿成交）——若 5 板且同板块（黄酒）跟涨，才升级为板块机会</li><li>峨眉山A（冰雪文旅，2 板）——冰雪温泉季真实催化，若 3 板带动西藏旅游/西域旅游跟涨则升级</li><li>诚邦股份（半导体存储/定增）——存储产业政策催化，若存储板块整体走强则升级</li><li><b>风险</b>：~~光通信梯队完整首选~~（<b>已证伪作废</b>）；大消费&quot;5 家&quot;是黄酒+乳业两个子板块凑数，非单一行情；</li></ul>
+<p>西安饮食 4 板是重组逻辑不是旅游行情；连续两日退潮，若明日继续冰点则全线放弃</p>
 <hr/>
-<h2>七、数据缺口（如实登记）</h2>
+<h2>八、系统教训（本次勘误暴露的根因）</h2>
+<p><b>共现法（F10 共现/静态成员池）会把&quot;同日涨停但逻辑无关&quot;的票挂进同一条题材线</b>，造成：</p>
+<p>1. <b>家数虚高</b>：光通信 6 封中 3 只抽查全错，&quot;封板家数&quot;不可信；</p>
+<p>2. <b>假梯队</b>：ladder_ok=1 是结构假象（成员本不属于该板块）；</p>
+<p>3. <b>假主线</b>：主线判定输出&quot;光通信首选&quot;——如果按这个买，就是买错方向。</p>
+<p><b>根因</b>：<code>theme_line_member</code> 静态池的成员来自 F10 模糊匹配 + 历史共现，<b>没有真实催化校验</b>；</p>
+<p>而真实归属（哪家媒体/社区把它归为哪条线）从未接入打分链。</p>
+<p><b>修复方向（已登记进知识库 §15.4 待裁决）</b>：</p>
+<ul><li>每个涨停日，对线内成员做<b>当日涨停分析交叉验证</b>（芝麻AI/连板网/同花顺异动栏目），</li></ul>
+<p>归属与线名不符的成员降权或移出；</p>
+<ul><li>教师口径（雪球俗称分组）仍是唯一权威——<b>本次 7 只争议票全部要等 12-10 雪球截图对账</b>；</li><li>在归属校验落地前，<b>报告中所有线级结论都必须标注&quot;归属未经真实催化校验&quot;</b>。</li></ul>
+<hr/>
+<h2>九、数据缺口（如实登记）</h2>
 <table><thead><tr><th>缺口</th><th>影响</th><th>处置</th></tr></thead><tbody><tr><td><code>limit_pool_day</code> 12-10 无分区</td><td>首封时间缺失</td><td>报告中不列首封时间列；首封时间不入打分</td></tr><tr><td><code>data/golden/xq_theme_20261210.json</code> 未录入</td><td>暗盘资金缺数</td><td>暗盘打分项整项跳过（dark_money_w=0.15）</td></tr><tr><td><code>emotion_day.amount_total</code> = null</td><td>两市成交额缺失</td><td>报告中不列成交额总额</td></tr><tr><td><code>emotion_day.yzt</code> = null</td><td>昨日涨停溢价缺失</td><td>不列溢价指标</td></tr><tr><td><code>emotion_day.big_loss_rate</code> = null</td><td>大面率缺失</td><td>不列大面率</td></tr></tbody></table>
 <p>以上缺口均为外部数据源不可用，非系统 bug。暗盘资金需用户收盘后发雪球截图转录。</p></body></html>
