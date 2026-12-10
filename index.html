@@ -1,84 +1,66 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>盘前报告 2026-12-10</title><style>body{margin:0;padding:20px 16px 60px;background:#f5f6f8;color:#1a1a1a;font:15px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;max-width:900px;margin:0 auto}h1{font-size:21px;margin:0 0 14px}h2{font-size:17px;margin:28px 0 10px;padding-left:9px;border-left:4px solid #1565c0}h3{font-size:15px;margin:18px 0 8px;color:#1565c0}table{border-collapse:collapse;width:100%;margin:10px 0;background:#fff;font-size:13.5px;box-shadow:0 1px 3px #0001}th,td{border:1px solid #e3e6ea;padding:6px 8px;text-align:left}th{background:#eef3fa;font-weight:600}tr:nth-child(even) td{background:#fafbfc}p{margin:8px 0}ul{margin:8px 0 8px 18px}code{background:#eef1f4;padding:1px 4px;border-radius:3px;font-size:13px}hr{border:none;border-top:1px solid #dcdfe3;margin:22px 0}a{color:#1565c0}</style></head><body><h1>盘前报告 · 2026-12-10（新口径 · 雪球俗称分组）</h1>
-<p>&gt; 基准 = <b>2026-12-09 收盘事实</b>（库内可复算）；12-10 尚未开盘，任何 12-10 的数字皆为「待竞价确认」。</p>
-<p>&gt; 系统产物对照见 §8：<code>report --date 2026-12-10</code> 输出 <code>n_candidates=0 / stage=null</code>，</p>
-<p>&gt; 原因是 <code>market.emotion_day</code> 没有 12-10 分区（当日未收盘），<b>不是</b>「今天不该做」。</p>
-<p>&gt; 本报告 = 12-09 收盘数据 + 规则推导出的<b>手工剧本</b>，与库内数字逐项一致（不一致处以库为准，见 §8）。</p>
-<hr/>
-<h2>一、一句话策略</h2>
-<p><b>今天做，但只做「低吸」这一种动作，做 2 条活口线的前排（后量子密码 + 机器人），最多持 3 只、总仓 ≤30%。</b></p>
-<p>优先级：<b>000066 中国长城（买区 13.90~14.17）&gt; 002724 海洋王（9.89~10.13）&gt; 002268 电科网安（21.03~21.83，仅深水）</b>。</p>
-<p>竞价高开 ≥7% 全部放弃；电科网安只要断板，当天只剩「空仓 + 等断板次日缩量」两个选项。</p>
-<hr/>
-<h2>二、隔夜外部环境（12-09 晚间 ~ 12-10 早间）</h2>
-<table><thead><tr><th>时间</th><th>事件</th><th>对 A 股情绪的含义</th><th>来源</th></tr></thead><tbody><tr><td>12-10 06:30</td><td><b>美联储 12:0 全票加息 25bp</b>，点阵图预示 2027 年前<b>还要加息两次</b>（2027 年底利率中值 4.625%，前值 4.125%）；特朗普称美联储「扼杀美国经济」；美众议院通过短期拨款法案避免停摆；<b>英伟达将黄仁勋年薪降至 1 美元</b></td><td><b>利空</b>：全球风险偏好受压，压制高位股接力意愿</td><td><a href="https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqvet3776192.shtml">新浪财经·12月10日隔夜要闻</a></td></tr><tr><td>12-09 美股收盘</td><td>道指 <b>−0.01%</b>、标普 <b>+0.01%</b>、纳指 <b>+0.16%</b>（基本平收）；<b>美光涨超 11%</b>（受芯片法案约束的回购锁定期到期）</td><td>中性偏多（存储链有映射），但指数无方向</td><td>同上 / <a href="https://lianban.net/days/2026-12-10.html">连板网外盘参考</a></td></tr><tr><td>12-10 07:40（北京）</td><td>纳指期货 CFD <b>+0.47%</b>、标普500期货 <b>+0.45%</b></td><td>期指转正 → 竞价不至于全面崩塌</td><td>同上</td></tr><tr><td>12-10 日历</td><td>中国<b>社融存量/增量</b>、美国 <b>CPI / 核心CPI</b></td><td>盘中有数据扰动，注意 9:30 前不追高</td><td>同上</td></tr><tr><td>12-09 龙虎榜</td><td>国泰海通上分净买约 <b>1.96 亿</b>（买 神州信息、电科网安；<b>卖 长虹美菱</b>、东方海洋）；<b>章盟主卖神州信息 1.43 亿</b>、买 中国长城 + 大唐电信；湛江万豪世家买中国长城；量化打板参与大唐电信/中安科</td><td><b>中国长城有游资接力、长虹美菱有席位在撤</b> → 与我们「暗盘+主力净流出」判定一致</td><td>同上（AI 复盘段）</td></tr><tr><td>12-09 收盘</td><td>上证 <b>−0.12%</b>、深证 −0.94%、创业板 <b>−1.35%</b>、科创50 <b>+1.09%</b>、北证50 −1.20%</td><td>指数分化、题材强于指数（科技独强）</td><td>同上</td></tr><tr><td>隔夜监管</td><td>交易所<b>暂无</b>异常波动/停牌核查公告</td><td>无黑天鹅式监管风险</td><td>同上</td></tr></tbody></table>
-<p><b>未获取到</b>：12-09 晚间至 12-10 早间的<b>国内政策文件原文</b>（检索到的政策类链接时间戳均早于 12-09，</p>
-<p>如 12-04「机器人/低空经济/量子科技迎大利好」属旧闻，不作为今日催化）。<b>不编造，标为未获取。</b></p>
-<hr/>
-<h2>三、情绪剧本三档（温度分位 p15=33.2 / p50=49.2 / p85=73.3）</h2>
-<p>12-09 实测：<b>T=52.08（分位 0.56）、EMA5=50.71</b>，落在 p50~p85 的<b>中性区间偏中位</b>，且方向向下（12-08 为 73.57）。</p>
-<table><thead><tr><th>档</th><th>触发条件（9:25~10:00 可判）</th><th>阶段判定</th><th>做法</th><th>总仓</th></tr></thead><tbody><tr><td><b>乐观</b></td><td>T 回抬至 <b>≥73.3</b>（p85）；或 涨停 ≥75 且 1进2 分位 &gt;0.5；昨日涨停溢价 &gt;+2%</td><td>修复/升温（<code>allow_dip</code> 可能开）</td><td>可做 <b>2进3 前排接力</b>（宁波东力、百傲化学），单票 ≤15%</td><td>30~50%</td></tr><tr><td><b>中性（基准情形）</b></td><td><b>T 在 49.2~73.3</b>（当前 52.08）；涨停 40~60；溢价 −1%~+2%</td><td>退潮延续 / 修复初</td><td><b>只做低吸</b>（本报告 §5 的买区），不接力、不打板</td><td><b>≤30%</b></td></tr><tr><td><b>悲观</b></td><td>T <b>&lt;33.2</b>（p15，冰点）；或 涨停 &lt;35、跌停 &gt;10、1进2 &lt;10%</td><td>冰点</td><td><b>空仓</b>，只记录；等冰点后第一只修复首板（冰点当日不买，二冰三冰占 27%）</td><td>0%</td></tr></tbody></table>
-<p>&gt; 注：知识库 §1.3 给退潮期的仓位上限是 <b>0~20%</b>（<code>emotion_day.cap=0.20</code>）。</p>
-<p>&gt; 本报告按用户口径放宽到 <b>≤30%/单票 ≤10%</b>，属于<b>主观上浮</b>，已在 §8 标注为「超系统 cap」；</p>
-<p>&gt; 若严守系统 cap，则应把总仓压到 20%（等价于只做优先级 1+2 两只）。</p>
-<hr/>
-<h2>四、主线跟踪表（三条活口线）</h2>
-<table><thead><tr><th>主线</th><th>昨家数</th><th>昨最高板</th><th>今日关注点：谁能接力 / 谁可能断板</th><th>关键价位（可复核）</th></tr></thead><tbody><tr><td><b>后量子密码</b></td><td><b>11</b></td><td><b>5</b>（电科网安）</td><td><b>接力</b>：中国长城（首板+暗盘 5.99 亿全场第一+东财人气 #1）、神州信息（二波位）。&lt;br&gt;<b>可能断板</b>：① 电科网安 5 板（高度最高、<code>vr_prev=1.31</code> 温和放量，接力盘一旦不接就是大面）；② <b>长虹美菱 4 板</b>（开盘即涨停但盘中砸到 6.20、换手 35.15%、主力净流出 5.26 亿、席位在卖）→ 断板概率最高</td><td>电科网安：回封价 <b>22.51</b> / 昨低 <b>21.35</b> / MA5 <b>18.77</b>&lt;br&gt;中国长城：<b>14.61</b> / 昨低 12.93 / MA5 <b>13.90</b>&lt;br&gt;神州信息：<b>14.76</b> / 昨低 12.90 / MA5 <b>12.74</b></td></tr><tr><td><b>机器人</b></td><td><b>12</b></td><td>3（新坐标）</td><td><b>接力</b>：宁波东力（2 板，线内成交 22.89 亿+人气 0.786 双第一）、海洋王（唯一 A 档封板质量）。&lt;br&gt;<b>可能断板</b>：新坐标 3 板（换手仅 5.65%、缩量封板、认可度 0.418 最低 → 高度是「没人跟的高位孤票」形态，<code>P1 缩量封板</code> 在最高板 &lt;5 的板块里回测次日 −3.9%）</td><td>宁波东力：<b>27.59</b> / 昨低 24.88 / MA5 <b>24.44</b>&lt;br&gt;海洋王：<b>10.44</b> / 昨低 8.87 / MA5 <b>9.89</b>&lt;br&gt;新坐标：<b>48.18</b> / 昨低 43.86 / MA5 <b>41.24</b></td></tr><tr><td><b>国产芯片</b></td><td><b>6</b></td><td>2（4 只 2 板）</td><td><b>接力</b>：百傲化学（线内 front 第一）、亚翔集成（首板成交 8.09 亿+暗盘 0.79 线内第一）。&lt;br&gt;<b>可能断板</b>：4 只 2 板全部无 3 板空间（接力疲劳）；002338 奥普光电近似一字（高开 7.4% 回封、最低 44.17）→ 可执行性最差</td><td>百傲化学：<b>11.35</b> / 昨低 10.21 / MA5 <b>10.56</b>&lt;br&gt;亚翔集成：<b>93.37</b> / 昨低 84.50 / MA5 <b>87.65</b>&lt;br&gt;奥普光电：<b>44.85</b> / 昨低 44.17 / MA5 40.53 → <b>无低吸区</b></td></tr></tbody></table>
-<p><b>活口监控线（不做，只当情绪温度计）</b>：旅游 4 家（最高 3 板 西安饮食，真一字、成交仅 0.93 亿）、</p>
-<p>云计算数据中心 4 家（最高 2 板）、光通信 3 家（欧菲光 2 板，22.58 亿+暗盘 1.25，资金密度最高）。</p>
-<p>这三条线只要当日封板掉到 ≤2 家，就说明「钱在往 3 条主线以外的地方跑」，主线判断要降级。</p>
-<hr/>
-<h2>五、候选票与买区（核心）</h2>
-<h3>5.1 价位计算口径（先定规则，再给数字，全部可复核）</h3>
-<p><code>`</code></p>
-<p>买区上沿 = 昨收 × 0.97                      # 必须低于昨收 ≥3%，否则算追高，不是低吸</p>
-<p>买区下沿 = max( MA5 , 昨低 × 0.985 , 上沿 × 0.92 )   # 三选其高：常态支撑 / 昨日低点 / 区间宽度≤8%</p>
-<p>止损     = 买区下沿 × 0.95                   # 单票最大亏损 ≈ 5%</p>
-<p>T1       = 昨收（= 昨日涨停价，回封位）</p>
-<p>T2       = 昨收 × 1.05（板数 ≥4） / ×1.07（板数 ≤2） / ×1.06（3 板）</p>
-<p>若 下沿 ≥ 上沿 → 当日无低吸区，只观察不挂单</p>
-<p><code>`</code></p>
-<h3>5.2 挂单候选（6 只；实盘最多持 3 只，按优先级取前 3 个触发）</h3>
-<table><thead><tr><th>优先级</th><th>代码</th><th>名称</th><th>所属线</th><th>线内身份</th><th>昨板</th><th>昨收</th><th><b>买区（下沿~上沿）</b></th><th>止损</th><th>T1 / T2</th><th>建议仓位</th></tr></thead><tbody><tr><td><b>1</b></td><td><b>000066</b></td><td><b>中国长城</b></td><td>后量子密码</td><td><b>资金龙 + 中军</b>（暗盘 5.99 亿全场第一、成交 52.71 亿、流通 471 亿）</td><td>1</td><td>14.61</td><td><b>13.90 ~ 14.17</b>（−4.9% ~ −3.0%）</td><td><b>13.21</b></td><td>14.61 / 15.63</td><td><b>≤8%</b></td></tr><tr><td><b>2</b></td><td><b>002724</b></td><td><b>海洋王</b></td><td>机器人</td><td><b>质量首选</b>（S_adj 81.2，全场唯一 A 档）</td><td>1</td><td>10.44</td><td><b>9.89 ~ 10.13</b>（−5.3% ~ −3.0%）</td><td><b>9.40</b></td><td>10.44 / 11.17</td><td><b>≤5%</b></td></tr><tr><td><b>3</b></td><td><b>002268</b></td><td><b>电科网安</b></td><td>后量子密码</td><td><b>总龙头</b>（空间龙+情绪龙，5 板，认可度 0.745）</td><td>5</td><td>22.51</td><td><b>21.03 ~ 21.83</b>（−6.6% ~ −3.0%）<b>仅深水接</b></td><td><b>19.98</b></td><td>22.51 / 23.64</td><td><b>≤8%</b></td></tr><tr><td>4</td><td>002164</td><td>宁波东力</td><td>机器人</td><td>龙头（情绪龙，认可度 0.786 全场第一）</td><td>2</td><td>27.59</td><td><b>24.62 ~ 26.76</b>（−10.8% ~ −3.0%）</td><td>23.39</td><td>27.59 / 29.52</td><td>≤4%</td></tr><tr><td>5</td><td>000555</td><td>神州信息</td><td>后量子密码</td><td>补涨/二波龙（暗盘 2.70 亿）</td><td>1</td><td>14.76</td><td><b>13.17 ~ 14.32</b>（−10.8% ~ −3.0%）</td><td>12.51</td><td>14.76 / 15.79</td><td>≤3%</td></tr><tr><td>6</td><td>603360</td><td>百傲化学</td><td>国产芯片</td><td>空间龙（线内 front 第一）</td><td>2</td><td>11.35</td><td><b>10.56 ~ 11.01</b>（−7.0% ~ −3.0%）</td><td>10.03</td><td>11.35 / 12.14</td><td>≤2%</td></tr></tbody></table>
-<p><b>仓位纪律</b>：单票 ≤10%、<b>合计 ≤30%</b>（1+2+3 = 21%，剩 9% 留给 4~6）；<b>持仓 ≤3 只</b>——仓位满了就放弃后面的触发，不摊平、不加仓。</p>
-<h3>5.3 触发条件（分档写清，别到盘中拍脑袋）</h3>
-<p><b>A 低吸档（主用）</b>——三个条件同时成立才挂单：</p>
-<p>1. 竞价<b>不高于 +2%</b>（高开 &gt;2% 说明没回踩，等日内二次回踩）；</p>
-<p>2. 开盘 30 分钟内<b>回踩触及买区</b>，且回踩时<b>不破昨低</b>（破昨低 → 视为断板，转 C 档处理）；</p>
-<p>3. 该线当日<b>仍有 ≥2 家封板</b>（活口在）；一旦线内封板掉到 ≤1 家 → <b>全部撤单</b>。</p>
-<p><b>B 接力档（仅在乐观剧本下启用，且只给 1 板/2 板票）</b>——竞价三重门槛（知识库 §11.4）：</p>
-<p><code>竞价额 ≥5000 万</code> <b>且</b> <code>≥ 昨日竞价额 ×1.5</code> <b>且</b> <code>占昨日全天成交 5%~10%</code>；</p>
-<p>同时价格 <b>高开 ≥3% 且 9:20–9:25 单调抬升</b>（9:20 后不可撤单，是唯一真实窗口）。</p>
-<ul><li>高开 <b>3~5%</b> = 有效区间（性价比最好），可上半仓；</li><li>高开 <b>≈6%</b> = 鸡肋，<b>放弃</b>；</li><li>高开 <b>≥7%</b> = 强承接但次日易回落，<b>只允许已持仓者持有，不新开</b>；</li><li>高开 <b>≥9% / 一字</b> = <b>不可执行区间，禁止新开</b>（§7 竞价表）。</li></ul>
-<p><b>C 断板档（电科网安 5 板未封）</b>：当天<b>禁止</b>任何「接刀」动作。</p>
-<p>只保留两个选项：① 空仓；② 等<b>断板次日</b>——<code>vr_prev</code> 落在 <b>0.4~0.6×</b>（抛压衰竭最佳档，创新高概率 72.7%）</p>
-<p>且该线仍有 ≥2 家封板，才用 ≤5% 仓深水接，卖点挂 <b>+7% 限价</b>（S7 口径：均值 +1.3%、中位 +1.1%、胜率 54.7%）。</p>
-<h3>5.4 观察不挂单（2 只）</h3>
-<table><thead><tr><th>代码</th><th>名称</th><th>线</th><th>昨板</th><th>结论</th><th>理由</th></tr></thead><tbody><tr><td>603929</td><td>亚翔集成</td><td>国产芯片</td><td>1</td><td>只观察（买区 87.65~90.57 / 止损 83.27）</td><td>首板成交 8.09 亿+暗盘 0.79 线内第一，但<b>认可度仅 0.22</b>、<code>vr_prev=2.74</code> 爆量首板（P4 爆量在样本外期望 0.00%），等不再爆量再看</td></tr><tr><td>603040</td><td>新坐标</td><td>机器人</td><td>3</td><td><b>不挂单</b></td><td>线内最高板但换手 5.65% 缩量封板 + 认可度 0.418（线内最低）；<code>P1 缩量封板</code> 只在「板块最高板 ≥5」时成立，本线最高仅 3 板 → 属回测里的负面格（次日 −3.9%）</td></tr></tbody></table>
-<p><b>已剔除</b>：002338 奥普光电（国产芯片 2 板）——按 §5.1 公式，下沿 44.17×0.985=43.51 &gt; 上沿 44.85×0.97=43.50 → <b>无低吸区</b>；</p>
-<p>且开盘 44.19（高开 7.4%）后回封、最低仅 44.17，属<b>近一字</b>，可执行性不合格。</p>
-<hr/>
-<h2>六、禁区清单（今天明确不做）</h2>
-<p>1. <b>一字板 / 准一字</b>：002786 银宝山新（真一字，open=high=low=7.04，换手 1.07%）、000721 西安饮食（真一字，成交 0.93 亿）、</p>
-<p>   002338 奥普光电（高开 7.4% 回封、最低仅 44.17）——次日开盘价不可控，剔除。</p>
-<p>2. <b>封死跌停 / 跌停加仓</b>：当日 9 只跌停（000536、000062、600839、603778、000593、002144、600381、002286、603838）；</p>
-<p>   <b>跌停加仓是唯一被所有资料列为红线的行为，绝对禁止</b>。</p>
-<p>3. <b>中位后排</b>：若电科网安断板 → T+0~T+2 内禁买 <b>连板 ≥3 的中位股</b>（长虹美菱 4 板、新坐标 3 板、会稽山 3 板）；</p>
-<p>   2 板里也只认线内前 2 名，不认跟风（诚邦股份、银宝山新这种换手 &lt;2.5% 的不碰）。</p>
-<p>4. <b>加速末段</b>：会稽山（3 板 / 换手 19.78% / 暗盘 2.98 亿）看似强，但「大消费」当日只有 <b>1 家</b>封板 = <b>无活口线</b>，</p>
-<p>   属典型「钱多不成势」，不参与。</p>
-<p>5. <b>无活口线</b>（当日封板 ≤1 家的 8 条）：大消费、大农业、AI大模型/智能体、光刻机(胶)、医药、核聚变、其他、飞行汽车/eVTOL —— 一律不碰。</p>
-<p>6. <b>炸板票</b>：12-09 炸板 22 只（封板率 70.67%），炸板后未回封的一律不做；14:00 后炸板直接当日了结。</p>
-<p>7. <b>不做的动作</b>：打板、追一字、抄跌停、逆势补仓、把「退潮」当「分歧」做弱转强（§8.1 亏损模式第 6/7 条）。</p>
-<hr/>
-<h2>七、预案（三个「如果」）</h2>
-<table><thead><tr><th>情景</th><th>判定信号（9:25 / 10:00 / 14:00 三个时点看）</th><th>处理</th></tr></thead><tbody><tr><td><b>如果竞价不及预期</b></td><td>中国长城 / 海洋王 竞价 <b>低于 −2%</b>，或该线竞价只高开 &lt;1% 且量能萎缩</td><td><b>撤单</b>，改为「只观察」。若 10:00 前该线封板数回到 ≥3 家且龙头翻红 → 用一半仓位在买区下沿附近接</td></tr><tr><td><b>如果龙头断板</b>（电科网安 5 板未封）</td><td>9:30–10:00 未封板且跌破 21.35（昨低）</td><td>① 立即清掉所有后量子密码持仓（不摊平）；② 当日不再新开该线；③ 转看机器人线是否「逆势出新首板」（次龙卡位成立的条件：总龙断板当日逆势首板 + 次日竞价高开抢筹）</td></tr><tr><td><b>如果涨停数骤降</b></td><td>10:30 前涨停 &lt;25，或全天预计 &lt;35；跌停 &gt;10</td><td><b>当日 0 仓</b>（P0-1：跌停 &gt; 涨停 → 新开仓 = 0）；已持仓按 T1 挂单，不恋战</td></tr><tr><td>（附加）昨涨停溢价连续 2 日 &lt;0</td><td>P0-2</td><td>新开仓 = 0，强制空仓 1 日并记录</td></tr><tr><td>（附加）线内活口消失</td><td>该线当日封板 ≤1 家</td><td>该线全部候选作废（活跃线准入要求 ≥2 家，与 <code>pick.dip_line_min_seals=2</code> 同口径）</td></tr></tbody></table>
-<hr/>
-<h2>八、与系统正式产物对照（一致性声明）</h2>
-<table><thead><tr><th>项</th><th>系统产物</th><th>本报告</th><th>是否一致</th></tr></thead><tbody><tr><td><code>report --date 2026-12-10</code></td><td><code>n_candidates=0</code>、<code>stage=null</code>、md 正文仅一行「今日无情绪数据（未跑通数据链），不出票」</td><td>手工剧本 6 只候选 + 2 观察</td><td><b>不矛盾</b>：系统读 <code>emotion_day[2026-12-10]</code>，该分区不存在（12-10 未收盘）→ 必然 0 票；本报告用 12-09 收盘事实 + 规则推导</td></tr><tr><td><code>pick --date 2026-12-09</code></td><td>rows=0（<code>strategy_short</code> 无 12-09 分区）</td><td>§1 结论「退潮期只低吸、不接力」</td><td>✅ 一致</td></tr><tr><td>情绪阶段 / 温度</td><td>retreat / T=52.08 / EMA5=50.71 / cap=0.20</td><td>同</td><td>✅</td></tr><tr><td>涨停·连板·首板·最高板</td><td>53 / 15 / 38 / 5</td><td>同</td><td>✅</td></tr><tr><td>三条主线家数</td><td>机器人 12 / 后量子密码 11 / 国产芯片 6（<code>theme_group_day</code> 与 <code>theme_line_day</code> 逐组同值）</td><td>同</td><td>✅</td></tr><tr><td>活跃题材数</td><td>16 组 + 1 未并轨 = 17</td><td>同（§三 表内 16 组 + 未并轨 1 只）</td><td>✅</td></tr><tr><td>仓位上限</td><td>系统 <code>cap=0.20</code></td><td>本报告总仓 ≤30%</td><td>⚠️ <b>主观上浮 10pp</b>（按用户口径放宽，见 §三 注）；要严守系统值就把总仓压到 20%</td></tr></tbody></table>
-<p><b>数字可复核路径</b>：<code>database/market.db</code> 的 `emotion_day / theme_group_day / theme_breadth_day / theme_line_day /</p>
-<p>theme_member_day / limit_stock_day / xq_limit_snap<code>；价格与量能来自 </code>database/hist_kline.db<code> 的 </code>kline_day_2026`。</p>
-<p>买区/止损/T1/T2 全部按 §5.1 公式机械计算，不含人工调价。</p>
-<hr/>
-<h2>九、一句话风控</h2>
-<p><b>今天赚的是「错杀修复 + 龙头回踩」的钱，不是「新高接力」的钱</b>——所以只挂买区、不追价；</p>
-<p>三只持仓上限、单票 5% 止损，跌破就认，不解释。</p></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>盘前报告 2026-12-04</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:18px;background:#f5f6f8;color:#1a1a1a;
+font:15px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+h1{font-size:20px;margin:0 0 4px} h2{font-size:16px;margin:26px 0 10px;
+padding-left:9px;border-left:4px solid #1565c0}
+.hd{background:#fff;border-radius:12px;padding:16px;box-shadow:0 1px 3px #0001}
+.banner{margin-top:10px;padding:10px 12px;border-radius:9px;font-weight:600;
+background:#1565c014;color:#1565c0}
+.grid{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.kv{flex:1 1 150px;background:#fafbfc;border:1px solid #eceff1;border-radius:9px;padding:9px 11px}
+.kv b{display:block;font-size:12px;color:#78909c;font-weight:500}
+.kv span{font-size:17px;font-weight:700}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;
+overflow:hidden;box-shadow:0 1px 3px #0001}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid #eee;font-size:14px}
+th{background:#eceff1;font-weight:600;color:#37474f}
+.card{background:#fff;border-radius:12px;padding:13px 15px;margin-bottom:10px;
+box-shadow:0 1px 3px #0001}
+.cardhead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rk{display:inline-flex;width:22px;height:22px;border-radius:50%;background:#1565c0;
+color:#fff;align-items:center;justify-content:center;font-size:12px;font-weight:700}
+.code{font-weight:700} .nm{font-weight:600}
+.tag{margin-left:auto;font-size:12px;padding:2px 8px;border-radius:20px;
+background:#1565c018;color:#1565c0;font-weight:600}
+.meta{font-size:13px;color:#607d8b;margin-top:5px}
+.zone{margin-top:8px;font-size:15px} .zone b{color:#1565c0;font-size:17px}
+.lvl{font-size:12.5px;color:#78909c;margin-top:4px}
+.why{font-size:13px;color:#455a64;margin-top:7px;padding-top:7px;border-top:1px dashed #eceff1}
+ul{margin:0;padding-left:20px} li{margin:5px 0}
+.muted{color:#90a4ae;font-size:13px}
+.empty{color:#90a4ae;text-align:center;padding:14px}
+.foot{margin-top:26px;font-size:12px;color:#90a4ae}
+</style></head><body>
+<div class="hd"><h1>盘前报告 · 2026-12-04</h1>
+<div class="muted">共振龙头 · 题材前排低吸/接力（不打板）</div>
+<div class="banner">今日不出票：退潮，任何买点都不参与</div>
+<div class="grid">
+  <div class="kv"><b>情绪阶段</b><span>退潮</span></div>
+  <div class="kv"><b>涨停家数</b><span>37</span></div>
+  <div class="kv"><b>1进2 晋级率</b><span>0.081</span></div>
+  <div class="kv"><b>最高连板</b><span>3 板</span></div>
+  <div class="kv"><b>炸板率</b><span>0.422</span></div>
+  <div class="kv"><b>滚动层</b><span style="font-size:14px">持续主线（在既有主线上做前排）</span></div>
+</div></div>
+<h2>热门题材榜</h2>
+<table><thead><tr><th>排名</th><th>题材</th><th>新闻热度</th><th>封板</th>
+<th>新闻条数</th><th>最高板</th></tr></thead>
+<tbody><tr><td>1</td><td><b>量子科技</b></td><td>0.025</td><td>2</td><td>22</td><td>3板</td></tr><tr><td>2</td><td><b>军工</b></td><td>0.004</td><td>2</td><td>4</td><td>2板</td></tr><tr><td>3</td><td><b>网络安全</b></td><td>0.003</td><td>2</td><td>3</td><td>2板</td></tr></tbody></table>
+<h2>前排（题材内前 3 只）</h2>
+<ul><li><b>603232 </b> <span class=muted>量子科技 #1 · 空间龙 · 3板 · 前排分 0.423</span></li><li><b>002268 </b> <span class=muted>量子科技 #2 · 卡位龙·情绪龙 · 2板 · 前排分 0.727</span></li><li><b>001255 </b> <span class=muted>军工 #1 · 空间龙·情绪龙 · 2板 · 前排分 0.356</span></li><li><b>688081 </b> <span class=muted>军工 #2 · 卡位龙·日内龙·先手龙·二波龙 · 1板 · 前排分 0.644</span></li><li><b>688489 </b> <span class=muted>网络安全 #1 · 空间龙·情绪龙 · 2板 · 前排分 0.288</span></li><li><b>300366 </b> <span class=muted>网络安全 #2 · 卡位龙·日内龙·先手龙·二波龙·补涨龙 · 1板 · 前排分 0.526</span></li></ul>
+<h2>明日候选与价位</h2>
+<p class="empty">今日无带买区候选。</p>
+<h2>风险与失效条件</h2>
+<ul>
+<li>只做回调低吸/回踩接力，<b>不打板、不追一字</b>；</li>
+<li>开盘直接封板或高开走强 → 放弃，不追高；</li>
+<li>跌破失效位 = 题材没接住，退出观察；</li>
+<li>情绪转弱（分歧/退潮）时降仓或不做。</li>
+</ul>
+<div class="foot">产物由 script 生成 · 数据日期 2026-12-04 · 参数见 params.json</div>
+</body></html>
