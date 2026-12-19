@@ -138,6 +138,16 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 .tabbar a b{font-size:15px;line-height:1}
 .tabbar a.on{color:var(--brand)}
 .tabbar a.on b{transform:scale(1.08)}
+
+/* ── 窄屏适配补丁（12-11 盘前报告实测 390px 硬伤，随 v2 唯一来源恢复） ── */
+.h-kpi>div{min-width:0}
+.h-kpi b{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.h-kpi small{display:block;margin-left:0;margin-top:1px;font-size:10px;opacity:.85}
+.h-lead{overflow-wrap:anywhere}
+.h-date{white-space:nowrap}
+.h-kpi{flex-wrap:wrap}
+.sc-h .badge{max-width:none;white-space:nowrap}
+.sc-h{row-gap:4px}
 </style></head><body>
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>永杉锂业 · 详情</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="盘前报告_2026-12-18.html">盘前</a></span><span><a href="盘中报告_2026-12-18.html">盘中</a></span><span><a href="收盘报告_2026-12-18.html">收盘</a></span></div></div>
@@ -145,7 +155,7 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 <div class="hero"><div class="h-top"><h1>永杉锂业 <span class="code">603399</span></h1><span class="h-meta"><span class="h-date">基准 2026-12-18 · 适用 2026-12-21</span></span></div>
 <p class="h-lead">P4 形态 · P4 形态命中（成立日 2026-12-18）；确定性 待确认；推演结论 实验形态 P4：12-16 末板、12-17 断板收跌后 12-18 阳线收复末板（收 10.98 &gt; 末板收 10.7；辨识度 59.0（高）；守底 末板日最低价</p>
 <div class="h-kpi"><div><i>介入观察区间</i><b class="num">9.69~10.98</b><small>元</small></div><div><i>守底/失效</i><b class="num">9.69</b><small>末板日最低价</small></div><div><i>连续</i><b class="num">1</b><small>日</small></div></div></div>
-<section class="sec"><div class="sec-t"><h3>状态与题材</h3><span class="badge ghost">观察中</span></div><div class="dstat"><span>题材<b>锂盐+固态电池+定增过会（标签日 2026-12-16）</b></span><span>板块抱团度<b>低</b></span><span>状态<b>active</b></span><span>触发时刻<b>2026-12-19 22:18:55</b></span></div><p class="odet">买点依据（技能结构位口径）：守底=末板日最低价（SKILL pullback：回踩不破末板日低点，锚 9.69）；介入观察区间=[守底, 基准日收盘 10.98]</p>
+<section class="sec"><div class="sec-t"><h3>状态与题材</h3><span class="badge up">已到介入点</span></div><div class="dstat"><span>题材<b>锂盐+固态电池+定增过会（标签日 2026-12-16）</b></span><span>板块抱团度<b>低</b></span><span>状态<b>triggered</b></span><span>触发时刻<b>2026-12-19 22:20:41</b></span></div><p class="odet">买点依据（技能结构位口径）：守底=末板日最低价（SKILL pullback：回踩不破末板日低点，锚 9.69）；介入观察区间=[守底, 基准日收盘 10.98]</p>
 <div class="subh">近 30 日收盘（事实线）</div><svg viewBox="0 0 350 80" style="width:100%;height:80px"><polyline points="0.0,23.5 11.7,21.1 23.4,14.1 35.2,20.8 46.9,26.6 58.6,37.9 70.3,39.3 82.1,41.5 93.8,51.5 105.5,67.5 117.2,58.4 129.0,53.7 140.7,65.9 152.4,70.0 164.1,53.1 175.9,42.9 187.6,45.4 199.3,40.4 211.0,35.4 222.8,53.1 234.5,58.4 246.2,46.8 257.9,49.8 269.7,44.6 281.4,48.7 293.1,41.8 304.8,43.7 316.6,16.6 328.3,21.6 340.0,10.0" fill="none" stroke="var(--brand)" stroke-width="2"/></svg><p class="meta">2026-11-09 ~ 2026-12-18 · 最低 8.81 / 最高 10.98</p>
 </section>
 <section class="sec"><div class="sec-t"><h3>妖股辨识度</h3><span class="badge brand">总分 59.0 / 100 · 高</span></div>
@@ -163,4 +173,4 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 <p class="meta">推演为定性维度列示（情绪/资金/龙头战法），非预测、非交易指令。</p>
 <div class="subh">缺口与未知</div><ul class="rules"><li>603399.fundamental.pe：数据源字段为空</li><li>603399.theme：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
 </section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-19 22:20</div></body></html>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-19 22:36</div></body></html>

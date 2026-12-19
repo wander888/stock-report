@@ -138,6 +138,16 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 .tabbar a b{font-size:15px;line-height:1}
 .tabbar a.on{color:var(--brand)}
 .tabbar a.on b{transform:scale(1.08)}
+
+/* ── 窄屏适配补丁（12-11 盘前报告实测 390px 硬伤，随 v2 唯一来源恢复） ── */
+.h-kpi>div{min-width:0}
+.h-kpi b{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.h-kpi small{display:block;margin-left:0;margin-top:1px;font-size:10px;opacity:.85}
+.h-lead{overflow-wrap:anywhere}
+.h-date{white-space:nowrap}
+.h-kpi{flex-wrap:wrap}
+.sc-h .badge{max-width:none;white-space:nowrap}
+.sc-h{row-gap:4px}
 </style></head><body>
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>东信和平 · 详情</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="盘前报告_2026-12-18.html">盘前</a></span><span><a href="盘中报告_2026-12-18.html">盘中</a></span><span><a href="收盘报告_2026-12-18.html">收盘</a></span></div></div>
@@ -163,4 +173,4 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 <p class="meta">推演为定性维度列示（情绪/资金/龙头战法），非预测、非交易指令。</p>
 <div class="subh">缺口与未知</div><ul class="rules"><li>002017.emotion.theme_stage：题材阶段未知（无对应线情感表）</li></ul>
 </section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-19 22:20</div></body></html>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-19 22:36</div></body></html>

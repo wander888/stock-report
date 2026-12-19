@@ -138,21 +138,31 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 .tabbar a b{font-size:15px;line-height:1}
 .tabbar a.on{color:var(--brand)}
 .tabbar a.on b{transform:scale(1.08)}
+
+/* ── 窄屏适配补丁（12-11 盘前报告实测 390px 硬伤，随 v2 唯一来源恢复） ── */
+.h-kpi>div{min-width:0}
+.h-kpi b{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.h-kpi small{display:block;margin-left:0;margin-top:1px;font-size:10px;opacity:.85}
+.h-lead{overflow-wrap:anywhere}
+.h-date{white-space:nowrap}
+.h-kpi{flex-wrap:wrap}
+.sc-h .badge{max-width:none;white-space:nowrap}
+.sc-h{row-gap:4px}
 </style></head><body>
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>七日复盘 · 四维</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="#sec-emo7">情绪周期</a></span><span><a href="#sec-line7">题材轮动</a></span><span><a href="#sec-cand7">候选触发</a></span><span><a href="#sec-judge7">预判对照</a></span></div></div>
 <div class="wrap" id="top">
-<div class="hero"><div class="h-top"><h1>七日复盘 · 2026-12-18</h1><span class="h-meta"><span class="h-date">报告生成 2026-12-19 22:20</span></span></div>
+<div class="hero"><div class="h-top"><h1>七日复盘 · 2026-12-18</h1><span class="h-meta"><span class="h-date">报告生成 2026-12-19 22:36</span></span></div>
 <p class="h-lead">窗口 <b>2026-12-10 ~ 2026-12-18</b>（n=7 个交易日） · 四维：情绪周期 / 题材轮动 / 候选触发 / 预判对照（事实复盘，非胜率统计）</p></div>
-<section class="sec" id="sec-emo7"><div class="sec-t"><h3>一、情绪周期（7 日）</h3></div><table><tr><th>日期</th><th>阶段</th><th>涨停</th><th>跌停</th><th>炸板率</th><th>最高板</th><th>昨涨停今表现</th></tr>
-<tr><td><b>2026-12-10</b></td><td>分化</td><td class='num up'>59</td><td class='num dn'>2</td><td class='num'>35.2%</td><td class='num'>4</td><td class='num'>0.03%</td></tr>
-<tr><td><b>2026-12-11</b></td><td>加速</td><td class='num up'>57</td><td class='num dn'>7</td><td class='num'>26.9%</td><td class='num'>5</td><td class='num'>0.02%</td></tr>
-<tr><td><b>2026-12-14</b></td><td>加速</td><td class='num up'>51</td><td class='num dn'>16</td><td class='num'>50.0%</td><td class='num'>6</td><td class='num'>0.03%</td></tr>
-<tr><td><b>2026-12-15</b></td><td>退潮</td><td class='num up'>41</td><td class='num dn'>42</td><td class='num'>43.1%</td><td class='num'>3</td><td class='num'>0.00%</td></tr>
-<tr><td><b>2026-12-16</b></td><td>退潮</td><td class='num up'>34</td><td class='num dn'>37</td><td class='num'>44.3%</td><td class='num'>3</td><td class='num'>0.01%</td></tr>
-<tr><td><b>2026-12-17</b></td><td>修复</td><td class='num up'>50</td><td class='num dn'>25</td><td class='num'>37.5%</td><td class='num'>4</td><td class='num'>0.02%</td></tr>
-<tr><td><b>2026-12-18</b></td><td>分化</td><td class='num up'>57</td><td class='num dn'>21</td><td class='num'>26.9%</td><td class='num'>3</td><td class='num'>0.02%</td></tr>
-</table></section>
+<section class="sec" id="sec-emo7"><div class="sec-t"><h3>一、情绪周期（7 日）</h3></div><div class="card-list">
+<div class="sc"><div class="sc-h"><span class="nm">2026-12-10</span><span class="sp"></span><span class="badge brand">分化</span></div><div class="sc-meta"><span class="tag-red">涨停 59</span><span class="tag-green">跌停 2</span><span class="tag-gray">炸板率 35.2%</span><span class="tag-gray">最高板 4</span><span class="tag-up">昨涨停今表现 +0.03%</span></div></div>
+<div class="sc"><div class="sc-h"><span class="nm">2026-12-11</span><span class="sp"></span><span class="badge brand">加速</span></div><div class="sc-meta"><span class="tag-red">涨停 57</span><span class="tag-green">跌停 7</span><span class="tag-gray">炸板率 26.9%</span><span class="tag-gray">最高板 5</span><span class="tag-up">昨涨停今表现 +0.02%</span></div></div>
+<div class="sc"><div class="sc-h"><span class="nm">2026-12-14</span><span class="sp"></span><span class="badge brand">加速</span></div><div class="sc-meta"><span class="tag-red">涨停 51</span><span class="tag-green">跌停 16</span><span class="tag-gray">炸板率 50.0%</span><span class="tag-gray">最高板 6</span><span class="tag-up">昨涨停今表现 +0.03%</span></div></div>
+<div class="sc"><div class="sc-h"><span class="nm">2026-12-15</span><span class="sp"></span><span class="badge brand">退潮</span></div><div class="sc-meta"><span class="tag-red">涨停 41</span><span class="tag-green">跌停 42</span><span class="tag-gray">炸板率 43.1%</span><span class="tag-gray">最高板 3</span><span class="tag-up">昨涨停今表现 +0.00%</span></div></div>
+<div class="sc"><div class="sc-h"><span class="nm">2026-12-16</span><span class="sp"></span><span class="badge brand">退潮</span></div><div class="sc-meta"><span class="tag-red">涨停 34</span><span class="tag-green">跌停 37</span><span class="tag-gray">炸板率 44.3%</span><span class="tag-gray">最高板 3</span><span class="tag-up">昨涨停今表现 +0.01%</span></div></div>
+<div class="sc"><div class="sc-h"><span class="nm">2026-12-17</span><span class="sp"></span><span class="badge brand">修复</span></div><div class="sc-meta"><span class="tag-red">涨停 50</span><span class="tag-green">跌停 25</span><span class="tag-gray">炸板率 37.5%</span><span class="tag-gray">最高板 4</span><span class="tag-up">昨涨停今表现 +0.02%</span></div></div>
+<div class="sc"><div class="sc-h"><span class="nm">2026-12-18</span><span class="sp"></span><span class="badge brand">分化</span></div><div class="sc-meta"><span class="tag-red">涨停 57</span><span class="tag-green">跌停 21</span><span class="tag-gray">炸板率 26.9%</span><span class="tag-gray">最高板 3</span><span class="tag-up">昨涨停今表现 +0.02%</span></div></div>
+</div></section>
 <section class="sec" id="sec-line7"><div class="sec-t"><h3>二、题材轮动（每日热度前 3 线）</h3></div>
 <div class="odet"><b>2026-12-10</b>：半导体(3板)；机器人(2板)；大消费(4板)</div>
 <div class="odet"><b>2026-12-11</b>：机器人(3板)；大消费(5板)；AI应用(2板)</div>
@@ -163,32 +173,32 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 <div class="odet"><b>2026-12-18</b>：无热度线</div>
 </section>
 <section class="sec" id="sec-cand7"><div class="sec-t"><h3>三、候选触发情况（7 日窗口）</h3></div>
-<table><tr><th>选中日</th><th>个股</th><th>形态</th><th>连续</th><th>状态</th><th>触发时刻</th></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_000572.html'><b>000572</b></a></td><td>P10</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_000573.html'><b>000573</b></a></td><td>P6</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_000721.html'><b>000721</b></a></td><td>P8</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_000888.html'><b>000888</b></a></td><td>P6</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_000888.html'><b>000888</b></a></td><td>P8</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_002017.html'><b>002017</b></a></td><td>P6</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_002017.html'><b>002017</b></a></td><td>P8</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_002641.html'><b>002641</b></a></td><td>P11</td><td class='num'>1</td><td>已触发</td><td class='meta'>2026-12-19 22:20:41</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_600103.html'><b>600103</b></a></td><td>P2</td><td class='num'>1</td><td>已触发</td><td class='meta'>2026-12-19 22:20:41</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_600475.html'><b>600475</b></a></td><td>P7</td><td class='num'>1</td><td>已触发</td><td class='meta'>2026-12-19 22:20:41</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_600592.html'><b>600592</b></a></td><td>P6</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_600712.html'><b>600712</b></a></td><td>P8</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_600719.html'><b>600719</b></a></td><td>P10</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_600793.html'><b>600793</b></a></td><td>P2</td><td class='num'>1</td><td>已触发</td><td class='meta'>2026-12-19 22:20:41</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_600868.html'><b>600868</b></a></td><td>P10</td><td class='num'>1</td><td>已触发</td><td class='meta'>2026-12-19 22:20:41</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_600903.html'><b>600903</b></a></td><td>P10</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_601579.html'><b>601579</b></a></td><td>P8</td><td class='num'>1</td><td>已触发</td><td class='meta'>2026-12-19 22:20:41</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_601908.html'><b>601908</b></a></td><td>P1</td><td class='num'>1</td><td>已触发</td><td class='meta'>2026-12-19 22:20:41</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_603051.html'><b>603051</b></a></td><td>P6</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_603098.html'><b>603098</b></a></td><td>P6</td><td class='num'>1</td><td>观察中</td><td class='meta'>—</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_603399.html'><b>603399</b></a></td><td>P4</td><td class='num'>1</td><td>已触发</td><td class='meta'>2026-12-19 22:20:41</td></tr>
-<tr><td>2026-12-21</td><td><a class='cd-link' href='个股详情_603755.html'><b>603755</b></a></td><td>P7</td><td class='num'>1</td><td>已触发</td><td class='meta'>2026-12-19 22:20:41</td></tr>
-</table>
+<div class="card-list">
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_000572.html"><span class="nm">000572</span></a><span class="code">P10 底部天量启动</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_000573.html"><span class="nm">000573</span></a><span class="code">P6 双响炮</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_000721.html"><span class="nm">000721</span></a><span class="code">P8 恐慌洗盘承接</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_000888.html"><span class="nm">000888</span></a><span class="code">P6 双响炮</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_000888.html"><span class="nm">000888</span></a><span class="code">P8 恐慌洗盘承接</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_002017.html"><span class="nm">002017</span></a><span class="code">P6 双响炮</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_002017.html"><span class="nm">002017</span></a><span class="code">P8 恐慌洗盘承接</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_002641.html"><span class="nm">002641</span></a><span class="code">P11 首板天量分歧反包</span><span class="sp"></span><span class="badge brand">已触发</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 2026-12-19 22:20:41</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_600103.html"><span class="nm">600103</span></a><span class="code">P2 昨放量下探末板收回·今缩量阳线低点抬高</span><span class="sp"></span><span class="badge brand">已触发</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 2026-12-19 22:20:41</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_600475.html"><span class="nm">600475</span></a><span class="code">P7 首板缩量蓄势</span><span class="sp"></span><span class="badge brand">已触发</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 2026-12-19 22:20:41</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_600592.html"><span class="nm">600592</span></a><span class="code">P6 双响炮</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_600712.html"><span class="nm">600712</span></a><span class="code">P8 恐慌洗盘承接</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_600719.html"><span class="nm">600719</span></a><span class="code">P10 底部天量启动</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_600793.html"><span class="nm">600793</span></a><span class="code">P2 昨放量下探末板收回·今缩量阳线低点抬高</span><span class="sp"></span><span class="badge brand">已触发</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 2026-12-19 22:20:41</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_600868.html"><span class="nm">600868</span></a><span class="code">P10 底部天量启动</span><span class="sp"></span><span class="badge brand">已触发</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 2026-12-19 22:20:41</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_600903.html"><span class="nm">600903</span></a><span class="code">P10 底部天量启动</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_601579.html"><span class="nm">601579</span></a><span class="code">P8 恐慌洗盘承接</span><span class="sp"></span><span class="badge brand">已触发</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 2026-12-19 22:20:41</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_601908.html"><span class="nm">601908</span></a><span class="code">P1 前排留存持续收缩（原始七项）</span><span class="sp"></span><span class="badge brand">已触发</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 2026-12-19 22:20:41</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_603051.html"><span class="nm">603051</span></a><span class="code">P6 双响炮</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_603098.html"><span class="nm">603098</span></a><span class="code">P6 双响炮</span><span class="sp"></span><span class="badge ghost">观察中</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 —</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_603399.html"><span class="nm">603399</span></a><span class="code">P4 断板收跌·今阳线收复末板</span><span class="sp"></span><span class="badge brand">已触发</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 2026-12-19 22:20:41</span></div></div>
+<div class="sc"><div class="sc-h"><a class="cd-link" href="个股详情_603755.html"><span class="nm">603755</span></a><span class="code">P7 首板缩量蓄势</span><span class="sp"></span><span class="badge brand">已触发</span></div><div class="sc-meta"><span>选中 2026-12-21</span><span>连续 1 日</span><span>触发时刻 2026-12-19 22:20:41</span></div></div>
+</div>
 </section>
 <section class="sec" id="sec-judge7"><div class="sec-t"><h3>四、预判对照（逐日事实行，非胜率统计）</h3></div>
 <p class="note">窗口内无推演结果可对照（12-14..12-17 推演未产出）。</p>
 </section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 预判对照只列事实行（预判分支 vs 次日开收方向），不统计命中率/胜率，不构成收益推断 · 生成 2026-12-19 22:20</div><nav class="tabbar"><div class="inner"><a class="" href="index.html"><b>⌂</b><span>首页</span></a><a class="" href="盘前报告_2026-12-18.html"><b>◐</b><span>盘前</span></a><a class="" href="盘中报告_2026-12-18.html"><b>≈</b><span>盘中</span></a><a class="" href="收盘报告_2026-12-18.html"><b>◉</b><span>收盘</span></a><a class="on" href="七日复盘_2026-12-18.html"><b>⋮</b><span>七日</span></a></div></nav></body></html>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 预判对照只列事实行（预判分支 vs 次日开收方向），不统计命中率/胜率，不构成收益推断 · 生成 2026-12-19 22:36</div><nav class="tabbar"><div class="inner"><a class="" href="index.html"><b>⌂</b><span>首页</span></a><a class="" href="盘前报告_2026-12-18.html"><b>◐</b><span>盘前</span></a><a class="" href="盘中报告_2026-12-18.html"><b>≈</b><span>盘中</span></a><a class="" href="收盘报告_2026-12-18.html"><b>◉</b><span>收盘</span></a><a class="on" href="七日复盘_2026-12-18.html"><b>⋮</b><span>七日</span></a></div></nav></body></html>
