@@ -49,7 +49,7 @@ h2,h3{margin:0}
 .hero .h-kpi small{font-size:11px;font-weight:600;margin-left:2px;color:rgba(255,255,255,.75)}
 .sec{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-lg);padding:var(--pad-card);margin-top:var(--gap-sec);box-shadow:var(--sh-2)}
 .sec-t{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s2);margin-bottom:var(--s3)}
-.sec-t h2,.sec-t h3{font-size:15px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:6px}
+.sec-t h2,.sec-t h3{font-size:15px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:6px;flex:1;min-width:0}
 .sec-t h2::before,.sec-t h3::before{content:'';width:3px;height:12px;border-radius:2px;background:var(--brand);flex:none}
 .subh{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--tx-2);background:var(--surface-sunk);border-radius:var(--r-sm);padding:5px 10px;margin:8px 0 6px}
 .subh::before{content:'';width:3px;height:11px;border-radius:2px;background:var(--brand);flex:none}
@@ -103,7 +103,7 @@ h2,h3{margin:0}
 .tag.up::before{background:var(--up)} .tag.dn::before{background:var(--dn)} .tag.warn::before{background:var(--warn)}
 .tag-red{background:var(--up-bg);color:var(--up);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
 .tag-green{background:var(--dn-bg);color:var(--dn);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
-.tag-amber{background:var(--warn-bg);color:var(--warn);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700;white-space:nowrap}
+.tag-amber{background:var(--warn-bg);color:var(--warn);border-radius:5px;padding:3px 8px;font-size:11px;font-weight:700;word-break:break-word;overflow-wrap:anywhere;line-height:1.5}
 .tag-gray{background:var(--flat-bg);color:var(--tx-2);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
 .badge{display:inline-flex;align-items:center;gap:3px;font-size:10.5px;font-weight:600;border-radius:5px;padding:1.5px 6px;white-space:nowrap;line-height:1.5}
 .badge.up{background:var(--up-bg);color:var(--up)} .badge.dn{background:var(--dn-bg);color:var(--dn)}
@@ -174,7 +174,7 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 <div class="subh">题材与催化</div><div class="sc-meta"><span class="tag-red">首封 10:15:49</span><span class="tag-red"> 1 连板</span><span class="tag-gray">首板</span><span>电子皮肤+人形机器人+回购</span></div><div class="card-list" style="margin-top:6px"><div class="sc"><div class="sc-h"><span class="nm" style="font-size:13px">鹿山新材:广州鹿山新材料股份有限公司关于以集中竞价交易方式回购公司股份的进展公告</span><span class="sp"></span><span class="badge ghost">资讯</span></div><div class="sc-meta"><span>market.announcement_day url=https://data.eastmoney.com/notices/detail/603051/AN202612021832299903.html</span><span>2026-12-08</span></div></div></div>
 <div class="subh">近期走势（近 10 日收盘/涨跌幅）</div><div class="sc-meta"><span class="tag dn">12-07 收24.38 -3.8%</span><span class="tag up">12-08 收26.82 +10.0%</span><span class="tag up">12-09 收29.10 +8.5%</span><span class="tag dn">12-10 收28.30 -2.8%</span><span class="tag dn">12-11 收27.60 -2.5%</span><span class="tag up">12-14 收29.49 +6.8%</span><span class="tag dn">12-15 收29.02 -1.6%</span><span class="tag up">12-16 收29.40 +1.3%</span><span class="tag up">12-17 收32.34 +10.0%</span><span class="tag dn">12-18 收32.17 -0.5%</span></div>
 <div class="subh">情绪面</div><div class="sc-meta"><span class="tag">涨停 57</span><span class="tag">跌停 21</span><span class="tag">炸板 21</span><span class="tag">最高板 3</span><span class="tag">上涨占比 30.2%</span><span class="tag up">昨涨停今表现 +0.02%</span><span class="tag">炸板率 26.9%</span><span class="tag">梯队 1板×46/2板×9/3板×2</span><span class="tag">本地标签 分化</span></div>
-<div class="subh">基本面（东财 F10 三季报 · 仅供参考）</div><div class="dstat"><span>EPS<b class="num">0.38 元/股</b><i>2026-09-30</i></span><span>归母净利<b class="num">61,929,157.3 元</b><i>2026-09-30</i></span><span>扣非净利<b class="num">46,702,411.01 元</b><i>2026-09-30</i></span><span>经营现金流<b class="num">40,399,644.99 元</b><i>2026-09-30</i></span><span>未分配利润<b class="num">332,808,049.38 元</b><i>2026-09-30</i></span><span>PE(TTM)<b>未知</b></span><span>流动比率<b class="num">3.31 倍</b><i>2026-09-30</i></span></div>
-<div class="subh">缺口与未知</div><div class="sc-meta"><span class="tag-amber">603051.fundamental.pe：数据源字段为空</span><span class="tag-amber">603051.emotion.theme_stage：题材阶段未知（无对应线情感表）</span></div>
-<p class="meta">推演为定性维度列示（情绪/资金/龙头战法），非预测、非交易指令。</p></section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-19 23:09</div></body></html>
+<div class="subh">基本面（东财 F10 三季报 · 仅供参考）</div><div class="dstat"><span>EPS<b class="num">0.38 元/股</b><i>2026-09-30</i></span><span>归母净利<b class="num">6192.92 万</b><i>2026-09-30</i></span><span>扣非净利<b class="num">4670.24 万</b><i>2026-09-30</i></span><span>经营现金流<b class="num">4039.96 万</b><i>2026-09-30</i></span><span>未分配利润<b class="num">3.33 亿</b><i>2026-09-30</i></span><span>流动比率<b class="num">3.31 倍</b><i>2026-09-30</i></span><span><i>PE(TTM)：未知（数据源未覆盖）</i></span></div>
+<div class="subh">缺口与未知</div><div class="sc-meta"><span class="tag-amber">基本面 · PE：数据源字段为空</span><span class="tag-amber">情绪面 · 题材阶段：题材阶段未知（无对应线情感表）</span></div>
+</section>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-20 00:10</div></body></html>

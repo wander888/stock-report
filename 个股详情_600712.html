@@ -49,7 +49,7 @@ h2,h3{margin:0}
 .hero .h-kpi small{font-size:11px;font-weight:600;margin-left:2px;color:rgba(255,255,255,.75)}
 .sec{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-lg);padding:var(--pad-card);margin-top:var(--gap-sec);box-shadow:var(--sh-2)}
 .sec-t{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s2);margin-bottom:var(--s3)}
-.sec-t h2,.sec-t h3{font-size:15px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:6px}
+.sec-t h2,.sec-t h3{font-size:15px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:6px;flex:1;min-width:0}
 .sec-t h2::before,.sec-t h3::before{content:'';width:3px;height:12px;border-radius:2px;background:var(--brand);flex:none}
 .subh{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--tx-2);background:var(--surface-sunk);border-radius:var(--r-sm);padding:5px 10px;margin:8px 0 6px}
 .subh::before{content:'';width:3px;height:11px;border-radius:2px;background:var(--brand);flex:none}
@@ -103,7 +103,7 @@ h2,h3{margin:0}
 .tag.up::before{background:var(--up)} .tag.dn::before{background:var(--dn)} .tag.warn::before{background:var(--warn)}
 .tag-red{background:var(--up-bg);color:var(--up);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
 .tag-green{background:var(--dn-bg);color:var(--dn);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
-.tag-amber{background:var(--warn-bg);color:var(--warn);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700;white-space:nowrap}
+.tag-amber{background:var(--warn-bg);color:var(--warn);border-radius:5px;padding:3px 8px;font-size:11px;font-weight:700;word-break:break-word;overflow-wrap:anywhere;line-height:1.5}
 .tag-gray{background:var(--flat-bg);color:var(--tx-2);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
 .badge{display:inline-flex;align-items:center;gap:3px;font-size:10.5px;font-weight:600;border-radius:5px;padding:1.5px 6px;white-space:nowrap;line-height:1.5}
 .badge.up{background:var(--up-bg);color:var(--up)} .badge.dn{background:var(--dn-bg);color:var(--dn)}
@@ -174,7 +174,7 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 <div class="subh">题材与催化</div><div class="sc-meta"><span class="tag-red">首封 09:31:02</span><span class="tag-red"> 4 连板</span><span class="tag-gray">6天4板</span><span>百货零售+中华老字号+平陆运河</span></div><div class="card-list" style="margin-top:6px"><div class="sc"><div class="sc-h"><span class="nm" style="font-size:13px">南宁百货:南宁百货大楼股份有限公司关于公开挂牌转让参股公司股权的进展公告</span><span class="sp"></span><span class="badge ghost">资讯</span></div><div class="sc-meta"><span>eastmoney:np-anotice-stock</span><span>2026-12-16</span></div></div><div class="sc"><div class="sc-h"><span class="nm" style="font-size:13px">南宁百货:南宁产投集团关于南宁百货股票交易异常波动的复函</span><span class="sp"></span><span class="badge dn">风险提示</span></div><div class="sc-meta"><span>eastmoney:np-anotice-stock</span><span>2026-12-12</span></div></div><div class="sc"><div class="sc-h"><span class="nm" style="font-size:13px">南宁百货:南宁百货大楼股份有限公司股票交易异常波动公告</span><span class="sp"></span><span class="badge dn">风险提示</span></div><div class="sc-meta"><span>eastmoney:np-anotice-stock</span><span>2026-12-12</span></div></div></div>
 <div class="subh">近期走势（近 10 日收盘/涨跌幅）</div><div class="sc-meta"><span class="tag ">12-07 收4.13 +0.0%</span><span class="tag up">12-08 收4.54 +9.9%</span><span class="tag dn">12-09 收4.23 -6.8%</span><span class="tag up">12-10 收4.65 +9.9%</span><span class="tag up">12-11 收5.12 +10.1%</span><span class="tag dn">12-14 收5.02 -1.9%</span><span class="tag up">12-15 收5.52 +10.0%</span><span class="tag dn">12-16 收4.97 -10.0%</span><span class="tag dn">12-17 收4.90 -1.4%</span><span class="tag up">12-18 收5.10 +4.1%</span></div>
 <div class="subh">情绪面</div><div class="sc-meta"><span class="tag">涨停 57</span><span class="tag">跌停 21</span><span class="tag">炸板 21</span><span class="tag">最高板 3</span><span class="tag">上涨占比 30.2%</span><span class="tag up">昨涨停今表现 +0.02%</span><span class="tag">炸板率 26.9%</span><span class="tag">梯队 1板×46/2板×9/3板×2</span><span class="tag">本地标签 分化</span></div>
-<div class="subh">基本面（东财 F10 三季报 · 仅供参考）</div><div class="dstat"><span>EPS<b class="num">-0.01 元/股</b><i>2026-09-30</i></span><span>归母净利<b class="num">-5,235,435.39 元</b><i>2026-09-30</i></span><span>扣非净利<b class="num">-8,985,134.25 元</b><i>2026-09-30</i></span><span>经营现金流<b class="num">-12,677,647.23 元</b><i>2026-09-30</i></span><span>未分配利润<b class="num">-223,523,482.35 元</b><i>2026-09-30</i></span><span>PE(TTM)<b>未知</b></span><span>流动比率<b class="num">0.7 倍</b><i>2026-09-30</i></span></div>
-<div class="subh">缺口与未知</div><div class="sc-meta"><span class="tag-amber">600712.fundamental.pe：亏损，PE(TTM) 不适用</span><span class="tag-amber">600712.emotion.theme_stage：题材阶段未知（无对应线情感表）</span></div>
-<p class="meta">推演为定性维度列示（情绪/资金/龙头战法），非预测、非交易指令。</p></section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-19 23:09</div></body></html>
+<div class="subh">基本面（东财 F10 三季报 · 仅供参考）</div><div class="dstat"><span>EPS<b class="num">-0.01 元/股</b><i>2026-09-30</i></span><span>归母净利<b class="num">-523.54 万</b><i>2026-09-30</i></span><span>扣非净利<b class="num">-898.51 万</b><i>2026-09-30</i></span><span>经营现金流<b class="num">-1267.76 万</b><i>2026-09-30</i></span><span>未分配利润<b class="num">-2.24 亿</b><i>2026-09-30</i></span><span>流动比率<b class="num">0.7 倍</b><i>2026-09-30</i></span><span><i>PE(TTM)：未知（数据源未覆盖）</i></span></div>
+<div class="subh">缺口与未知</div><div class="sc-meta"><span class="tag-amber">基本面 · PE：亏损，PE(TTM) 不适用</span><span class="tag-amber">情绪面 · 题材阶段：题材阶段未知（无对应线情感表）</span></div>
+</section>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-20 00:10</div></body></html>
