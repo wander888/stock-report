@@ -49,7 +49,7 @@ h2,h3{margin:0}
 .hero .h-kpi small{font-size:11px;font-weight:600;margin-left:2px;color:rgba(255,255,255,.75)}
 .sec{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-lg);padding:var(--pad-card);margin-top:var(--gap-sec);box-shadow:var(--sh-2)}
 .sec-t{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s2);margin-bottom:var(--s3)}
-.sec-t h2,.sec-t h3{font-size:15px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:6px}
+.sec-t h2,.sec-t h3{font-size:15px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:6px;flex:1;min-width:0}
 .sec-t h2::before,.sec-t h3::before{content:'';width:3px;height:12px;border-radius:2px;background:var(--brand);flex:none}
 .subh{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--tx-2);background:var(--surface-sunk);border-radius:var(--r-sm);padding:5px 10px;margin:8px 0 6px}
 .subh::before{content:'';width:3px;height:11px;border-radius:2px;background:var(--brand);flex:none}
@@ -93,7 +93,9 @@ h2,h3{margin:0}
 .rail .lbls{display:flex;justify-content:space-between;gap:4px;margin-top:7px;font-size:10px;color:var(--tx-3);line-height:1.4}
 .rail .lbls>span{white-space:nowrap}
 .rail .lbls b{display:block;font-size:11px;font-weight:700}
-.rail .lbls .c-dn b{color:var(--dn)} .rail .lbls .c-bz b{color:var(--brand)} .rail .lbls .c-tg b{color:var(--warn)}
+.rail .lbls .c-dn b{color:var(--dn)} .rail .lbls .c-bz b{color:var(--brand)} .rail .lbls .c-tg b{color:var(--warn)} .rail .lbls .c-cap b{color:var(--up)}
+.rail .warnzone{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(45deg,rgba(224,57,62,.16),rgba(224,57,62,.16) 3px,rgba(224,57,62,.05) 3px,rgba(224,57,62,.05) 6px);border-radius:3px}
+.rail .capline{position:absolute;top:-3px;bottom:-3px;width:2px;border-radius:1px;background:var(--up)}
 .rail .lbls .c-bz{text-align:center} .rail .lbls .c-tg{text-align:right}
 .sc-foot{display:flex;align-items:center;gap:var(--s2) var(--s3);flex-wrap:wrap;margin-top:10px;padding-top:9px;border-top:1px dashed var(--bd);font-size:var(--fs-xs);color:var(--tx-3)}
 .sc-foot .sp{flex:1}
@@ -103,7 +105,7 @@ h2,h3{margin:0}
 .tag.up::before{background:var(--up)} .tag.dn::before{background:var(--dn)} .tag.warn::before{background:var(--warn)}
 .tag-red{background:var(--up-bg);color:var(--up);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
 .tag-green{background:var(--dn-bg);color:var(--dn);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
-.tag-amber{background:var(--warn-bg);color:var(--warn);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700;white-space:nowrap}
+.tag-amber{background:var(--warn-bg);color:var(--warn);border-radius:5px;padding:3px 8px;font-size:11px;font-weight:700;word-break:break-word;overflow-wrap:anywhere;line-height:1.5}
 .tag-gray{background:var(--flat-bg);color:var(--tx-2);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
 .badge{display:inline-flex;align-items:center;gap:3px;font-size:10.5px;font-weight:600;border-radius:5px;padding:1.5px 6px;white-space:nowrap;line-height:1.5}
 .badge.up{background:var(--up-bg);color:var(--up)} .badge.dn{background:var(--dn-bg);color:var(--dn)}
@@ -151,11 +153,26 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 .ssr .ssm b{overflow:hidden;text-overflow:ellipsis}
 .sc-h .badge{max-width:none;white-space:nowrap}
 .sc-h{row-gap:4px}
+
+/* ── 图表化组件（2026-12-20 五轮精修：文字→图表、新闻可点击） ── */
+.kbars{display:flex;flex-direction:column;gap:7px;margin-top:8px}
+.kbar{display:flex;align-items:center;gap:8px;font-size:12px}
+.kbar .kl{width:66px;flex:none;color:var(--tx-2);font-size:11.5px}
+.kbar .ktrack{flex:1;height:10px;background:var(--surface-sunk);border-radius:5px;overflow:hidden}
+.kbar .ktrack i{display:block;height:100%;border-radius:5px;background:var(--brand)}
+.mbar .mtrack i.up{background:var(--up)}
+.mbar .mtrack i.dn{background:var(--dn)}
+.kbar b{flex:none;min-width:60px;text-align:right;font-size:12px}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.links a{font-size:11.5px;font-weight:700;color:var(--brand);background:var(--surface-sunk);border-radius:6px;padding:4px 10px;text-decoration:none;border:1px solid var(--bd)}
+a.cat-link{color:inherit;text-decoration:none;display:block}
+a.tag.tag-brand{color:var(--brand);background:var(--surface-sunk);border:1px solid var(--bd);text-decoration:none;font-weight:700}
+a.tag.tag-brand:active{background:var(--brand);color:#fff}
 </style></head><body>
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>收盘 · 2026-12-18</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="#sec-fup">今日复盘</a></span><span><a href="#sec-next">明日预判</a></span><span><a href="七日复盘_2026-12-18.html">七日复盘</a></span><span><a href="盘前报告_2026-12-18.html">盘前报告</a></span></div></div>
 <div class="wrap" id="top">
-<div class="hero"><div class="h-top"><h1>收盘作战 · 2026-12-18</h1><span class="h-meta"><span class="h-date">报告生成 2026-12-19 23:09</span></span></div>
+<div class="hero"><div class="h-top"><h1>收盘作战 · 2026-12-18</h1><span class="h-meta"><span class="h-date">报告生成 2026-12-20 00:45</span></span></div>
 <p class="h-lead">今日复盘（事实） · 明日预判（<b>方向性推演</b>）</p>
 <div class="h-kpi"><div><i>情绪阶段</i><b>分化</b><small>今日</small></div><div><i>形态命中</i><b class="num">22</b><small>条</small></div><div><i>推演通过</i><b class="num">22</b><small>条</small></div></div></div>
 <section class="sec" id="sec-fup"><div class="sec-t"><h3>一、今日复盘</h3><span class="badge ghost">事实列示 · 非出手信号</span></div>
@@ -903,4 +920,4 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 <ul class="rules"><li>情绪面：12-18 市场本地标签分化：涨停 57 / 跌停 21 / 炸板 21，最高 3 板，昨涨停今表现 +2.20%，炸板率 26.9%，上涨家数占比 30.2%，无题材线通过热度闸（组层最高封板仅 3 家）；地下管网/塑料管道题材无组层归属，分化日个股回踩，情绪无主线。</li><li>资金流动：12-16 首板换手 1.1%、封单额 1.34 亿元；12-17 天量 7226 万股为 20 日均量 8.65 倍，12-18 缩量至 5394 万股（0.75×）收 -4.02% 回踩，量能收缩符合预期。</li><li>龙头战法：历史妖股（最高 5 连板、涨停 43 次、3+ 连板段 4 段），当前非妖股（近 5 日 1 涨停）；辨识度 47 分中，属底部首板分歧后的预备观察标的，无龙头地位。</li><li>定级依据：P11 的 D0/D1/D2 前置条件成立、状态为预备；确认信号（缩量涨停反包）未发生。</li><li>失效条件：若收盘跌破启动位 3.21 元则形态失效；确认窗口（3 日）内未出现缩量涨停反包则预备失败。</li><li>disclaimer：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
 <p class="meta">方向=延续/震荡/转弱三分支定性推演；不构成预测承诺，无目标价与收益表述。</p></div></details>
 </section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 明日预判为方向性推演（延续/震荡/转弱），不含价位/幅度/收益 · 生成 2026-12-19 23:09</div><nav class="tabbar"><div class="inner"><a class="" href="index.html"><b>⌂</b><span>首页</span></a><a class="" href="盘前报告_2026-12-18.html"><b>◐</b><span>盘前</span></a><a class="" href="盘中报告_2026-12-18.html"><b>≈</b><span>盘中</span></a><a class="on" href="收盘报告_2026-12-18.html"><b>◉</b><span>收盘</span></a></div></nav></body></html>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 明日预判为方向性推演（延续/震荡/转弱），不含价位/幅度/收益 · 生成 2026-12-20 00:45</div><nav class="tabbar"><div class="inner"><a class="" href="index.html"><b>⌂</b><span>首页</span></a><a class="" href="盘前报告_2026-12-18.html"><b>◐</b><span>盘前</span></a><a class="" href="盘中报告_2026-12-18.html"><b>≈</b><span>盘中</span></a><a class="on" href="收盘报告_2026-12-18.html"><b>◉</b><span>收盘</span></a></div></nav></body></html>

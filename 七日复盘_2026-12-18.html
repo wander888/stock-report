@@ -49,7 +49,7 @@ h2,h3{margin:0}
 .hero .h-kpi small{font-size:11px;font-weight:600;margin-left:2px;color:rgba(255,255,255,.75)}
 .sec{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-lg);padding:var(--pad-card);margin-top:var(--gap-sec);box-shadow:var(--sh-2)}
 .sec-t{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s2);margin-bottom:var(--s3)}
-.sec-t h2,.sec-t h3{font-size:15px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:6px}
+.sec-t h2,.sec-t h3{font-size:15px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:6px;flex:1;min-width:0}
 .sec-t h2::before,.sec-t h3::before{content:'';width:3px;height:12px;border-radius:2px;background:var(--brand);flex:none}
 .subh{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--tx-2);background:var(--surface-sunk);border-radius:var(--r-sm);padding:5px 10px;margin:8px 0 6px}
 .subh::before{content:'';width:3px;height:11px;border-radius:2px;background:var(--brand);flex:none}
@@ -93,7 +93,9 @@ h2,h3{margin:0}
 .rail .lbls{display:flex;justify-content:space-between;gap:4px;margin-top:7px;font-size:10px;color:var(--tx-3);line-height:1.4}
 .rail .lbls>span{white-space:nowrap}
 .rail .lbls b{display:block;font-size:11px;font-weight:700}
-.rail .lbls .c-dn b{color:var(--dn)} .rail .lbls .c-bz b{color:var(--brand)} .rail .lbls .c-tg b{color:var(--warn)}
+.rail .lbls .c-dn b{color:var(--dn)} .rail .lbls .c-bz b{color:var(--brand)} .rail .lbls .c-tg b{color:var(--warn)} .rail .lbls .c-cap b{color:var(--up)}
+.rail .warnzone{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(45deg,rgba(224,57,62,.16),rgba(224,57,62,.16) 3px,rgba(224,57,62,.05) 3px,rgba(224,57,62,.05) 6px);border-radius:3px}
+.rail .capline{position:absolute;top:-3px;bottom:-3px;width:2px;border-radius:1px;background:var(--up)}
 .rail .lbls .c-bz{text-align:center} .rail .lbls .c-tg{text-align:right}
 .sc-foot{display:flex;align-items:center;gap:var(--s2) var(--s3);flex-wrap:wrap;margin-top:10px;padding-top:9px;border-top:1px dashed var(--bd);font-size:var(--fs-xs);color:var(--tx-3)}
 .sc-foot .sp{flex:1}
@@ -103,7 +105,7 @@ h2,h3{margin:0}
 .tag.up::before{background:var(--up)} .tag.dn::before{background:var(--dn)} .tag.warn::before{background:var(--warn)}
 .tag-red{background:var(--up-bg);color:var(--up);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
 .tag-green{background:var(--dn-bg);color:var(--dn);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
-.tag-amber{background:var(--warn-bg);color:var(--warn);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700;white-space:nowrap}
+.tag-amber{background:var(--warn-bg);color:var(--warn);border-radius:5px;padding:3px 8px;font-size:11px;font-weight:700;word-break:break-word;overflow-wrap:anywhere;line-height:1.5}
 .tag-gray{background:var(--flat-bg);color:var(--tx-2);border-radius:5px;padding:1.5px 6px;font-size:10.5px;font-weight:700}
 .badge{display:inline-flex;align-items:center;gap:3px;font-size:10.5px;font-weight:600;border-radius:5px;padding:1.5px 6px;white-space:nowrap;line-height:1.5}
 .badge.up{background:var(--up-bg);color:var(--up)} .badge.dn{background:var(--dn-bg);color:var(--dn)}
@@ -147,13 +149,30 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 .h-date{white-space:nowrap}
 .h-kpi{flex-wrap:wrap}
 .hero .h-kpi>div+div{border-left:1px solid rgba(255,255,255,.16);padding-left:14px}
+.clamp3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ssr .ssm b{overflow:hidden;text-overflow:ellipsis}
 .sc-h .badge{max-width:none;white-space:nowrap}
 .sc-h{row-gap:4px}
+
+/* ── 图表化组件（2026-12-20 五轮精修：文字→图表、新闻可点击） ── */
+.kbars{display:flex;flex-direction:column;gap:7px;margin-top:8px}
+.kbar{display:flex;align-items:center;gap:8px;font-size:12px}
+.kbar .kl{width:66px;flex:none;color:var(--tx-2);font-size:11.5px}
+.kbar .ktrack{flex:1;height:10px;background:var(--surface-sunk);border-radius:5px;overflow:hidden}
+.kbar .ktrack i{display:block;height:100%;border-radius:5px;background:var(--brand)}
+.mbar .mtrack i.up{background:var(--up)}
+.mbar .mtrack i.dn{background:var(--dn)}
+.kbar b{flex:none;min-width:60px;text-align:right;font-size:12px}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.links a{font-size:11.5px;font-weight:700;color:var(--brand);background:var(--surface-sunk);border-radius:6px;padding:4px 10px;text-decoration:none;border:1px solid var(--bd)}
+a.cat-link{color:inherit;text-decoration:none;display:block}
+a.tag.tag-brand{color:var(--brand);background:var(--surface-sunk);border:1px solid var(--bd);text-decoration:none;font-weight:700}
+a.tag.tag-brand:active{background:var(--brand);color:#fff}
 </style></head><body>
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>七日复盘 · 四维</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="#sec-emo7">情绪周期</a></span><span><a href="#sec-line7">题材轮动</a></span><span><a href="#sec-cand7">候选触发</a></span><span><a href="#sec-judge7">预判对照</a></span></div></div>
 <div class="wrap" id="top">
-<div class="hero"><div class="h-top"><h1>七日复盘 · 2026-12-18</h1><span class="h-meta"><span class="h-date">报告生成 2026-12-19 23:06</span></span></div>
+<div class="hero"><div class="h-top"><h1>七日复盘 · 2026-12-18</h1><span class="h-meta"><span class="h-date">报告生成 2026-12-20 00:45</span></span></div>
 <p class="h-lead">窗口 <b>2026-12-10 ~ 2026-12-18</b>（7 个交易日） · 四维复盘</p></div>
 <section class="sec" id="sec-emo7"><div class="sec-t"><h3>一、情绪周期（7 日）</h3></div><div class="card-list">
 <div class="sc"><div class="sc-h"><span class="nm">2026-12-10</span><span class="sp"></span><span class="badge brand">分化</span></div><div class="sc-meta"><span class="tag-red">涨停 59</span><span class="tag-green">跌停 2</span><span class="tag-gray">炸板率 35.2%</span><span class="tag-gray">最高板 4</span><span class="tag-up">昨涨停今表现 +0.03%</span></div></div>
@@ -174,7 +193,7 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 <div class="odet"><b>2026-12-18</b>：无热度线</div>
 </section>
 <section class="sec" id="sec-cand7"><div class="sec-t"><h3>三、候选触发情况（7 日窗口）</h3></div>
-<div class="gateok">窗口内候选 22 只 · 已触发 9 只 · 重点 0 只</div><div class="sc-meta" style="margin-top:8px">
+<div class="gateok">窗口内候选 22 只 · 已触发 0 只 · 重点 0 只</div><div class="sc-meta" style="margin-top:8px">
 <span class="tag-gray"><a class="cd-link" href="个股详情_000572.html">000572</a> · P10 底部天量启动 · 2026-12-21 · 连1日</span>
 <span class="tag-gray"><a class="cd-link" href="个股详情_000573.html">000573</a> · P6 双响炮 · 2026-12-21 · 连1日</span>
 <span class="tag-gray"><a class="cd-link" href="个股详情_000721.html">000721</a> · P8 恐慌洗盘承接 · 2026-12-21 · 连1日</span>
@@ -182,24 +201,24 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 <span class="tag-gray"><a class="cd-link" href="个股详情_000888.html">000888</a> · P8 恐慌洗盘承接 · 2026-12-21 · 连1日</span>
 <span class="tag-gray"><a class="cd-link" href="个股详情_002017.html">002017</a> · P6 双响炮 · 2026-12-21 · 连1日</span>
 <span class="tag-gray"><a class="cd-link" href="个股详情_002017.html">002017</a> · P8 恐慌洗盘承接 · 2026-12-21 · 连1日</span>
-<span class="tag-red"><a class="cd-link" href="个股详情_002641.html">002641</a> · P11 首板天量分歧反包 · 2026-12-21 · 连1日 · 触发2026-12-19 22:20:41</span>
-<span class="tag-red"><a class="cd-link" href="个股详情_600103.html">600103</a> · P2 昨放量下探末板收回·今缩量阳线低点抬高 · 2026-12-21 · 连1日 · 触发2026-12-19 22:20:41</span>
-<span class="tag-red"><a class="cd-link" href="个股详情_600475.html">600475</a> · P7 首板缩量蓄势 · 2026-12-21 · 连1日 · 触发2026-12-19 22:20:41</span>
+<span class="tag-gray"><a class="cd-link" href="个股详情_002641.html">002641</a> · P11 首板天量分歧反包 · 2026-12-21 · 连1日</span>
+<span class="tag-gray"><a class="cd-link" href="个股详情_600103.html">600103</a> · P2 昨放量下探末板收回·今缩量阳线低点抬高 · 2026-12-21 · 连1日</span>
+<span class="tag-gray"><a class="cd-link" href="个股详情_600475.html">600475</a> · P7 首板缩量蓄势 · 2026-12-21 · 连1日</span>
 <span class="tag-gray"><a class="cd-link" href="个股详情_600592.html">600592</a> · P6 双响炮 · 2026-12-21 · 连1日</span>
 <span class="tag-gray"><a class="cd-link" href="个股详情_600712.html">600712</a> · P8 恐慌洗盘承接 · 2026-12-21 · 连1日</span>
 <span class="tag-gray"><a class="cd-link" href="个股详情_600719.html">600719</a> · P10 底部天量启动 · 2026-12-21 · 连1日</span>
-<span class="tag-red"><a class="cd-link" href="个股详情_600793.html">600793</a> · P2 昨放量下探末板收回·今缩量阳线低点抬高 · 2026-12-21 · 连1日 · 触发2026-12-19 22:20:41</span>
-<span class="tag-red"><a class="cd-link" href="个股详情_600868.html">600868</a> · P10 底部天量启动 · 2026-12-21 · 连1日 · 触发2026-12-19 22:20:41</span>
+<span class="tag-gray"><a class="cd-link" href="个股详情_600793.html">600793</a> · P2 昨放量下探末板收回·今缩量阳线低点抬高 · 2026-12-21 · 连1日</span>
+<span class="tag-gray"><a class="cd-link" href="个股详情_600868.html">600868</a> · P10 底部天量启动 · 2026-12-21 · 连1日</span>
 <span class="tag-gray"><a class="cd-link" href="个股详情_600903.html">600903</a> · P10 底部天量启动 · 2026-12-21 · 连1日</span>
-<span class="tag-red"><a class="cd-link" href="个股详情_601579.html">601579</a> · P8 恐慌洗盘承接 · 2026-12-21 · 连1日 · 触发2026-12-19 22:20:41</span>
-<span class="tag-red"><a class="cd-link" href="个股详情_601908.html">601908</a> · P1 前排留存持续收缩（原始七项） · 2026-12-21 · 连1日 · 触发2026-12-19 22:20:41</span>
+<span class="tag-gray"><a class="cd-link" href="个股详情_601579.html">601579</a> · P8 恐慌洗盘承接 · 2026-12-21 · 连1日</span>
+<span class="tag-gray"><a class="cd-link" href="个股详情_601908.html">601908</a> · P1 前排留存持续收缩（原始七项） · 2026-12-21 · 连1日</span>
 <span class="tag-gray"><a class="cd-link" href="个股详情_603051.html">603051</a> · P6 双响炮 · 2026-12-21 · 连1日</span>
 <span class="tag-gray"><a class="cd-link" href="个股详情_603098.html">603098</a> · P6 双响炮 · 2026-12-21 · 连1日</span>
-<span class="tag-red"><a class="cd-link" href="个股详情_603399.html">603399</a> · P4 断板收跌·今阳线收复末板 · 2026-12-21 · 连1日 · 触发2026-12-19 22:20:41</span>
-<span class="tag-red"><a class="cd-link" href="个股详情_603755.html">603755</a> · P7 首板缩量蓄势 · 2026-12-21 · 连1日 · 触发2026-12-19 22:20:41</span>
+<span class="tag-gray"><a class="cd-link" href="个股详情_603399.html">603399</a> · P4 断板收跌·今阳线收复末板 · 2026-12-21 · 连1日</span>
+<span class="tag-gray"><a class="cd-link" href="个股详情_603755.html">603755</a> · P7 首板缩量蓄势 · 2026-12-21 · 连1日</span>
 </div>
 </section>
 <section class="sec" id="sec-judge7"><div class="sec-t"><h3>四、预判对照（逐日事实行，非胜率统计）</h3></div>
 <p class="note">窗口内无推演结果可对照（12-14..12-17 推演未产出）。</p>
 </section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 预判对照只列事实行（预判分支 vs 次日开收方向），不统计命中率/胜率，不构成收益推断 · 生成 2026-12-19 23:06</div><nav class="tabbar"><div class="inner"><a class="" href="index.html"><b>⌂</b><span>首页</span></a><a class="" href="盘前报告_2026-12-18.html"><b>◐</b><span>盘前</span></a><a class="" href="盘中报告_2026-12-18.html"><b>≈</b><span>盘中</span></a><a class="" href="收盘报告_2026-12-18.html"><b>◉</b><span>收盘</span></a></div></nav></body></html>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 预判对照只列事实行（预判分支 vs 次日开收方向），不统计命中率/胜率，不构成收益推断 · 生成 2026-12-20 00:45</div><nav class="tabbar"><div class="inner"><a class="" href="index.html"><b>⌂</b><span>首页</span></a><a class="" href="盘前报告_2026-12-18.html"><b>◐</b><span>盘前</span></a><a class="" href="盘中报告_2026-12-18.html"><b>≈</b><span>盘中</span></a><a class="" href="收盘报告_2026-12-18.html"><b>◉</b><span>收盘</span></a></div></nav></body></html>
