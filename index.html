@@ -151,11 +151,26 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 .ssr .ssm b{overflow:hidden;text-overflow:ellipsis}
 .sc-h .badge{max-width:none;white-space:nowrap}
 .sc-h{row-gap:4px}
+
+/* ── 图表化组件（2026-12-20 五轮精修：文字→图表、新闻可点击） ── */
+.kbars{display:flex;flex-direction:column;gap:7px;margin-top:8px}
+.kbar{display:flex;align-items:center;gap:8px;font-size:12px}
+.kbar .kl{width:66px;flex:none;color:var(--tx-2);font-size:11.5px}
+.kbar .ktrack{flex:1;height:10px;background:var(--surface-sunk);border-radius:5px;overflow:hidden}
+.kbar .ktrack i{display:block;height:100%;border-radius:5px;background:var(--brand)}
+.mbar .mtrack i.up{background:var(--up)}
+.mbar .mtrack i.dn{background:var(--dn)}
+.kbar b{flex:none;min-width:60px;text-align:right;font-size:12px}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.links a{font-size:11.5px;font-weight:700;color:var(--brand);background:var(--surface-sunk);border-radius:6px;padding:4px 10px;text-decoration:none;border:1px solid var(--bd)}
+a.cat-link{color:inherit;text-decoration:none;display:block}
+a.tag.tag-brand{color:var(--brand);background:var(--surface-sunk);border:1px solid var(--bd);text-decoration:none;font-weight:700}
+a.tag.tag-brand:active{background:var(--brand);color:#fff}
 </style></head><body>
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>今日作战台</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="盘前报告_2026-12-18.html">盘前</a></span><span><a href="盘中报告_2026-12-18.html">盘中</a></span><span><a href="收盘报告_2026-12-18.html">收盘</a></span><span><a href="七日复盘_2026-12-18.html">七日复盘</a></span></div></div>
 <div class="wrap" id="top">
-<div class="hero"><div class="h-top"><h1>今日作战台</h1><span class="h-meta"><span class="h-date">2026-12-20 00:09</span></span></div>
+<div class="hero"><div class="h-top"><h1>今日作战台</h1><span class="h-meta"><span class="h-date">2026-12-20 00:33</span></span></div>
 <p class="h-lead">数据基准 <b>2026-12-18 收盘</b> · 盘前 → 盘中 → 收盘 → 七日复盘</p>
 <div class="h-kpi"><div><i>介入候选</i><b class="num">6</b><small>只</small></div><div><i>预期板块</i><b class="num">0</b><small>条</small></div></div></div>
 <section class="sec"><div class="sec-t"><h3>今日三报</h3><span class="badge ghost">文件名=数据基准日</span></div><div class="card-list">
@@ -174,4 +189,4 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 <div class="sc buy"><div class="sc-h"><span class="badge brand">22</span><a class="cd-link" href="个股详情_002641.html"><span class="nm">公元股份</span></a><span class="code">002641</span><span class="badge ghost">P11 首板天量分歧反包</span><span class="sp"></span><span class="badge up">待确认</span></div><div class="sc-meta"><span>题材 地下管网+塑料管道+俄乌重建（标签日 2026-12-16）</span><span>抱团度 低</span><span>成立 2026-12-18</span></div><div class="rail"><div class="track"><div class="zone" style="left:23.1%;width:76.9%"></div></div><div class="lbls"><span class="c-dn">守底<b>3.21</b></span><span class="c-bz">买区<b>3.24 ~ 3.34</b></span><span class="c-tg">上沿<b>3.34</b></span></div></div><div class="sc-reason clamp3">P11 形态命中（成立日 2026-12-18）；确定性 待确认；推演结论 P11 首板天量分歧反包处于「预备」：12-16 首板（量 1.49×20 均）、12-17 天量分歧（5.82× 首板；辨识度 47.0（中）；守底 启动位=D0前一日收盘（SKILL P11 失效锚）</div><div class="sc-foot"><span>启动位=D0前一日收盘（SKILL P11 失效锚）</span><span class="sp"></span><a class="cd-link" href="个股详情_002641.html">详情 → 买点依据 · 妖股辨识度 · 推演五段</a></div></div>
 </div>
 </section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 首页生成 2026-12-20 00:09</div><nav class="tabbar"><div class="inner"><a class="on" href="index.html"><b>⌂</b><span>首页</span></a><a class="" href="盘前报告_2026-12-18.html"><b>◐</b><span>盘前</span></a><a class="" href="盘中报告_2026-12-18.html"><b>≈</b><span>盘中</span></a><a class="" href="收盘报告_2026-12-18.html"><b>◉</b><span>收盘</span></a></div></nav></body></html>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 首页生成 2026-12-20 00:33</div><nav class="tabbar"><div class="inner"><a class="on" href="index.html"><b>⌂</b><span>首页</span></a><a class="" href="盘前报告_2026-12-18.html"><b>◐</b><span>盘前</span></a><a class="" href="盘中报告_2026-12-18.html"><b>≈</b><span>盘中</span></a><a class="" href="收盘报告_2026-12-18.html"><b>◉</b><span>收盘</span></a></div></nav></body></html>
