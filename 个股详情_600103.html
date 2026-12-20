@@ -398,12 +398,32 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 .front-card.yes .fc-verdict{color:#67E8F9}
 .fc-sub{font-size:11.5px;color:var(--tx-2);font-weight:600}
 .fc-recent{margin-top:9px;font-size:10.5px;color:var(--tx-3);line-height:1.55;border-left:2px solid var(--bd-strong);padding-left:8px}
+
+/* ── 个股最新价 + 涨跌幅（2026-12-20 用户口径：每只个股都要展示）── */
+.pxit{display:inline-flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.pxit i{font-style:normal;font-size:10.5px;color:var(--tx-3);font-weight:600}
+.pxit b{font-size:16px;font-weight:800;color:var(--tx-1);line-height:1.1}
+.pxit em{font-style:normal;font-size:11.5px;font-weight:800;padding:1px 6px;border-radius:5px;line-height:1.5}
+.pxit em.up{background:var(--up-bg);color:var(--up)}
+.pxit em.dn{background:var(--dn-bg);color:var(--dn)}
+.pxit em.flat{background:var(--flat-bg);color:var(--flat)}
+.pxit u{text-decoration:none;font-size:10px;color:var(--tx-4)}
+.sc-pxrow{margin:7px 0 0;padding:7px 9px;border-radius:var(--r-sm);background:var(--surface-sunk);border:1px solid var(--bd);display:flex;align-items:center;min-height:36px}
+.pxbar{margin:9px 0 0;padding:8px 11px;border-radius:var(--r-sm);background:var(--surface-sunk);border:1px solid var(--bd);display:inline-flex;max-width:100%}
+.mc-px{display:inline-flex;align-items:baseline;gap:4px;font-size:12px}
+.mc-px b{font-size:12.5px;font-weight:800;color:var(--tx-1)}
+.mc-px em{font-style:normal;font-weight:800;font-size:11px}
+.mc-px em.up{color:var(--up)}
+.mc-px em.dn{color:var(--dn)}
+.mc-px em.flat{color:var(--flat)}
+.tag em{font-style:normal;font-weight:800}
 </style></head><body>
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>青山纸业 · 详情</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="盘前报告_2026-12-18.html">盘前</a></span><span><a href="盘中报告_2026-12-18.html">盘中</a></span><span><a href="收盘报告_2026-12-18.html">收盘</a></span></div></div>
 <div class="wrap" id="top">
 <div class="hero"><div class="h-top"><h1><span class="h-tt">青山纸业</span><span class="code">600103</span></h1><span class="h-meta"><span class="h-date">基准 2026-12-18</span></span></div>
 <p class="h-lead">回调修复 · 下探抬高 · 成立 2026-12-18 · 确定性 待确认 · 辨识度 57（高） · 前排 · 否</p>
+<div class="pxbar"><span class="pxit"><i>最新</i><b class="num">3.72</b><em class="num up">+2.48%</em><u>12-18 收盘</u></span></div>
 <div class="h-kpi grid"><div><i>低吸观察区</i><b class="num">3.11~3.50</b><small>元</small></div><div><i>追高上限</i><b class="num">3.72</b><small>元 · 超过不追</small></div><div><i>守底 / 失效</i><b class="num">3.11</b><small>末板日最低价</small></div><div><i>状态</i><b class="">观察中</b><small>连续 1 日</small></div></div></div>
 <section class="sec"><div class="sec-t"><h3>近 30 日价格事实</h3><span class="badge ghost">事实线 · 非预测</span></div>
 <div class="chart-wrap"><svg viewBox="0 0 350 140" role="img" aria-label="近30日收盘价格事实线"><rect x="0" y="0" width="350" height="140" rx="12" fill="var(--surface-sunk)"/><line x1="10.0" y1="39.5" x2="340.0" y2="39.5" stroke="rgba(148,163,184,.16)" stroke-width="1"/><line x1="10.0" y1="65.0" x2="340.0" y2="65.0" stroke="rgba(148,163,184,.16)" stroke-width="1"/><line x1="10.0" y1="90.5" x2="340.0" y2="90.5" stroke="rgba(148,163,184,.16)" stroke-width="1"/><rect x="10.0" y="69.4" width="330.0" height="31.3" rx="3" fill="rgba(37,99,235,.14)"/><line x1="10.0" y1="69.4" x2="340.0" y2="69.4" stroke="rgba(37,99,235,.5)" stroke-dasharray="3,3" stroke-width="1"/><line x1="10.0" y1="100.7" x2="340.0" y2="100.7" stroke="rgba(37,99,235,.5)" stroke-dasharray="3,3" stroke-width="1"/><line x1="10.0" y1="100.7" x2="340.0" y2="100.7" stroke="var(--dn)" stroke-dasharray="5,3" stroke-width="1.2"/><line x1="10.0" y1="51.7" x2="340.0" y2="51.7" stroke="var(--up)" stroke-dasharray="2,4" stroke-width="1.2" opacity=".8"/><path d="M10.0,116.0 L10.0,116.0 L21.4,111.2 L32.8,87.1 L44.1,83.1 L55.5,95.1 L66.9,97.5 L78.3,81.5 L89.7,98.3 L101.0,80.7 L112.4,92.7 L123.8,67.0 L135.2,74.2 L146.6,46.9 L157.9,16.4 L169.3,24.4 L180.7,14.0 L192.1,47.7 L203.4,42.9 L214.8,66.2 L226.2,89.5 L237.6,85.5 L249.0,78.3 L260.3,87.9 L271.7,82.3 L283.1,78.3 L294.5,80.7 L305.9,95.1 L317.2,69.4 L328.6,59.0 L340.0,51.7 L340.0,116.0 Z" fill="rgba(37,99,235,.07)"/><polyline points="10.0,116.0 21.4,111.2 32.8,87.1 44.1,83.1 55.5,95.1 66.9,97.5 78.3,81.5 89.7,98.3 101.0,80.7 112.4,92.7 123.8,67.0 135.2,74.2 146.6,46.9 157.9,16.4 169.3,24.4 180.7,14.0 192.1,47.7 203.4,42.9 214.8,66.2 226.2,89.5 237.6,85.5 249.0,78.3 260.3,87.9 271.7,82.3 283.1,78.3 294.5,80.7 305.9,95.1 317.2,69.4 328.6,59.0 340.0,51.7" fill="none" stroke="var(--brand)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="340.0" cy="51.7" r="3.2" fill="var(--up)" stroke="#fff" stroke-width="1.6"/><text x="340.0" y="11" font-size="9" font-weight="700" fill="var(--up)" text-anchor="end">3.72</text><text x="10.0" y="134" font-size="8.5" fill="var(--tx-3)">11-09</text><text x="340.0" y="134" font-size="8.5" fill="var(--tx-3)" text-anchor="end">12-18</text></svg></div><div class="legend"><span>收盘区间 <b>2.92 ~ 4.19</b></span><span>2026-11-09 ~ 2026-12-18</span><span><i class="lg-band"></i>低吸区 3.11~3.50</span><span class="up"><i class="lg-up"></i>追高上限 3.72</span><span class="dn"><i class="lg-dn"></i>守底 3.11</span></div>
@@ -430,4 +450,4 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="fin-grid"><div><i>EPS</i><b class="num">0.03 元/股</b><span>2026-09-30</span></div><div><i>PE(TTM)</i><b class="num">148.86</b><span>2026-09-30</span></div><div><i>流动比率</i><b class="num">2.49 倍</b><span>2026-09-30</span></div><div><i>ROE(加权)</i><b class="num">1.65%</b><span>2026-09-30</span></div></div>
 <div class="subh">缺口与未知</div><div class="sc-meta"><span class="tag-amber">600103.theme：当日不在题材成员表/组层成员表（无炒作线归属）</span></div>
 </section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-20 14:14</div></div></body></html>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-20 14:49</div></div></body></html>
