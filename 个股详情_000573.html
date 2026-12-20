@@ -239,9 +239,12 @@ a.tag.tag-brand:active{background:var(--brand);color:#fff}
 .sc-meta a.tag{margin:1px 0}
 
 /* ── 财务摘要网格 / 指标条 ── */
-.dstat{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-md);padding:10px 12px;margin-top:9px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:11.5px;box-shadow:var(--sh-1);line-height:1.5}
-.dstat b{font-weight:800;font-size:12.5px;margin-left:4px;color:var(--tx-1)}
-.dstat i{font-style:normal;color:var(--tx-3);font-size:10.5px;margin-left:4px}
+.dstat{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-md);padding:12px 13px;margin-top:9px;display:flex;flex-wrap:wrap;gap:10px 10px;font-size:12.5px;box-shadow:var(--sh-1);line-height:1.55}
+.dstat>span{flex:1 1 42%;min-width:0;display:flex;flex-direction:column;gap:2px;padding:7px 9px;background:var(--surface-sunk);border:1px solid var(--bd);border-radius:var(--r-sm)}
+.dstat b{font-weight:800;font-size:15px;margin-left:0;color:var(--tx-1)}
+.dstat i{font-style:normal;color:var(--tx-3);font-size:11px;margin-left:0;line-height:1.5}
+.note.warn{color:var(--warn);background:var(--warn-bg);border:1px solid var(--warn-bd);border-style:solid;font-weight:600}
+.note.warn b{color:var(--warn);font-weight:800}
 .fin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
 .fin-grid>div{background:var(--surface-sunk);border:1px solid var(--bd);border-radius:10px;padding:9px 10px 8px;display:flex;flex-direction:column;gap:1px;min-width:0}
 .fin-grid i{font-style:normal;font-size:10.5px;color:var(--tx-3);font-weight:600;letter-spacing:.02em}
@@ -325,6 +328,50 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 .hero .h-kpi b{text-shadow:0 0 18px rgba(79,140,255,.35)}
 .nav{box-shadow:0 4px 20px rgba(0,0,0,.35)}
 .srow-bar i,.kbar .ktrack i{box-shadow:0 0 8px rgba(79,140,255,.45)}
+
+/* ── 图形化组件：预期板块空状态 + 情绪事实仪表盘（2026-12-20 用户定稿）── */
+/* 只改呈现，数值沿用原口径；随报告自动生成，无外部图片依赖 */
+.gx-empty{display:flex;align-items:center;gap:14px;padding:6px 2px 2px}
+.gx-radar{flex:none;width:104px;height:104px;filter:drop-shadow(0 0 12px rgba(79,140,255,.28))}
+.gx-radar .gx-sweep{transform-origin:52px 52px;animation:gx-spin 4s linear infinite}
+@keyframes gx-spin{to{transform:rotate(360deg)}}
+.gx-empty-t{flex:1;min-width:0}
+.gx-empty-t .t1{font-size:14px;font-weight:800;color:var(--tx-1);letter-spacing:.01em;margin-bottom:5px}
+.gx-empty-t .t1 em{font-style:normal;color:var(--brand-deep)}
+.gx-empty-t .t2{font-size:11.5px;color:var(--tx-3);line-height:1.55}
+.gx-chip{display:inline-flex;align-items:center;gap:5px;margin-top:9px;font-size:10.5px;font-weight:700;color:var(--cyan);background:rgba(34,211,238,.10);border:1px solid rgba(34,211,238,.28);border-radius:999px;padding:4px 10px}
+.gx-chip i{width:5px;height:5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 6px var(--cyan)}
+.gx-gauge-row{display:flex;align-items:center;gap:10px;padding:2px 0 4px}
+.gx-gauge{flex:none;width:168px;height:112px}
+.gx-side{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+.gx-stage{background:var(--warn-bg);border:1px solid var(--warn-bd);border-radius:var(--r-md);padding:9px 11px}
+.gx-stage .lb{font-size:10px;color:var(--tx-3);letter-spacing:.05em}
+.gx-stage .val{font-size:17px;font-weight:800;color:var(--warn);margin-top:2px;display:flex;align-items:center;gap:6px}
+.gx-stage .val i{width:7px;height:7px;border-radius:50%;background:var(--warn);box-shadow:0 0 8px var(--warn)}
+.gx-stage .sub{font-size:10px;color:var(--tx-3);margin-top:4px;line-height:1.4}
+.gx-mini{font-size:10.5px;color:var(--tx-3);line-height:1.5;border-left:2px solid var(--bd-strong);padding-left:8px}
+.gx-label{font-size:11px;color:var(--tx-3);font-weight:700;letter-spacing:.05em;margin-bottom:9px;display:flex;align-items:center;gap:6px}
+.gx-label .ic{width:12px;height:12px;flex:none}
+.gx-pyr{display:flex;flex-direction:column;align-items:center;gap:5px}
+.gx-pyr-row{display:flex;align-items:center;justify-content:center;width:100%}
+.gx-pyr-bar{height:26px;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.02em;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),var(--sh-2);position:relative;overflow:hidden}
+.gx-pyr-bar::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.10),transparent 55%)}
+.gx-pyr-bar .tag{position:absolute;left:9px;font-size:10px;font-weight:700;opacity:.92}
+.gx-ring-row{display:flex;gap:10px}
+.gx-ring{flex:1;background:var(--surface-sunk);border:1px solid var(--bd);border-radius:var(--r-md);padding:11px 8px 10px;display:flex;align-items:center;gap:9px}
+.gx-ring svg{flex:none;width:56px;height:56px}
+.gx-ring .rt{font-size:10.5px;color:var(--tx-3);margin-bottom:2px}
+.gx-ring .rv{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}
+.gx-ring .rd{font-size:9.5px;color:var(--tx-4);margin-top:3px}
+.gx-stat-row{display:flex;gap:8px}
+.gx-stat{flex:1;background:var(--surface-sunk);border:1px solid var(--bd);border-radius:var(--r-md);padding:10px 8px;text-align:center}
+.gx-stat .si{width:22px;height:22px;margin:0 auto 5px;display:block}
+.gx-stat .sv{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}
+.gx-stat .sl{font-size:10px;color:var(--tx-3);margin-top:3px}
+.gx-legend{display:flex;gap:12px;flex-wrap:wrap;margin-top:11px;font-size:10px;color:var(--tx-3)}
+.gx-legend span{display:inline-flex;align-items:center;gap:4px}
+.gx-legend i{width:14px;height:3px;border-radius:2px;display:inline-block}
+@media (prefers-reduced-motion:reduce){.gx-radar .gx-sweep{animation:none}}
 </style></head><body>
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>粤宏远Ａ · 详情</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="盘前报告_2026-12-18.html">盘前</a></span><span><a href="盘中报告_2026-12-18.html">盘中</a></span><span><a href="收盘报告_2026-12-18.html">收盘</a></span></div></div>
@@ -355,4 +402,4 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="fin-grid"><div><i>EPS</i><b class="num">0.05 元/股</b><span>2026-09-30</span></div><div><i>PE(TTM)</i><b class="num">116.82</b><span>2026-09-30</span></div><div><i>流动比率</i><b class="num">7.15 倍</b><span>2026-09-30</span></div><div><i>ROE(加权)</i><b class="num">2.08%</b><span>2026-09-30</span></div></div>
 <div class="subh">缺口与未知</div><div class="sc-meta"><span class="tag-amber">000573.theme：当日不在题材成员表/组层成员表（无炒作线归属）</span></div>
 </section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-20 02:50</div></div></body></html>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-20 13:14</div></div></body></html>
