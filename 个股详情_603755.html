@@ -419,6 +419,15 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 .tag em{font-style:normal;font-weight:800}
 .cf-note{font-style:normal;font-size:10px;font-weight:500;color:var(--tx-3);margin-left:5px;letter-spacing:0}
 .dstat .cf-note{display:inline-block;margin-left:4px}
+.crowd2{display:flex;flex-direction:column;gap:4px;margin:7px 0 2px;padding:7px 9px;border-radius:var(--r-sm);background:var(--surface-sunk);border:1px solid var(--bd)}
+.cd-c{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;font-size:11px;line-height:1.5}
+.cd-c>i{font-style:normal;color:var(--tx-3);flex:none}
+.cd-c>b{font-size:10.5px;font-weight:800;padding:1px 7px;border-radius:6px;background:var(--flat-bg);color:var(--tx-2)}
+.cd-c>b.b-hi{background:var(--up-bg);color:var(--up)}
+.cd-c>b.b-mid{background:var(--warn-bg);color:var(--warn)}
+.cd-c>b.b-lo{background:var(--flat-bg);color:var(--flat)}
+.cd-c>em.cf-note{margin-left:0;font-size:10.5px}
+.cd-facts{font-size:10.5px;color:var(--tx-3);line-height:1.55;padding-left:2px}
 </style></head><body>
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>日辰股份 · 详情</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="盘前报告_2026-12-18.html">盘前</a></span><span><a href="盘中报告_2026-12-18.html">盘中</a></span><span><a href="收盘报告_2026-12-18.html">收盘</a></span></div></div>
@@ -429,7 +438,8 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="h-kpi grid"><div><i>低吸观察区</i><b class="num">24.01~25.66</b><small>元</small></div><div><i>追高上限</i><b class="num">25.66</b><small>元 · 超过不追</small></div><div><i>守底 / 失效</i><b class="num">22.67</b><small>首板日最低价</small></div><div><i>状态</i><b class="">观察中</b><small>连续 1 日</small></div></div></div>
 <section class="sec"><div class="sec-t"><h3>近 30 日价格事实</h3><span class="badge ghost">事实线 · 非预测</span></div>
 <div class="chart-wrap"><svg viewBox="0 0 350 140" role="img" aria-label="近30日收盘价格事实线"><rect x="0" y="0" width="350" height="140" rx="12" fill="var(--surface-sunk)"/><line x1="10.0" y1="39.5" x2="340.0" y2="39.5" stroke="rgba(148,163,184,.16)" stroke-width="1"/><line x1="10.0" y1="65.0" x2="340.0" y2="65.0" stroke="rgba(148,163,184,.16)" stroke-width="1"/><line x1="10.0" y1="90.5" x2="340.0" y2="90.5" stroke="rgba(148,163,184,.16)" stroke-width="1"/><rect x="10.0" y="50.7" width="330.0" height="27.1" rx="3" fill="rgba(37,99,235,.14)"/><line x1="10.0" y1="50.7" x2="340.0" y2="50.7" stroke="rgba(37,99,235,.5)" stroke-dasharray="3,3" stroke-width="1"/><line x1="10.0" y1="77.8" x2="340.0" y2="77.8" stroke="rgba(37,99,235,.5)" stroke-dasharray="3,3" stroke-width="1"/><line x1="10.0" y1="99.8" x2="340.0" y2="99.8" stroke="var(--dn)" stroke-dasharray="5,3" stroke-width="1.2"/><path d="M10.0,116.0 L10.0,14.0 L21.4,23.5 L32.8,18.1 L44.1,35.2 L55.5,40.1 L66.9,29.1 L78.3,20.1 L89.7,45.8 L101.0,69.6 L112.4,84.4 L123.8,78.8 L135.2,84.0 L146.6,92.1 L157.9,104.0 L169.3,86.3 L180.7,85.2 L192.1,105.7 L203.4,104.5 L214.8,92.1 L226.2,115.8 L237.6,116.0 L249.0,100.9 L260.3,106.2 L271.7,94.0 L283.1,56.3 L294.5,56.8 L305.9,68.9 L317.2,70.1 L328.6,67.6 L340.0,66.8 L340.0,116.0 Z" fill="rgba(37,99,235,.07)"/><polyline points="10.0,14.0 21.4,23.5 32.8,18.1 44.1,35.2 55.5,40.1 66.9,29.1 78.3,20.1 89.7,45.8 101.0,69.6 112.4,84.4 123.8,78.8 135.2,84.0 146.6,92.1 157.9,104.0 169.3,86.3 180.7,85.2 192.1,105.7 203.4,104.5 214.8,92.1 226.2,115.8 237.6,116.0 249.0,100.9 260.3,106.2 271.7,94.0 283.1,56.3 294.5,56.8 305.9,68.9 317.2,70.1 328.6,67.6 340.0,66.8" fill="none" stroke="var(--brand)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="340.0" cy="66.8" r="3.2" fill="var(--up)" stroke="#fff" stroke-width="1.6"/><text x="340.0" y="11" font-size="9" font-weight="700" fill="var(--up)" text-anchor="end">24.68</text><text x="10.0" y="134" font-size="8.5" fill="var(--tx-3)">11-09</text><text x="340.0" y="134" font-size="8.5" fill="var(--tx-3)" text-anchor="end">12-18</text></svg></div><div class="legend"><span>收盘区间 <b>21.68 ~ 27.90</b></span><span>2026-11-09 ~ 2026-12-18</span><span><i class="lg-band"></i>低吸区 24.01~25.66</span><span class="dn"><i class="lg-dn"></i>守底 22.67</span></div>
-<div class="dstat"><span>题材<b>大消费+复合调味品+烘焙食品（标签日 2026-12-11）</b></span><span>板块抱团度<b>低</b><i class="cf-note">大消费 1 家涨停·最高1板</i></span><span>形态成立<b>2026-12-18</b></span><span>触发时刻<b>—</b></span></div>
+<div class="dstat"><span>题材<b>大消费+复合调味品+烘焙食品（标签日 2026-12-11）</b></span><span>形态成立<b>2026-12-18</b></span><span>触发时刻<b>—</b></span></div>
+<div class="crowd2"><span class="cd-c"><i>资金抱团度</i><b class="b-lo">低</b></span><span class="cd-facts">净流出 0.05亿（占成交 -9.0%）；换手 2.2%（1.06×5日均）；成交额 1.07×5日均</span><span class="cd-c"><i>板块抱团度</i><b class="b-lo">低</b></span><span class="cd-facts">「大消费」15 家·净流出 4.50亿（占成交 -6.0%）；上涨 73%·涨停 2 家·成交额占比 0.56%（0.94×5日均）</span></div>
 <div class="subh">形态命中依据</div>
 <p class="sc-reason" style="margin-top:0">缩量蓄势 形态命中（成立日 2026-12-18）；确定性 较确定；推演结论 首板 12-11 后四日收盘振幅 -2.93%~+0.61%、V3 为最低量后回升，首板前 20 日跌 13.49%、距；辨识度 18.0（低）；守底 首板日最低价</p>
 <p class="odet">买点依据（技能结构位口径）：守底=首板日最低价；低吸区=横盘四日区间（技能「首板缩量蓄势」条件 4：±3% 横盘蓄势，中段缩量后回升）；追高上限=首板日收盘 25.32（脱离蓄势区追高无效）；追高锚 25.32 已低于低吸区上沿（股价回踩入区内）→ 上限取上沿 25.66</p>
@@ -452,4 +462,4 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="fin-grid"><div><i>EPS</i><b class="num">0.47 元/股</b><span>2026-09-30</span></div><div><i>PE(TTM)</i><b class="num">37.11</b><span>2026-09-30</span></div><div><i>流动比率</i><b class="num">0.84 倍</b><span>2026-09-30</span></div><div><i>ROE(加权)</i><b class="num">5.96%</b><span>2026-09-30</span></div></div>
 <div class="subh">缺口与未知</div><div class="sc-meta"><span class="tag-amber">题材 · catalysts：无催化公告（东财公告无催化标签）</span><span class="tag-amber">情绪面 · 题材阶段：题材阶段未知（无对应线情感表）</span></div>
 </section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-20 14:57</div></div></body></html>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 个股详情仅做事实列示与形态识别，无目标价、无收益预测 · 数据基准 2026-12-18 · 生成 2026-12-20 15:13</div></div></body></html>
