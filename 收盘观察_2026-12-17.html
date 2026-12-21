@@ -484,6 +484,52 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 .cd-c>em.cf-note{margin-left:0;font-size:10.5px}
 .cd-facts{font-size:10.5px;color:var(--tx-3);line-height:1.55;padding-left:2px}
 
+/* ── v4 精炼组件：盘中仪表盘 / 简短摘要条 / 说明折叠 ── */
+.clamp2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.brief-strip{margin-top:9px;padding:8px 10px;border-radius:10px;background:var(--surface-sunk);border:1px solid var(--bd);font-size:11px;color:var(--tx-3);line-height:1.6;overflow-wrap:anywhere}
+.brief-strip b{color:var(--tx-1);font-weight:700}
+.brief-line{margin:7px 0 0;font-size:11px;color:var(--tx-3);line-height:1.6}
+.sec.compact{padding:12px 12px 11px}
+.sec.compact .sec-t{margin-bottom:9px}
+.sec.compact .sec-t h3{font-size:14.5px}
+.intra-page .hero{padding:15px 15px 13px}
+.intra-page .hero .h-kpi{margin-top:11px;padding-top:10px}
+.intra-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:10px}
+.intra-kpi{background:var(--surface-sunk);border:1px solid var(--bd);border-radius:10px;padding:7px 7px 6px;min-width:0}
+.intra-kpi i{display:block;font-style:normal;font-size:9.5px;color:var(--tx-3);line-height:1.3;white-space:nowrap}
+.intra-kpi b{display:block;font-size:16px;font-weight:800;line-height:1.3;margin-top:1px;letter-spacing:-.02em;white-space:nowrap}
+.mkt-lines{display:flex;flex-direction:column;gap:7px;margin-top:8px}
+.mkt-line{background:var(--surface-sunk);border:1px solid var(--bd);border-radius:11px;padding:8px 10px}
+.ml-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;row-gap:2px}
+.ml-name{font-size:12.5px;font-weight:800;color:var(--tx-1);min-width:0;line-height:1.35}
+.ml-nums{font-size:10.5px;color:var(--tx-3);white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.5}
+.ml-nums b{color:var(--up);font-weight:800}
+.ml-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.stk-chip{display:inline-flex;align-items:baseline;gap:4px;font-size:10.5px;line-height:1.5;padding:2px 7px;border-radius:6px;background:var(--surface);border:1px solid var(--bd);color:var(--tx-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.stk-chip b{font-weight:700;color:var(--tx-1)}
+.stk-chip em{font-style:normal;font-size:9.5px;color:var(--tx-3);margin-left:2px}
+.stk-chip.up{border-color:var(--up-bd);background:var(--up-bg)}
+.stk-chip.up b{color:var(--up)}
+.stk-chip.dn{border-color:var(--dn-bd);background:var(--dn-bg)}
+.stk-chip.dn b{color:var(--dn)}
+.intra-list{gap:7px;margin-top:6px}
+.intra-list .sc{padding:10px 11px 9px 13px;border-radius:11px;box-shadow:none;background:var(--surface-sunk)}
+.intra-list .sc-h .nm{font-size:14.5px}
+.intra-list .sc-chips{margin-top:5px;gap:4px}
+.intra-list .sc-pxrow{margin:5px 0 0;padding:5px 8px;min-height:0;background:var(--surface)}
+.intra-list .sc-meta{margin-top:5px;gap:2px 8px;font-size:10.5px}
+.intra-list .rail{margin-top:8px}
+.intra-list .multi-note{display:none}
+.ml-fold{margin-top:5px;font-size:10px;color:var(--tx-3)}
+.ml-fold>summary{list-style:none;cursor:pointer;display:inline-block;color:var(--brand-deep);font-weight:700;padding:1px 0;line-height:1.5}
+.ml-fold>summary::-webkit-details-marker{display:none}
+.ml-fold>summary::after{content:' ▾'}
+.ml-fold[open]>summary::after{content:' ▴'}
+.method{margin-top:12px;background:transparent;border-style:dashed;box-shadow:none}
+.method>summary{min-height:0;padding:8px 10px;font-size:11px;color:var(--tx-3);font-weight:600}
+.method>.fold-b{padding:8px 10px 10px;font-size:11px}
+.method>.fold-b .ln{padding:4px 0;font-size:11px}
+
 /* ── 窄屏兜底（置于文件末尾，覆盖上面所有组件默认值）── */
 @media (max-width:359px){
   .gx-ring{padding:10px 7px;gap:7px}
@@ -494,7 +540,7 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>收盘观察 · 2026-12-17</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="#sec-emo">情绪事实</a></span><span><a href="#sec-theme">题材前排</a></span><span><a href="#sec-shape">形态命中</a></span><span><a href="#sec-deep">深度分析</a></span></div></div>
 <div class="wrap" id="top">
-<div class="hero"><div class="h-top"><h1><span class="h-tt">收盘观察</span><span class="h-dt">2026-12-17</span></h1><span class="h-meta"><span class="h-date">数据时刻 23:32</span></span></div>
+<div class="hero"><div class="h-top"><h1><span class="h-tt">收盘观察</span><span class="h-dt">2026-12-17</span></h1><span class="h-meta"><span class="h-date">数据时刻 07:38</span></span></div>
 <p class="h-lead">信号基准 <b>2026-12-17 收盘</b></p>
 <div class="h-kpi"><div><i>形态命中</i><b class="num">30</b><small>条 / 27 只</small></div><div><i>推演通过</i><b class="num">0</b><small>过五段门禁</small></div><div><i>热度题材线</i><b class="num">5</b><small>条</small></div></div></div>
 <div class="idxbar"><div class="idx up"><i>涨停家数</i><b class="num">49</b></div><div class="idx dn"><i>跌停家数</i><b class="num">25</b></div><div class="idx"><i>炸板率</i><b class="num">38.0%</b></div><div class="idx"><i>市场高度</i><b class="num">4</b></div><div class="idx up"><i>昨涨停今表现</i><b class="num">+2.35%</b></div><div class="idx"><i>市场阶段</i><b>修复</b></div></div>
