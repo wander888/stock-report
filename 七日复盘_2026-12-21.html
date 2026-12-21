@@ -94,8 +94,8 @@ h2,h3{margin:0}
 
 /* ── 通用区块 / 折叠卡 ── */
 .sec{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-lg);padding:var(--pad-card) 14px;margin-top:var(--gap-sec);box-shadow:var(--sh-2)}
-.sec-t{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);margin-bottom:12px}
-.sec-t h2,.sec-t h3{font-size:15.5px;font-weight:800;letter-spacing:.005em;display:flex;align-items:center;gap:7px;flex:1;min-width:0;line-height:1.35}
+.sec-t{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px var(--s2);margin-bottom:12px}
+.sec-t h2,.sec-t h3{font-size:15.5px;font-weight:800;letter-spacing:.005em;display:flex;align-items:center;gap:7px;flex:1 1 auto;min-width:0;line-height:1.35;white-space:nowrap}
 .sec-t h2::before,.sec-t h3::before{content:'';width:3px;height:14px;border-radius:2px;background:linear-gradient(180deg,#4F8CFF,var(--brand));flex:none}
 .subh{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:var(--tx-2);background:var(--surface-sunk);border:1px solid var(--bd);border-radius:var(--r-sm);padding:6px 10px;margin:14px 0 8px;letter-spacing:.02em;line-height:1.5}
 .subh::before{content:'';width:3px;height:11px;border-radius:2px;background:var(--brand);flex:none}
@@ -104,7 +104,7 @@ h2,h3{margin:0}
 .note{font-size:12px;color:var(--tx-3);background:var(--surface-sunk);border:1px dashed var(--bd-strong);border-radius:var(--r-md);padding:11px 12px;line-height:1.7}
 .sec2{margin-top:10px}
 .sec2>summary{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-lg);padding:12px 14px;font-size:13.5px;font-weight:700;color:var(--tx-1);box-shadow:var(--sh-2);list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:var(--tap);line-height:1.45}
-.sec2>summary>span{min-width:0;flex:1}
+.sec2>summary>span{min-width:0;flex:1;text-wrap:balance}
 .sec2>summary::-webkit-details-marker{display:none}
 .sec2>summary::after{content:'';width:7px;height:7px;flex:none;border-right:2px solid var(--tx-3);border-bottom:2px solid var(--tx-3);transform:rotate(-45deg) translateY(-2px);transition:transform .15s ease}
 .sec2[open]>summary::after{transform:rotate(45deg) translateY(-1px)}
@@ -172,7 +172,7 @@ a.sc:active{border-color:var(--brand-bd);box-shadow:0 0 0 2px rgba(79,140,255,.1
 .tag-red{background:var(--up-bg);color:var(--up);border-radius:6px;padding:2px 7px;font-size:10.5px;font-weight:700;line-height:1.5;white-space:nowrap}
 .tag-green{background:var(--dn-bg);color:var(--dn);border-radius:6px;padding:2px 7px;font-size:10.5px;font-weight:700;line-height:1.5;white-space:nowrap}
 .tag-amber{background:var(--warn-bg);color:var(--warn);border:1px solid var(--warn-bd);border-radius:6px;padding:2px 7px;font-size:11px;font-weight:600;word-break:break-word;overflow-wrap:anywhere;line-height:1.55}
-.tag-gray{background:var(--flat-bg);color:var(--tx-2);border-radius:6px;padding:2px 7px;font-size:10.5px;font-weight:600;line-height:1.5;white-space:nowrap}
+.tag-gray{background:var(--flat-bg);color:var(--tx-2);border-radius:6px;padding:2px 7px;font-size:10.5px;font-weight:600;line-height:1.55;white-space:normal;overflow-wrap:anywhere;max-width:100%;text-align:left}
 .badge{display:inline-flex;align-items:center;gap:3px;font-size:10.5px;font-weight:700;border-radius:6px;padding:2px 7px;white-space:nowrap;line-height:1.5;letter-spacing:.01em}
 .badge.up{background:var(--up-bg);color:var(--up)}
 .badge.dn{background:var(--dn-bg);color:var(--dn)}
@@ -432,7 +432,7 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>七日复盘 · 四维</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="#sec-emo7">情绪周期</a></span><span><a href="#sec-line7">题材轮动</a></span><span><a href="#sec-cand7">候选触发</a></span><span><a href="#sec-judge7">预判对照</a></span></div></div>
 <div class="wrap" id="top">
-<div class="hero"><div class="h-top"><h1><span class="h-tt">七日复盘</span><span class="h-dt">2026-12-21</span></h1><span class="h-meta"><span class="h-date">数据时刻 17:19</span></span></div>
+<div class="hero"><div class="h-top"><h1><span class="h-tt">七日复盘</span><span class="h-dt">2026-12-21</span></h1><span class="h-meta"><span class="h-date">数据时刻 18:02</span></span></div>
 <p class="h-lead">窗口 <b>2026-12-11 ~ 2026-12-21</b>（7 个交易日） · 四维复盘</p></div>
 <section class="sec" id="sec-emo7"><div class="sec-t"><h3>一、情绪周期（7 日）</h3><span class="badge ghost">事实列示</span></div>
 <div class="r7row"><div class="r7date"><b>12-11</b><span>2026</span><span class="badge brand">加速</span></div><div class="r7main"><div class="sc-meta"><span class="tag-red">涨停 57</span><span class="tag-green">跌停 7</span><span class="tag-gray">炸板率 26.9%</span><span class="tag-gray">市场高度 5 板</span><span class="tag up">昨涨停今表现 +2.16%</span></div><div class="r7split"><i class="u" style="width:89%"></i><i class="d" style="width:11%"></i></div></div></div>
@@ -528,4 +528,4 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="odet"><b>#21 601908</b> · 确定性 待确认 · 2026-12-21 实际开收方向 <b class="dn">下跌</b></div>
 <div class="odet"><b>#22 002641</b> · 确定性 待确认 · 2026-12-21 实际开收方向 <b class="dn">下跌</b></div>
 </section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 预判对照只列事实行（预判分支与次日开收方向对照），不统计命中率/胜率，不构成收益推断 · 生成 2026-12-21 17:19</div></div><nav class="tabbar" aria-label="报告切换"><div class="inner"><a class="" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.8 12 3.6l8.5 7.2"/><path d="M5.5 9.6V20h13V9.6"/><path d="M9.8 20v-5.6h4.4V20"/></svg><span>首页</span></a><a class="" href="盘前报告_2026-12-21.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v3.2"/><path d="M5.9 7.7 8 9.8"/><path d="M18.1 7.7 16 9.8"/><path d="M3.2 18h17.6"/><path d="M7.4 18a4.6 4.6 0 0 1 9.2 0"/></svg><span>盘前</span></a><a class="" href="盘中报告_2026-12-21.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 12.2h4.4l2.4-5.8 4.6 11.2 2.4-5.4h4.6"/></svg><span>盘中</span></a><a class="" href="收盘报告_2026-12-21.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5v15h16"/><path d="M7.6 15.5 11 11.6l3 2.6 4.6-6"/></svg><span>收盘</span></a></div></nav></body></html>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 预判对照只列事实行（预判分支与次日开收方向对照），不统计命中率/胜率，不构成收益推断 · 生成 2026-12-21 18:02</div></div><nav class="tabbar" aria-label="报告切换"><div class="inner"><a class="" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.8 12 3.6l8.5 7.2"/><path d="M5.5 9.6V20h13V9.6"/><path d="M9.8 20v-5.6h4.4V20"/></svg><span>首页</span></a><a class="" href="盘前报告_2026-12-21.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v3.2"/><path d="M5.9 7.7 8 9.8"/><path d="M18.1 7.7 16 9.8"/><path d="M3.2 18h17.6"/><path d="M7.4 18a4.6 4.6 0 0 1 9.2 0"/></svg><span>盘前</span></a><a class="" href="盘中报告_2026-12-21.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 12.2h4.4l2.4-5.8 4.6 11.2 2.4-5.4h4.6"/></svg><span>盘中</span></a><a class="" href="收盘报告_2026-12-21.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5v15h16"/><path d="M7.6 15.5 11 11.6l3 2.6 4.6-6"/></svg><span>收盘</span></a></div></nav></body></html>
