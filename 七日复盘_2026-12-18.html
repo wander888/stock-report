@@ -1,6 +1,5 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-
 <title>七日复盘 2026-12-18</title><style>
 :root{
   --bg:#070B14;--surface:#0F172A;--surface-sunk:#0B1220;--surface-deep:#080D18;
@@ -95,7 +94,7 @@ h2,h3{margin:0}
 /* ── 通用区块 / 折叠卡 ── */
 .sec{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-lg);padding:var(--pad-card) 14px;margin-top:var(--gap-sec);box-shadow:var(--sh-2)}
 .sec-t{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px var(--s2);margin-bottom:12px}
-.sec-t h2,.sec-t h3{font-size:15.5px;font-weight:800;letter-spacing:.005em;display:flex;align-items:center;gap:7px;flex:1 1 auto;min-width:0;line-height:1.35;white-space:nowrap}
+.sec-t h2,.sec-t h3{font-size:15.5px;font-weight:800;letter-spacing:.005em;display:flex;align-items:center;gap:7px;flex:1 1 auto;min-width:0;line-height:1.35;white-space:normal}
 .sec-t h2::before,.sec-t h3::before{content:'';width:3px;height:14px;border-radius:2px;background:linear-gradient(180deg,#4F8CFF,var(--brand));flex:none}
 .subh{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:var(--tx-2);background:var(--surface-sunk);border:1px solid var(--bd);border-radius:var(--r-sm);padding:6px 10px;margin:14px 0 8px;letter-spacing:.02em;line-height:1.5}
 .subh::before{content:'';width:3px;height:11px;border-radius:2px;background:var(--brand);flex:none}
@@ -113,8 +112,8 @@ h2,h3{margin:0}
 .sec2>summary .badge,.sec2>summary .code{flex:none}
 
 /* ── 状态条 / 列表 ── */
-.gateok{background:var(--dn-bg);border:1px solid var(--dn-bd);border-left:3px solid var(--dn);color:#00B87A;border-radius:var(--r-md);padding:9px 11px;margin-top:9px;font-size:12px;font-weight:600;line-height:1.7;overflow-wrap:anywhere}
-.gatewarn{background:var(--warn-bg);border:1px solid var(--warn-bd);border-left:3px solid #F5A524;color:#F5A524;border-radius:var(--r-md);padding:9px 11px;margin-top:9px;font-size:12px;font-weight:600;line-height:1.7;overflow-wrap:anywhere}
+.gateok{background:var(--dn-bg);border:1px solid var(--dn-bd);border-left:3px solid var(--dn);color:#00B87A;border-radius:var(--r-md);padding:9px 11px;margin-top:9px;font-size:12px;font-weight:600;line-height:1.7;overflow-wrap:anywhere;text-wrap:balance}
+.gatewarn{background:var(--warn-bg);border:1px solid var(--warn-bd);border-left:3px solid #F5A524;color:#F5A524;border-radius:var(--r-md);padding:9px 11px;margin-top:9px;font-size:12px;font-weight:600;line-height:1.7;overflow-wrap:anywhere;text-wrap:pretty}
 .card-list{display:flex;flex-direction:column;gap:9px;margin-top:8px}
 .sc{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-md);padding:12px 13px 11px 15px;box-shadow:var(--sh-1)}
 a.sc{display:block;transition:border-color .15s ease,box-shadow .15s ease}
@@ -137,6 +136,10 @@ a.sc:active{border-color:var(--brand-bd);box-shadow:0 0 0 2px rgba(79,140,255,.1
 .sc-meta{font-size:11px;color:var(--tx-3);margin-top:6px;display:flex;gap:4px 9px;flex-wrap:wrap;align-items:center;line-height:1.6}
 .sc-meta b{color:var(--tx-1);font-weight:700}
 .sc-meta .meta{font-size:11px}
+.sc-meta .tag{max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:left;line-height:1.55}
+.sc-meta .fr-tag{display:block;padding:6px 9px;border-radius:10px;line-height:1.65}
+.sc-meta .fr-tag::before{display:inline-block;vertical-align:middle;margin-right:5px}
+.sc-meta .fr-tag b{margin-right:2px}
 .sc-foot{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px;padding-top:9px;border-top:1px dashed var(--bd);font-size:11px;color:var(--tx-3);line-height:1.5}
 .sc-foot .sp{flex:1}
 .sc-foot .cd-link{background:var(--brand-bg);border:none;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:700;color:var(--brand-deep);white-space:nowrap}
@@ -244,7 +247,7 @@ a.tag.tag-brand:active{background:var(--brand);color:#fff}
 /* ── 财务摘要网格 / 指标条 ── */
 .dstat{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r-md);padding:12px 13px;margin-top:9px;display:flex;flex-wrap:wrap;gap:10px 10px;font-size:12.5px;box-shadow:var(--sh-1);line-height:1.55}
 .dstat>span{flex:1 1 42%;min-width:0;display:flex;flex-direction:column;gap:2px;padding:7px 9px;background:var(--surface-sunk);border:1px solid var(--bd);border-radius:var(--r-sm)}
-.dstat b{font-weight:800;font-size:15px;margin-left:0;color:var(--tx-1)}
+.dstat b{font-weight:800;font-size:clamp(12px,3.45vw,15px);margin-left:0;color:var(--tx-1);line-height:1.35;overflow-wrap:anywhere}
 .dstat i{font-style:normal;color:var(--tx-3);font-size:11px;margin-left:0;line-height:1.5}
 .note.warn{color:var(--warn);background:var(--warn-bg);border:1px solid var(--warn-bd);border-style:solid;font-weight:600}
 .note.warn b{color:var(--warn);font-weight:800}
@@ -306,10 +309,12 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
 /* ── 底部 tabbar（SVG 图标） ── */
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(13,21,38,.94);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-top:1px solid var(--bd);padding-bottom:var(--safe-b);box-shadow:0 -4px 18px rgba(0,0,0,.5)}
 .tabbar .inner{max-width:560px;margin:0 auto;display:flex;padding:0 6px}
-.tabbar a{position:relative;flex:1;height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10.5px;color:var(--tx-3);font-weight:600;text-decoration:none;letter-spacing:.02em}
-.tabbar a svg{width:20px;height:20px;display:block}
+.tabbar a,.tabbar .off{position:relative;flex:1;height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10.5px;color:var(--tx-3);font-weight:600;text-decoration:none;letter-spacing:.02em}
+.tabbar a svg,.tabbar .off svg{width:20px;height:20px;display:block}
+.tabbar .off{opacity:.32}
+.tabbar .off.on{opacity:1;color:var(--brand-deep);font-weight:800}
 .tabbar a.on{color:var(--brand-deep);font-weight:800}
-.tabbar a.on::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:22px;height:2.5px;border-radius:0 0 3px 3px;background:var(--brand)}
+.tabbar a.on::before,.tabbar .off.on::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:22px;height:2.5px;border-radius:0 0 3px 3px;background:var(--brand)}
 
 /* ── 窄屏适配 ── */
 @media (max-width:359px){
@@ -317,6 +322,9 @@ th{color:var(--tx-3);font-weight:600;background:var(--surface-sunk);font-size:11
   .hero h1{font-size:18.5px}
   .hero h1 .h-dt{font-size:11px}
   .hero .h-kpi b{font-size:18px}
+  .hero .h-kpi.grid b{font-size:16px}
+  .gx-ring .rv{font-size:16px}
+  .gx-ring svg{width:50px;height:50px}
   .idx{padding:10px 9px 9px}
   .idx b{font-size:15.5px}
   .kbar .kl{width:50px}
@@ -354,6 +362,7 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 .gx-stage .val i{width:7px;height:7px;border-radius:50%;background:var(--warn);box-shadow:0 0 8px var(--warn)}
 .gx-stage .sub{font-size:10px;color:var(--tx-3);margin-top:4px;line-height:1.4}
 .gx-mini{font-size:10.5px;color:var(--tx-3);line-height:1.5;border-left:2px solid var(--bd-strong);padding-left:8px}
+.divider{height:1px;background:var(--bd);margin:12px 0}
 .gx-label{font-size:11px;color:var(--tx-3);font-weight:700;letter-spacing:.05em;margin-bottom:9px;display:flex;align-items:center;gap:6px}
 .gx-label .ic{width:12px;height:12px;flex:none}
 .gx-pyr{display:flex;flex-direction:column;align-items:center;gap:5px}
@@ -428,11 +437,18 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 .cd-c>b.b-lo{background:var(--flat-bg);color:var(--flat)}
 .cd-c>em.cf-note{margin-left:0;font-size:10.5px}
 .cd-facts{font-size:10.5px;color:var(--tx-3);line-height:1.55;padding-left:2px}
+
+/* ── 窄屏兜底（置于文件末尾，覆盖上面所有组件默认值）── */
+@media (max-width:359px){
+  .gx-ring{padding:10px 7px;gap:7px}
+  .gx-ring svg{width:48px;height:48px}
+  .gx-ring .rv{font-size:15px}
+}
 </style></head><body>
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>七日复盘 · 四维</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="#sec-emo7">情绪周期</a></span><span><a href="#sec-line7">题材轮动</a></span><span><a href="#sec-cand7">候选触发</a></span><span><a href="#sec-judge7">预判对照</a></span></div></div>
 <div class="wrap" id="top">
-<div class="hero"><div class="h-top"><h1><span class="h-tt">七日复盘</span><span class="h-dt">2026-12-18</span></h1><span class="h-meta"><span class="h-date">数据时刻 15:45</span></span></div>
+<div class="hero"><div class="h-top"><h1><span class="h-tt">七日复盘</span><span class="h-dt">2026-12-18</span></h1><span class="h-meta"><span class="h-date">数据时刻 21:06</span></span></div>
 <p class="h-lead">窗口 <b>2026-12-10 ~ 2026-12-18</b>（7 个交易日） · 四维复盘</p></div>
 <section class="sec" id="sec-emo7"><div class="sec-t"><h3>一、情绪周期（7 日）</h3><span class="badge ghost">事实列示</span></div>
 <div class="r7row"><div class="r7date"><b>12-10</b><span>2026</span><span class="badge brand">分化</span></div><div class="r7main"><div class="sc-meta"><span class="tag-red">涨停 59</span><span class="tag-green">跌停 2</span><span class="tag-gray">炸板率 35.2%</span><span class="tag-gray">市场高度 4 板</span><span class="tag up">昨涨停今表现 +2.82%</span></div><div class="r7split"><i class="u" style="width:97%"></i><i class="d" style="width:3%"></i></div></div></div>
@@ -454,29 +470,24 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="r7row"><div class="r7date"><b>12-18</b><span>2026</span></div><div class="r7main"><span class="meta">无热度线</span></div></div>
 </section>
 <section class="sec" id="sec-cand7"><div class="sec-t"><h3>三、候选触发情况（7 日窗口）</h3></div>
-<div class="gateok">窗口内候选 20 只（22 条形态） · 已触发 7 只 · 重点 0 只</div>
+<div class="gateok">窗口内候选 15 只（15 条形态） · 已触发 7 只 · 重点 0 只</div>
 <div class="trig"><a class="trig-code" href="个股详情_603755.html">603755</a><div class="trig-main"><span class="badge ghost">首板缩量蓄势</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_603399.html">603399</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">断板收复</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_603098.html">603098</a><div class="trig-main"><span class="badge ghost">涨停双响炮</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_603051.html">603051</a><div class="trig-main"><span class="badge ghost">涨停双响炮</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_601908.html">601908</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">严格修复</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_601579.html">601579</a><div class="trig-main"><span class="badge ghost">恐慌洗盘承接</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600903.html">600903</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600868.html">600868</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600793.html">600793</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">下探抬高</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600719.html">600719</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_600712.html">600712</a><div class="trig-main"><span class="badge ghost">恐慌洗盘承接</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600592.html">600592</a><div class="trig-main"><span class="badge ghost">涨停双响炮</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600475.html">600475</a><div class="trig-main"><span class="badge ghost">首板缩量蓄势</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600103.html">600103</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">下探抬高</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_002641.html">002641</a><div class="trig-main"><span class="badge ghost">首板天量分歧反包</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge up">已触发</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_002017.html">002017</a><div class="trig-main"><span class="badge ghost">涨停双响炮</span><span class="badge ghost">恐慌承接</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_000888.html">000888</a><div class="trig-main"><span class="badge ghost">涨停双响炮</span><span class="badge ghost">恐慌承接</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_000721.html">000721</a><div class="trig-main"><span class="badge ghost">恐慌洗盘承接</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_000573.html">000573</a><div class="trig-main"><span class="badge ghost">涨停双响炮</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
+<div class="trig"><a class="trig-code" href="个股详情_002017.html">002017</a><div class="trig-main"><span class="badge ghost">恐慌洗盘承接</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_000572.html">000572</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
 </section>
 <section class="sec" id="sec-judge7"><div class="sec-t"><h3>四、预判对照（逐日事实行，非胜率统计）</h3></div>
 <p class="note">窗口内无推演结果可对照（12-14..12-17 推演未产出）。</p>
 </section>
-<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 预判对照只列事实行（预判分支与次日开收方向对照），不统计命中率/胜率，不构成收益推断 · 生成 2026-12-21 15:45</div></div><nav class="tabbar" aria-label="报告切换"><div class="inner"><a class="" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.8 12 3.6l8.5 7.2"/><path d="M5.5 9.6V20h13V9.6"/><path d="M9.8 20v-5.6h4.4V20"/></svg><span>首页</span></a><a class="" href="盘前报告_2026-12-18.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v3.2"/><path d="M5.9 7.7 8 9.8"/><path d="M18.1 7.7 16 9.8"/><path d="M3.2 18h17.6"/><path d="M7.4 18a4.6 4.6 0 0 1 9.2 0"/></svg><span>盘前</span></a><a class="" href="盘中报告_2026-12-18.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 12.2h4.4l2.4-5.8 4.6 11.2 2.4-5.4h4.6"/></svg><span>盘中</span></a><a class="" href="收盘报告_2026-12-18.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5v15h16"/><path d="M7.6 15.5 11 11.6l3 2.6 4.6-6"/></svg><span>收盘</span></a></div></nav></body></html>
+<div class="disclaimer">本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。 · 预判对照只列事实行（预判分支与次日开收方向对照），不统计命中率/胜率，不构成收益推断 · 生成 2026-12-21 21:06</div></div><nav class="tabbar" aria-label="报告切换"><div class="inner"><a class="" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.8 12 3.6l8.5 7.2"/><path d="M5.5 9.6V20h13V9.6"/><path d="M9.8 20v-5.6h4.4V20"/></svg><span>首页</span></a><a class="" href="盘前报告_2026-12-18.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v3.2"/><path d="M5.9 7.7 8 9.8"/><path d="M18.1 7.7 16 9.8"/><path d="M3.2 18h17.6"/><path d="M7.4 18a4.6 4.6 0 0 1 9.2 0"/></svg><span>盘前</span></a><a class="" href="盘中报告_2026-12-18.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 12.2h4.4l2.4-5.8 4.6 11.2 2.4-5.4h4.6"/></svg><span>盘中</span></a><a class="" href="收盘报告_2026-12-18.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5v15h16"/><path d="M7.6 15.5 11 11.6l3 2.6 4.6-6"/></svg><span>收盘</span></a></div></nav></body></html>
