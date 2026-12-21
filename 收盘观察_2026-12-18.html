@@ -148,6 +148,15 @@ h2,h3{margin:0}
 .grp-row:last-child{border-bottom:none}
 .grp-row b{font-weight:700;color:var(--tx-1);min-width:0}
 .grp-row span{color:var(--tx-3);text-align:right;white-space:normal;overflow-wrap:anywhere;min-width:0}
+.fold>summary .g-fx{flex:1 1 auto;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 7px;text-align:left}
+.g-fx .g-name{font-weight:800;color:var(--tx-1);min-width:0;overflow-wrap:anywhere}
+.g-fx .g-meta{font-size:10.5px;font-weight:600;color:var(--tx-3);overflow-wrap:anywhere;min-width:0}
+.grp-rank{flex:none;font-size:10.5px;font-weight:800;color:var(--tx-3);font-variant-numeric:tabular-nums}
+.grp-cap{margin:9px 1px 0;font-size:10.5px;font-weight:700;color:var(--tx-3);line-height:1.55}
+.grp-fold>.fold-b .grp-cap{margin-top:0}
+.grp-fold>.fold-b .stk-list{margin-top:7px}
+.cat-h{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 6px;margin:14px 2px 0;padding-left:7px;border-left:3px solid var(--brand);font-size:12.5px;font-weight:800;color:var(--tx-1);line-height:1.5}
+.cat-h small{font-weight:500;font-size:10.5px;color:var(--tx-3);line-height:1.5;overflow-wrap:anywhere}
 
 /* ── 状态条 / 列表 ── */
 .gateok{background:var(--dn-bg);border:1px solid var(--dn-bd);border-left:3px solid var(--dn);color:#00B87A;border-radius:var(--r-md);padding:9px 11px;margin-top:9px;font-size:12px;font-weight:600;line-height:1.7;overflow-wrap:anywhere;text-wrap:balance}
@@ -486,7 +495,7 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>收盘观察 · 2026-12-18</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="#sec-emo">情绪事实</a></span><span><a href="#sec-theme">题材前排</a></span><span><a href="#sec-shape">形态命中</a></span><span><a href="#sec-deep">深度分析</a></span></div></div>
 <div class="wrap" id="top">
-<div class="hero"><div class="h-top"><h1><span class="h-tt">收盘观察</span><span class="h-dt">2026-12-18</span></h1><span class="h-meta"><span class="h-date">数据时刻 21:29</span></span></div>
+<div class="hero"><div class="h-top"><h1><span class="h-tt">收盘观察</span><span class="h-dt">2026-12-18</span></h1><span class="h-meta"><span class="h-date">数据时刻 22:01</span></span></div>
 <p class="h-lead">信号基准 <b>2026-12-18 收盘</b> · 本报告仅做事实列示、形态识别与定性推演，不构成投资建议；不提供价格预测、交易指令或收益保证。</p>
 <div class="h-kpi"><div><i>形态命中</i><b class="num">22</b><small>条 / 20 只</small></div><div><i>推演通过</i><b class="num">22</b><small>过五段门禁</small></div><div><i>热度题材线</i><b class="num">5</b><small>条</small></div></div></div>
 <div class="idxbar"><div class="idx up"><i>涨停家数</i><b class="num">57</b></div><div class="idx dn"><i>跌停家数</i><b class="num">21</b></div><div class="idx"><i>炸板率</i><b class="num">26.9%</b></div><div class="idx"><i>市场高度</i><b class="num">3</b></div><div class="idx up"><i>昨涨停今表现</i><b class="num">+2.20%</b></div><div class="idx"><i>市场阶段</i><b>分化</b></div></div>
@@ -495,39 +504,49 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <details class="fold"><summary>情绪口径与明细 · 温度 / 梯队 / 竞价分箱</summary><div class="fold-b"><div class="ln">温度分 49.0（5日平滑均线 42.6）；口径：70 分及以上为高潮、30 分以下为冰点，中间区间与前 3 日均值比较（2 日确认未落地，此处只列数值）；大面率 6.1%；核按钮 1 家；首板占比 80.7%</div><div class="ln">晋级率对照长期基准：1进2 22.0%（对照长期基准 16.8%）；2进3 33.3%（对照长期基准 33.4%）；3进4 未计算（对照长期基准 46.0%）</div><div class="ln">大盘梯队最高 3 板 · 封板 50 / 触板 70（炸板 20 / 炸板率 28.6%） · 梯队分布 1板 40 / 2板 8 / 3板 2 · 断层 0 / 梯队完整度 1.00 · 2板家数 8 · 1进2 22.0% / 3板以上晋级率 0.0%（昨日 3板及以上 2 家→今日晋级 0 家） · 哑铃结构未触发（需 3板以上晋级率不低于 80%、1进2 不高于 10%、炸板率不低于 45%）</div><div class="ln">主线集中度 20.0%（前三题材线：半导体4 + 人形机器人3 + 机器人3 = 10 / 涨停 50）→ 低于 40%，散乱（“共振”前提不成立）</div><div class="ln">梯队口径：断层=2 板至次高板之间某一档无人、且上下相邻两档都有人；主线集中度按题材线封板数累计（一票多线会重复计入）；1进2 与 3板以上晋级率为跨日口径（昨日封板→今日继续封板）</div><div class="ln">竞价验证分箱（2026-12-17 封板 47 只 → 今日开盘涨幅；有效 47 只 / 缺日线 0 只）：低于 0% 7 家（15%） · 0%–3% 19 家（40%） · 3%–5% 8 家（17%） · 6%附近（5%–7%） 4 家（9%） · 7%–9% 3 家（6%） · 9% 及以上 6 家（13%）；其中今日一字 2 家</div><div class="ln">竞价口径：开盘涨幅=开盘价÷昨收-1（开盘价取 9:25 集合竞价结果）；档位来自知识库，“6%附近”按 5%–7% 计；竞价量能条件缺少竞价额数据，未检验</div></div></details>
 </section>
 <section class="sec" id="sec-theme"><div class="sec-t"><h3>二、题材与前排观察</h3><span class="badge ghost">非支配集</span><span class="badge ghost">归属未经真实催化校验</span></div>
-<div class="sc-meta"><span class="tag">题材阶段：所选日期无题材线通过热度闸，未计算板块阶段（个股回踩与二波见形态识别）</span></div>
+<div class="sc-meta"><span class="tag">题材阶段：所选日期无题材线通过热度闸，未计算板块阶段（个股回踩与二波见形态识别）</span><span class="tag">主线 5</span><span class="tag">局部活跃 7</span></div>
 <details class="fold warn"><summary>数据降级 · 2 项（点击查看）</summary><div class="fold-b"><div class="ln">当日无新闻数据，主线按封板数+接力过闸认定，未经催化校验</div><div class="ln">165 条标签被判非题材剔除，未计入题材线</div></div></details>
 <p class="note warn">当日无题材线通过热度闸（封板不少于 5 家）；以下为有动作的题材线，<b>仅作观察 · 非出手信号</b>。</p>
 <div class="card-list">
-<div class="sc"><div class="sc-h"><span class="badge brand">1</span><span class="nm">半导体</span><span class="sp"></span><span class="badge ghost">当日最高 2 板</span></div><div class="sc-meta"><span class="tag-red">封板 4</span><span class="tag-gray">有动作 6</span><span class="tag-gray">成员 196</span><span class="tag">雪球组 · 暗盘 — · 列2家</span></div>
+<div class="sc"><div class="sc-h"><span class="badge brand">主线 #1</span><span class="nm">半导体</span><span class="sp"></span><span class="badge ghost">当日最高 2 板</span></div><div class="sc-meta"><span class="tag-red">封板 4</span><span class="tag-gray">有动作 6</span><span class="tag-gray">成员 196</span><span class="tag">雪球组 · 暗盘 — · 列2家</span></div>
 <details class="fold mini"><summary>前排明细与复盘 · 0 只</summary><div class="fold-b"><div class="ln">题材连续活跃高度 3 板 · 连续 7 日 · 龙头首封后30分钟内同题材新增涨停 未计算（该线无空间龙：当日最高板不足 2 板或未过热度闸）</div><div class="ln">原前排复盘（对比 2026-12-17 半导体）：掉队 002583（昨第1→退出该线）、600877（昨第2→退出该线）、002197（昨第3→退出该线）</div></div></details>
 </div>
-<div class="sc"><div class="sc-h"><span class="badge brand">2</span><span class="nm">华为算力</span><span class="sp"></span><span class="badge ghost">当日最高 2 板</span></div><div class="sc-meta"><span class="tag-red">封板 2</span><span class="tag-gray">有动作 4</span><span class="tag-gray">成员 104</span></div>
+<div class="sc"><div class="sc-h"><span class="badge brand">主线 #2</span><span class="nm">华为算力</span><span class="sp"></span><span class="badge ghost">当日最高 2 板</span></div><div class="sc-meta"><span class="tag-red">封板 2</span><span class="tag-gray">有动作 4</span><span class="tag-gray">成员 104</span></div>
 <details class="fold mini"><summary>前排明细与复盘 · 0 只</summary><div class="fold-b"><div class="ln">题材连续活跃高度 2 板 · 连续 5 日 · 龙头首封后30分钟内同题材新增涨停 0 家</div><div class="ln">原前排复盘（对比 2026-12-17 华为算力）：掉队 300608（昨第1→退出该线）、002368（昨第2→退出该线）、600850（昨第3→退出该线）</div></div></details>
 </div>
-<div class="sc"><div class="sc-h"><span class="badge brand">3</span><span class="nm">机器人</span><span class="sp"></span><span class="badge ghost">当日最高 1 板</span></div><div class="sc-meta"><span class="tag-red">封板 3</span><span class="tag-gray">有动作 10</span><span class="tag-gray">成员 281</span><span class="tag">雪球组 · 暗盘 — · 列7家</span></div>
+<div class="sc"><div class="sc-h"><span class="badge brand">主线 #3</span><span class="nm">机器人</span><span class="sp"></span><span class="badge ghost">当日最高 1 板</span></div><div class="sc-meta"><span class="tag-red">封板 3</span><span class="tag-gray">有动作 10</span><span class="tag-gray">成员 281</span><span class="tag">雪球组 · 暗盘 — · 列7家</span></div>
 <details class="fold mini"><summary>前排明细与复盘 · 0 只</summary><div class="fold-b"><div class="ln">题材连续活跃高度 4 板 · 连续 8 日 · 龙头首封后30分钟内同题材新增涨停 未计算（该线无空间龙：当日最高板不足 2 板或未过热度闸）</div><div class="ln">原前排复盘（对比 2026-12-17 机器人）：掉队 002467（昨第1→退出该线）、603728（昨第2→退出该线）、603266（昨第3→退出该线）</div></div></details>
 </div>
-<div class="sc"><div class="sc-h"><span class="badge brand">4</span><span class="nm">新能源</span><span class="sp"></span><span class="badge ghost">当日最高 0 板</span></div><div class="sc-meta"><span class="tag-red">封板 0</span><span class="tag-gray">有动作 1</span><span class="tag-gray">成员 12</span></div>
+<div class="sc"><div class="sc-h"><span class="badge brand">主线 #4</span><span class="nm">新能源</span><span class="sp"></span><span class="badge ghost">当日最高 0 板</span></div><div class="sc-meta"><span class="tag-red">封板 0</span><span class="tag-gray">有动作 1</span><span class="tag-gray">成员 12</span></div>
 <details class="fold mini"><summary>前排明细与复盘 · 0 只</summary><div class="fold-b"><div class="ln">题材连续活跃高度 未计算 · 龙头首封后30分钟内同题材新增涨停 未计算（该线无空间龙：当日最高板不足 2 板或未过热度闸）</div></div></details>
 </div>
-<div class="sc"><div class="sc-h"><span class="badge brand">5</span><span class="nm">人形机器人</span><span class="sp"></span><span class="badge ghost">当日最高 1 板</span></div><div class="sc-meta"><span class="tag-red">封板 3</span><span class="tag-gray">有动作 8</span><span class="tag-gray">成员 140</span></div>
+<div class="sc"><div class="sc-h"><span class="badge brand">主线 #5</span><span class="nm">人形机器人</span><span class="sp"></span><span class="badge ghost">当日最高 1 板</span></div><div class="sc-meta"><span class="tag-red">封板 3</span><span class="tag-gray">有动作 8</span><span class="tag-gray">成员 140</span></div>
 <details class="fold mini"><summary>前排明细与复盘 · 0 只</summary><div class="fold-b"><div class="ln">题材连续活跃高度 2 板 · 连续 5 日 · 龙头首封后30分钟内同题材新增涨停 未计算（该线无空间龙：当日最高板不足 2 板或未过热度闸）</div><div class="ln">原前排复盘（对比 2026-12-17 机器人）：掉队 002467（昨第1→退出该线）、603728（昨第2→退出该线）、603266（昨第3→退出该线）</div></div></details>
 </div>
 </div>
-<details class="fold"><summary>其余雪球题材组 · 7 个（活跃 9 组）</summary><div class="fold-b"><div class="grp-list"><div class="grp-row"><b>量子科技</b><span>3家 · 最高1板 · 暗盘 — · 列4家</span></div><div class="grp-row"><b>大消费</b><span>2家 · 最高1板 · 暗盘 — · 列15家</span></div><div class="grp-row"><b>电力/公用</b><span>2家 · 最高1板 · 暗盘 — · 列5家</span></div><div class="grp-row"><b>算力/数据中心</b><span>2家 · 最高2板 · 暗盘 —</span></div><div class="grp-row"><b>AI应用</b><span>1家 · 最高3板 · 暗盘 — · 列11家</span></div><div class="grp-row"><b>旅游</b><span>1家 · 最高1板 · 暗盘 — · 列3家</span></div><div class="grp-row"><b>烟草</b><span>1家 · 最高1板 · 暗盘 — · 列3家</span></div></div><div class="ln" style="margin-top:8px">题材组口径：雪球 App 俗称分组（教师截图转录，line_source=xq_app）；暗盘资金为截图原值（dark_source=xq_dark）；仅事实列示。</div></div></details>
-<details class="fold mini"><summary>指标口径 · 线级结论 / 可交易启动器 / 封板质量</summary><div class="fold-b"><div class="ln">线级结论口径：归属未经真实催化校验；带动效应窗口=龙头首封后墙钟 30 分钟，跨越午休不折算，只列事实、不做判定。</div><div class="ln">可交易启动器：未定义（知识库无判据，不计算）；容量中军候选=市值不低于 200 亿，或该线当日成交额前 2，且日成交不低于 20 亿（知识库的「很少连板 / 走5、10日线」本表不可判，故只作候选）；封板质量按封单、炸板、首封、稳定、换手、位置六项打分，满分 100。</div></div></details>
+<div class="cat-h">局部活跃 · 7 个<small>封板&lt;5家 · 按封板家数→最高板→暗盘资金排序</small></div>
+<details class="fold mini grp-fold"><summary><span class="g-fx"><span class="grp-rank">#1</span><span class="g-name">量子科技</span><span class="g-meta">3家 · 最高1板 · 暗盘 — · 列4家</span></span></summary><div class="fold-b"><div class="ln">该组暂无成员明细。</div></div></details>
+<details class="fold mini grp-fold"><summary><span class="g-fx"><span class="grp-rank">#2</span><span class="g-name">算力/数据中心</span><span class="g-meta">2家 · 最高2板 · 暗盘 —</span></span></summary><div class="fold-b"><div class="ln">该组暂无成员明细。</div></div></details>
+<details class="fold mini grp-fold"><summary><span class="g-fx"><span class="grp-rank">#3</span><span class="g-name">大消费</span><span class="g-meta">2家 · 最高1板 · 暗盘 — · 列15家</span></span></summary><div class="fold-b"><div class="ln">该组暂无成员明细。</div></div></details>
+<details class="fold mini grp-fold"><summary><span class="g-fx"><span class="grp-rank">#4</span><span class="g-name">电力/公用</span><span class="g-meta">2家 · 最高1板 · 暗盘 — · 列5家 · 展开5只</span></span></summary><div class="fold-b"><div class="grp-cap">组内排序：连板数 → 暗盘资金（点击个股查看详情）</div><div class="stk-list"><a class="stk-row" href="个股详情_600396.html"><div class="stk-top"><span class="grp-rank">#1</span><span class="code">600396</span><span class="nm">华电辽能</span><span class="sp"></span><em class="pct num up">+9.98%</em><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>连板 <b>1</b></span><span>暗盘 +0.00亿</span></div></a><a class="stk-row" href="个股详情_600719.html"><div class="stk-top"><span class="grp-rank">#2</span><span class="code">600719</span><span class="nm">大连热电</span><span class="sp"></span><em class="pct num up">+10.07%</em><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>连板 <b>1</b></span><span>暗盘 +0.00亿</span></div></a><a class="stk-row" href="个股详情_003039.html"><div class="stk-top"><span class="grp-rank">#3</span><span class="code">003039</span><span class="nm">顺控发展</span><span class="sp"></span><em class="pct num up">+1.21%</em><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>连板 <b>0</b></span><span>暗盘 +0.00亿</span></div></a><a class="stk-row" href="个股详情_600149.html"><div class="stk-top"><span class="grp-rank">#4</span><span class="code">600149</span><span class="nm">廊坊发展</span><span class="sp"></span><em class="pct num dn">-0.72%</em><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>连板 <b>0</b></span><span>暗盘 +0.00亿</span></div></a><a class="stk-row" href="个股详情_605011.html"><div class="stk-top"><span class="grp-rank">#5</span><span class="code">605011</span><span class="nm">杭州热电</span><span class="sp"></span><em class="pct num up">+7.05%</em><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>连板 <b>0</b></span><span>暗盘 +0.00亿</span></div></a></div></div></details>
+<details class="fold mini grp-fold"><summary><span class="g-fx"><span class="grp-rank">#5</span><span class="g-name">AI应用</span><span class="g-meta">1家 · 最高3板 · 暗盘 — · 列11家</span></span></summary><div class="fold-b"><div class="ln">该组暂无成员明细。</div></div></details>
+<details class="fold mini grp-fold"><summary><span class="g-fx"><span class="grp-rank">#6</span><span class="g-name">旅游</span><span class="g-meta">1家 · 最高1板 · 暗盘 — · 列3家</span></span></summary><div class="fold-b"><div class="ln">该组暂无成员明细。</div></div></details>
+<details class="fold mini grp-fold"><summary><span class="g-fx"><span class="grp-rank">#7</span><span class="g-name">烟草</span><span class="g-meta">1家 · 最高1板 · 暗盘 — · 列3家 · 展开3只</span></span></summary><div class="fold-b"><div class="grp-cap">组内排序：连板数 → 暗盘资金（点击个股查看详情）</div><div class="stk-list"><a class="stk-row" href="个股详情_002565.html"><div class="stk-top"><span class="grp-rank">#1</span><span class="code">002565</span><span class="nm">顺灏股份</span><span class="sp"></span><em class="pct num up">+10.05%</em><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>连板 <b>1</b></span><span>暗盘 +0.00亿</span></div></a><a class="stk-row" href="个股详情_000812.html"><div class="stk-top"><span class="grp-rank">#2</span><span class="code">000812</span><span class="nm">陕西金叶</span><span class="sp"></span><em class="pct num up">+0.52%</em><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>连板 <b>0</b></span><span>暗盘 +0.00亿</span></div></a><a class="stk-row" href="个股详情_600356.html"><div class="stk-top"><span class="grp-rank">#3</span><span class="code">600356</span><span class="nm">恒丰纸业</span><span class="sp"></span><em class="pct num up">+1.72%</em><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>连板 <b>0</b></span><span>暗盘 +0.00亿</span></div></a></div></div></details>
+<details class="fold mini"><summary>题材组口径说明</summary><div class="fold-b"><div class="ln">题材组口径：雪球 App 俗称分组（教师截图转录，line_source=xq_app）；暗盘资金为截图原值（dark_source=xq_dark）；仅事实列示。</div></div></details>
+<details class="fold mini"><summary>指标口径 · 线级结论 / 可交易启动器 / 封板质量</summary><div class="fold-b"><div class="ln">线级结论口径：归属未经真实催化校验；带动效应窗口=龙头首封后墙钟 30 分钟，跨越午休不折算，只列事实、不做判定。</div><div class="ln">可交易启动器：未定义（知识库无判据，不计算）；容量中军候选=市值不低于 200 亿，或该线当日成交额前 2，且日成交不低于 20 亿（知识库的「很少连板 / 走5、10日线」本表不可判，故只作候选）；封板质量按封单、炸板、首封、稳定、换手、位置六项打分，满分 100。</div><div class="ln">排序口径：主线按热度排名；其余题材组先按类别（活跃支线/局部活跃/未归类）再按封板家数→最高板→暗盘资金；组内个股按连板数→暗盘资金。</div></div></details>
 </section>
 <section class="sec" id="sec-shape"><div class="sec-t"><h3>三、技能形态识别</h3><span class="badge ghost">22 条命中</span></div>
-<details class="fold"><summary>回调修复 · 4 条命中</summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_601908.html"><div class="stk-top"><span class="code">601908</span><span class="nm">京运通</span><span class="badge ghost">严格修复</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-18</b></span><span>最新 2.69 <em class="num up">+1.89%</em></span><span>妖股 48.0分·中</span><span>量能 较前日量比 0.64 / 较5日均量 1.33 / 收盘位置 0.89</span></div></a><a class="stk-row" href="个股详情_600103.html"><div class="stk-top"><span class="code">600103</span><span class="nm">青山纸业</span><span class="badge ghost">下探抬高</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-18</b></span><span>最新 3.72 <em class="num up">+2.48%</em></span><span>妖股 57.0分·高</span><span>量能 较前日量比 0.84 / 较5日均量 1.60 / 收盘位置 0.71</span></div></a><a class="stk-row" href="个股详情_600793.html"><div class="stk-top"><span class="code">600793</span><span class="nm">宜宾纸业</span><span class="badge ghost">下探抬高</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-18</b></span><span>最新 15.67 <em class="num up">+2.69%</em></span><span>妖股 76.0分·极高</span><span>量能 较前日量比 0.86 / 较5日均量 1.72 / 收盘位置 0.46</span></div></a><a class="stk-row" href="个股详情_603399.html"><div class="stk-top"><span class="code">603399</span><span class="nm">永杉锂业</span><span class="badge ghost">断板收复</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-18</b></span><span>最新 10.98 <em class="num up">+3.98%</em></span><span>妖股 59.0分·高</span><span>量能 较前日量比 0.93 / 较5日均量 2.28 / 收盘位置 0.71</span></div></a></div></div></details>
-<details class="fold"><summary>涨停双响炮 · 6 条命中</summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_000573.html"><div class="stk-top"><span class="code">000573</span><span class="nm">粤宏远A</span><span class="badge ghost">双响炮</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-17</b></span><span>最新 5.07 <em class="num up">+9.98%</em></span><span>妖股 73.0分·极高</span><span>量能 较前日量比 2.37 / 较5日均量 4.43 / 收盘位置 1.00</span></div></a><a class="stk-row" href="个股详情_000888.html"><div class="stk-top"><span class="code">000888</span><span class="nm">峨眉山A</span><span class="badge ghost">双响炮</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-18</b></span><span>最新 14.96 <em class="num up">+10.00%</em></span><span>妖股 41.0分·中</span><span>量能 较前日量比 0.33 / 较5日均量 0.42 / 收盘位置 1.00</span></div></a><a class="stk-row" href="个股详情_002017.html"><div class="stk-top"><span class="code">002017</span><span class="nm">东信和平</span><span class="badge ghost">双响炮</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-18</b></span><span>最新 18.46 <em class="num up">+10.01%</em></span><span>妖股 71.0分·极高</span><span>量能 较前日量比 0.91 / 较5日均量 1.11 / 收盘位置 1.00</span></div></a><a class="stk-row" href="个股详情_600592.html"><div class="stk-top"><span class="code">600592</span><span class="nm">龙溪股份</span><span class="badge ghost">双响炮</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-16</b></span><span>最新 16.45 <em class="num dn">-3.91%</em></span><span>妖股 50.0分·高</span><span>量能 较前日量比 2.05 / 较5日均量 2.55 / 收盘位置 1.00</span></div></a><a class="stk-row" href="个股详情_603051.html"><div class="stk-top"><span class="code">603051</span><span class="nm">鹿山新材</span><span class="badge ghost">双响炮</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-17</b></span><span>最新 32.17 <em class="num dn">-0.53%</em></span><span>妖股 53.0分·高</span><span>量能 较前日量比 1.28 / 较5日均量 1.14 / 收盘位置 1.00</span></div></a><a class="stk-row" href="个股详情_603098.html"><div class="stk-top"><span class="code">603098</span><span class="nm">森特股份</span><span class="badge ghost">双响炮</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-16</b></span><span>最新 12.51 <em class="num dn">-0.32%</em></span><span>妖股 54.0分·高</span><span>量能 较前日量比 2.57 / 较5日均量 1.29 / 收盘位置 1.00</span></div></a></div></div></details>
-<details class="fold"><summary>首板缩量蓄势 · 2 条命中</summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_600475.html"><div class="stk-top"><span class="code">600475</span><span class="nm">华光环能</span><span class="badge ghost">缩量蓄势</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-18</b></span><span>最新 11.21 <em class="num up">+0.72%</em></span><span>妖股 52.0分·高</span><span>量能 较前日量比 1.19 / 较5日均量 0.87 / 收盘位置 0.60</span></div></a><a class="stk-row" href="个股详情_603755.html"><div class="stk-top"><span class="code">603755</span><span class="nm">日辰股份</span><span class="badge ghost">缩量蓄势</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-18</b></span><span>最新 24.68 <em class="num up">+0.20%</em></span><span>妖股 18.0分·低</span><span>量能 较前日量比 1.69 / 较5日均量 1.06 / 收盘位置 0.31</span></div></a></div></div></details>
-<details class="fold"><summary>恐慌洗盘承接 · 5 条命中</summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_000721.html"><div class="stk-top"><span class="code">000721</span><span class="nm">西安饮食</span><span class="badge ghost">恐慌承接</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-17</b></span><span>最新 10.43 <em class="num up">+10.02%</em></span><span>妖股 82.0分·极高</span><span>量能 较前日量比 3.90 / 较5日均量 1.80 / 收盘位置 0.83</span></div></a><a class="stk-row" href="个股详情_000888.html"><div class="stk-top"><span class="code">000888</span><span class="nm">峨眉山A</span><span class="badge ghost">恐慌承接</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-17</b></span><span>最新 14.96 <em class="num up">+10.00%</em></span><span>妖股 41.0分·中</span><span>量能 较前日量比 1.98 / 较5日均量 1.55 / 收盘位置 0.34</span></div></a><a class="stk-row" href="个股详情_002017.html"><div class="stk-top"><span class="code">002017</span><span class="nm">东信和平</span><span class="badge ghost">恐慌承接</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-16</b></span><span>最新 18.46 <em class="num up">+10.01%</em></span><span>妖股 71.0分·极高</span><span>量能 较前日量比 2.84 / 较5日均量 1.43 / 收盘位置 0.78</span></div></a><a class="stk-row" href="个股详情_600712.html"><div class="stk-top"><span class="code">600712</span><span class="nm">南宁百货</span><span class="badge ghost">恐慌承接</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-17</b></span><span>最新 5.1 <em class="num up">+4.08%</em></span><span>妖股 81.0分·极高</span><span>量能 较前日量比 1.79 / 较5日均量 1.05 / 收盘位置 0.49</span></div></a><a class="stk-row" href="个股详情_601579.html"><div class="stk-top"><span class="code">601579</span><span class="nm">会稽山</span><span class="badge ghost">恐慌承接</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-16</b></span><span>最新 23.95 <em class="num dn">-3.31%</em></span><span>妖股 59.0分·高</span><span>量能 较前日量比 1.61 / 较5日均量 0.72 / 收盘位置 0.78</span></div></a></div></div></details>
-<details class="fold"><summary>底部天量启动 · 4 条命中</summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_000572.html"><div class="stk-top"><span class="code">000572</span><span class="nm">海马汽车</span><span class="badge ghost">天量启动</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-16</b></span><span>最新 3.5 <em class="num up">+10.06%</em></span><span>妖股 67.0分·高</span><span>量能 较前日量比 1.24 / 较5日均量 3.10 / 收盘位置 0.61</span></div></a><a class="stk-row" href="个股详情_600719.html"><div class="stk-top"><span class="code">600719</span><span class="nm">大连热电</span><span class="badge ghost">天量启动</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-16</b></span><span>最新 8.2 <em class="num up">+10.07%</em></span><span>妖股 75.0分·极高</span><span>量能 较前日量比 11.72 / 较5日均量 20.40 / 收盘位置 0.53</span></div></a><a class="stk-row" href="个股详情_600868.html"><div class="stk-top"><span class="code">600868</span><span class="nm">梅雁吉祥</span><span class="badge ghost">天量启动</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-18</b></span><span>最新 2.6 <em class="num up">+10.17%</em></span><span>妖股 66.0分·高</span><span>量能 较前日量比 3.39 / 较5日均量 5.07 / 收盘位置 1.00</span></div></a><a class="stk-row" href="个股详情_600903.html"><div class="stk-top"><span class="code">600903</span><span class="nm">贵州燃气</span><span class="badge ghost">天量启动</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-16</b></span><span>最新 6.4 <em class="num up">+5.96%</em></span><span>妖股 76.0分·极高</span><span>量能 较前日量比 3.23 / 较5日均量 6.23 / 收盘位置 0.22</span></div></a></div></div></details>
-<details class="fold"><summary>首板天量分歧反包 · 1 条命中</summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_002641.html"><div class="stk-top"><span class="code">002641</span><span class="nm">公元股份</span><span class="badge ghost">天量反包</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>成立 <b>2026-12-18</b></span><span>最新 3.34 <em class="num dn">-4.02%</em></span><span>妖股 47.0分·中</span><span>量能 较前日量比 0.67 / 较5日均量 2.38 / 收盘位置 0.48</span></div></a></div></div></details>
-<details class="fold mini"><summary>量能口径与数据提示</summary><div class="fold-b"><div class="ln">量能事实口径（成立日原值）：较前日量比=当日成交额÷前一交易日成交额；较5日均量=当日成交额÷前5日均成交额（不含当日）；收盘位置=(收盘价-最低价)÷(最高价-最低价)，0=收在最低、1=收在最高。只列原值，不下结论。</div><div class="ln">口径提示：部分形态的资格校验未完成。说明：本地日线为不复权数据；断板回调修复类资格/除权项待人工复核；涨停判据按分价比较。</div></div></details>
+<details class="fold" open><summary><span class="g-fx"><span class="g-name">恐慌洗盘承接 · 5 条</span><span class="g-meta">最高排名 #1 · 确定 2 / 较确定 1 · 共 5 只</span></span></summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_000721.html"><div class="stk-top"><span class="badge brand">#1</span><span class="code">000721</span><span class="nm">西安饮食</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 恐慌承接</span><span>成立 <b>2026-12-17</b></span><span>最新 10.43 <em class="num up">+10.02%</em></span><span>妖股 82.0分·极高</span><span>量能 较前日量比 3.90 / 较5日均量 1.80 / 收盘位置 0.83</span></div></a><a class="stk-row" href="个股详情_002017.html"><div class="stk-top"><span class="badge brand">#3</span><span class="code">002017</span><span class="nm">东信和平</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 恐慌承接</span><span>成立 <b>2026-12-16</b></span><span>最新 18.46 <em class="num up">+10.01%</em></span><span>妖股 71.0分·极高</span><span>量能 较前日量比 2.84 / 较5日均量 1.43 / 收盘位置 0.78</span></div></a><a class="stk-row" href="个股详情_000888.html"><div class="stk-top"><span class="badge brand">#14</span><span class="code">000888</span><span class="nm">峨眉山A</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 恐慌承接</span><span>成立 <b>2026-12-17</b></span><span>最新 14.96 <em class="num up">+10.00%</em></span><span>妖股 41.0分·中</span><span>量能 较前日量比 1.98 / 较5日均量 1.55 / 收盘位置 0.34</span></div></a><a class="stk-row" href="个股详情_600712.html"><div class="stk-top"><span class="badge brand">#16</span><span class="code">600712</span><span class="nm">南宁百货</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 恐慌承接</span><span>成立 <b>2026-12-17</b></span><span>最新 5.1 <em class="num up">+4.08%</em></span><span>妖股 81.0分·极高</span><span>量能 较前日量比 1.79 / 较5日均量 1.05 / 收盘位置 0.49</span></div></a><a class="stk-row" href="个股详情_601579.html"><div class="stk-top"><span class="badge brand">#19</span><span class="code">601579</span><span class="nm">会稽山</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 恐慌承接</span><span>成立 <b>2026-12-16</b></span><span>最新 23.95 <em class="num dn">-3.31%</em></span><span>妖股 59.0分·高</span><span>量能 较前日量比 1.61 / 较5日均量 0.72 / 收盘位置 0.78</span></div></a></div></div></details>
+<details class="fold"><summary><span class="g-fx"><span class="g-name">涨停双响炮 · 6 条</span><span class="g-meta">最高排名 #2 · 确定 2 / 较确定 4 · 共 6 只</span></span></summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_000573.html"><div class="stk-top"><span class="badge brand">#2</span><span class="code">000573</span><span class="nm">粤宏远A</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 双响炮</span><span>成立 <b>2026-12-17</b></span><span>最新 5.07 <em class="num up">+9.98%</em></span><span>妖股 73.0分·极高</span><span>量能 较前日量比 2.37 / 较5日均量 4.43 / 收盘位置 1.00</span></div></a><a class="stk-row" href="个股详情_000888.html"><div class="stk-top"><span class="badge brand">#6</span><span class="code">000888</span><span class="nm">峨眉山A</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 双响炮</span><span>成立 <b>2026-12-18</b></span><span>最新 14.96 <em class="num up">+10.00%</em></span><span>妖股 41.0分·中</span><span>量能 较前日量比 0.33 / 较5日均量 0.42 / 收盘位置 1.00</span></div></a><a class="stk-row" href="个股详情_002017.html"><div class="stk-top"><span class="badge brand">#9</span><span class="code">002017</span><span class="nm">东信和平</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 双响炮</span><span>成立 <b>2026-12-18</b></span><span>最新 18.46 <em class="num up">+10.01%</em></span><span>妖股 71.0分·极高</span><span>量能 较前日量比 0.91 / 较5日均量 1.11 / 收盘位置 1.00</span></div></a><a class="stk-row" href="个股详情_603098.html"><div class="stk-top"><span class="badge brand">#11</span><span class="code">603098</span><span class="nm">森特股份</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 双响炮</span><span>成立 <b>2026-12-16</b></span><span>最新 12.51 <em class="num dn">-0.32%</em></span><span>妖股 54.0分·高</span><span>量能 较前日量比 2.57 / 较5日均量 1.29 / 收盘位置 1.00</span></div></a><a class="stk-row" href="个股详情_603051.html"><div class="stk-top"><span class="badge brand">#12</span><span class="code">603051</span><span class="nm">鹿山新材</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 双响炮</span><span>成立 <b>2026-12-17</b></span><span>最新 32.17 <em class="num dn">-0.53%</em></span><span>妖股 53.0分·高</span><span>量能 较前日量比 1.28 / 较5日均量 1.14 / 收盘位置 1.00</span></div></a><a class="stk-row" href="个股详情_600592.html"><div class="stk-top"><span class="badge brand">#13</span><span class="code">600592</span><span class="nm">龙溪股份</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 双响炮</span><span>成立 <b>2026-12-16</b></span><span>最新 16.45 <em class="num dn">-3.91%</em></span><span>妖股 50.0分·高</span><span>量能 较前日量比 2.05 / 较5日均量 2.55 / 收盘位置 1.00</span></div></a></div></div></details>
+<details class="fold"><summary><span class="g-fx"><span class="g-name">底部天量启动 · 4 条</span><span class="g-meta">最高排名 #4 · 确定 1 / 较确定 3 · 共 4 只</span></span></summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_000572.html"><div class="stk-top"><span class="badge brand">#4</span><span class="code">000572</span><span class="nm">海马汽车</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 天量启动</span><span>成立 <b>2026-12-16</b></span><span>最新 3.5 <em class="num up">+10.06%</em></span><span>妖股 67.0分·高</span><span>量能 较前日量比 1.24 / 较5日均量 3.10 / 收盘位置 0.61</span></div></a><a class="stk-row" href="个股详情_600903.html"><div class="stk-top"><span class="badge brand">#7</span><span class="code">600903</span><span class="nm">贵州燃气</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 天量启动</span><span>成立 <b>2026-12-16</b></span><span>最新 6.4 <em class="num up">+5.96%</em></span><span>妖股 76.0分·极高</span><span>量能 较前日量比 3.23 / 较5日均量 6.23 / 收盘位置 0.22</span></div></a><a class="stk-row" href="个股详情_600719.html"><div class="stk-top"><span class="badge brand">#8</span><span class="code">600719</span><span class="nm">大连热电</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 天量启动</span><span>成立 <b>2026-12-16</b></span><span>最新 8.2 <em class="num up">+10.07%</em></span><span>妖股 75.0分·极高</span><span>量能 较前日量比 11.72 / 较5日均量 20.40 / 收盘位置 0.53</span></div></a><a class="stk-row" href="个股详情_600868.html"><div class="stk-top"><span class="badge brand">#10</span><span class="code">600868</span><span class="nm">梅雁吉祥</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 天量启动</span><span>成立 <b>2026-12-18</b></span><span>最新 2.6 <em class="num up">+10.17%</em></span><span>妖股 66.0分·高</span><span>量能 较前日量比 3.39 / 较5日均量 5.07 / 收盘位置 1.00</span></div></a></div></div></details>
+<details class="fold"><summary><span class="g-fx"><span class="g-name">首板缩量蓄势 · 2 条</span><span class="g-meta">最高排名 #5 · 确定 1 / 较确定 1 · 共 2 只</span></span></summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_600475.html"><div class="stk-top"><span class="badge brand">#5</span><span class="code">600475</span><span class="nm">华光环能</span><span class="sp"></span><span class="badge up">确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 缩量蓄势</span><span>成立 <b>2026-12-18</b></span><span>最新 11.21 <em class="num up">+0.72%</em></span><span>妖股 52.0分·高</span><span>量能 较前日量比 1.19 / 较5日均量 0.87 / 收盘位置 0.60</span></div></a><a class="stk-row" href="个股详情_603755.html"><div class="stk-top"><span class="badge brand">#15</span><span class="code">603755</span><span class="nm">日辰股份</span><span class="sp"></span><span class="badge up">较确定</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 缩量蓄势</span><span>成立 <b>2026-12-18</b></span><span>最新 24.68 <em class="num up">+0.20%</em></span><span>妖股 18.0分·低</span><span>量能 较前日量比 1.69 / 较5日均量 1.06 / 收盘位置 0.31</span></div></a></div></div></details>
+<details class="fold"><summary><span class="g-fx"><span class="g-name">回调修复 · 4 条</span><span class="g-meta">最高排名 #17 · 共 4 只</span></span></summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_600793.html"><div class="stk-top"><span class="badge brand">#17</span><span class="code">600793</span><span class="nm">宜宾纸业</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 下探抬高</span><span>成立 <b>2026-12-18</b></span><span>最新 15.67 <em class="num up">+2.69%</em></span><span>妖股 76.0分·极高</span><span>量能 较前日量比 0.86 / 较5日均量 1.72 / 收盘位置 0.46</span></div></a><a class="stk-row" href="个股详情_603399.html"><div class="stk-top"><span class="badge brand">#18</span><span class="code">603399</span><span class="nm">永杉锂业</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 断板收复</span><span>成立 <b>2026-12-18</b></span><span>最新 10.98 <em class="num up">+3.98%</em></span><span>妖股 59.0分·高</span><span>量能 较前日量比 0.93 / 较5日均量 2.28 / 收盘位置 0.71</span></div></a><a class="stk-row" href="个股详情_600103.html"><div class="stk-top"><span class="badge brand">#20</span><span class="code">600103</span><span class="nm">青山纸业</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 下探抬高</span><span>成立 <b>2026-12-18</b></span><span>最新 3.72 <em class="num up">+2.48%</em></span><span>妖股 57.0分·高</span><span>量能 较前日量比 0.84 / 较5日均量 1.60 / 收盘位置 0.71</span></div></a><a class="stk-row" href="个股详情_601908.html"><div class="stk-top"><span class="badge brand">#21</span><span class="code">601908</span><span class="nm">京运通</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 严格修复</span><span>成立 <b>2026-12-18</b></span><span>最新 2.69 <em class="num up">+1.89%</em></span><span>妖股 48.0分·中</span><span>量能 较前日量比 0.64 / 较5日均量 1.33 / 收盘位置 0.89</span></div></a></div></div></details>
+<details class="fold"><summary><span class="g-fx"><span class="g-name">首板天量分歧反包 · 1 条</span><span class="g-meta">最高排名 #22 · 共 1 只</span></span></summary><div class="fold-b"><div class="stk-list"><a class="stk-row" href="个股详情_002641.html"><div class="stk-top"><span class="badge brand">#22</span><span class="code">002641</span><span class="nm">公元股份</span><span class="sp"></span><span class="badge up">待确认</span><span class="stk-more">详情 ›</span></div><div class="stk-meta"><span>形态 天量反包</span><span>成立 <b>2026-12-18</b></span><span>最新 3.34 <em class="num dn">-4.02%</em></span><span>妖股 47.0分·中</span><span>量能 较前日量比 0.67 / 较5日均量 2.38 / 收盘位置 0.48</span></div></a></div></div></details>
+<details class="fold mini"><summary>量能口径与数据提示</summary><div class="fold-b"><div class="ln">量能事实口径（成立日原值）：较前日量比=当日成交额÷前一交易日成交额；较5日均量=当日成交额÷前5日均成交额（不含当日）；收盘位置=(收盘价-最低价)÷(最高价-最低价)，0=收在最低、1=收在最高。只列原值，不下结论。</div><div class="ln">排序口径：形态分组按组内最高推演排名（无推演日按命中条数）；组内按推演排名 → 确定性 → 妖股辨识度 → 质量分；#排名与第四章深度分析一致。</div><div class="ln">口径提示：部分形态的资格校验未完成。说明：本地日线为不复权数据；断板回调修复类资格/除权项待人工复核；涨停判据按分价比较。</div></div></details>
 </section>
-<section class="sec" id="sec-deep"><div class="sec-t"><h3>四、命中后深度分析</h3><span class="badge ghost">确定性排名 · 妖股辨识度</span></div>
+<section class="sec" id="sec-deep"><div class="sec-t"><h3>四、命中后深度分析</h3><span class="badge ghost">按形态分类 · 组内按确定性排名</span></div>
+<div class="sc-meta"><span class="tag">共 22 条 · 按形态大类分组 · 组内按确定性 #排名排序</span></div>
+<div class="cat-h">恐慌洗盘承接<small>最高 #1 · 5 只 · 确定 2 · 组内按 #排名 排序</small></div>
 <details class="sec2"><summary><span><b class="num">#1</b> 西安饮食 <span class="code">000721</span> · 恐慌洗盘承接 · 2026-12-17</span><span class="badge up">确定</span></summary><div class="sec">
 <div class="stk-meta"><a class="cd-link" href="个股详情_000721.html">查看 西安饮食 个股详情 ›</a></div>
 <p class="sc-reason"><b>结论</b>：恐慌承接 五连板段末板后恐慌缩量跌停、次日放量红柱承接、12-18 涨停反包确认，A–E 与 F 反包确认全部成立，为当日确定性最高；辨识度 82 分（极高）且当前妖股。定级依据：连跌 5 天、D 日 -10.03% 缩量恐慌、E 日实体 +14.22%、F 涨停确认，无资格缺口。</p>
@@ -557,36 +576,6 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <ul class="rules"><li>情绪面：12-17 市场本地标签修复：涨停 50 / 最高 4 板 / 炸板率 37.5%，属超跌修复日；12-18 转为分化（涨停 57 / 最高 3 板 / 炸板率 26.9%）；该股 12-18 涨停属高标反包修复，市场最高仅 3 板，情绪仍处分化而非高潮。</li><li>资金流动：12-18 换手 31.0%、封单额 3902 万元、1 次开板；E 日成交 1.998 亿股约为前 20 日均量1709 万股的 11.7 倍，放量承接明显，属存量资金回流高辨识度标的。</li><li>龙头战法：当前妖股（近 5 日 2 涨停、最长连续 2 板）兼历史妖股（最高 6 连板、涨停 128 次、3+ 连板段 9 段），市场辨识度 82 分极高；12-18 反包涨停但市场连板高度受限于 3 板，属高标情绪修复核心观察对象，尚非新周期总龙头。</li><li>定级依据：恐慌承接 形态 A–E 硬条件与 F 反包确认均满足；受理数据无缺口（资格项不涉及）。</li><li>失效条件：若 12-19 起收盘跌破 12-17 承接日最低价，或跌破 9.0 元附近平台，则反包确认失效。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
 <div class="subh">缺口与未知</div>
 <ul class="rules"><li>基本面 · PE(TTM)：亏损，PE(TTM) 不适用</li><li>题材阶段：该线当日无板块阶段记录（完整口径：初现、分歧、回踩、二波、退潮）</li></ul>
-</div></details>
-<details class="sec2"><summary><span><b class="num">#2</b> 粤宏远A <span class="code">000573</span> · 涨停双响炮 · 2026-12-17</span><span class="badge up">确定</span></summary><div class="sec">
-<div class="stk-meta"><a class="cd-link" href="个股详情_000573.html">查看 粤宏远A 个股详情 ›</a></div>
-<p class="sc-reason"><b>结论</b>：双响炮四条件全成立（首板 12-08、二板 12-17 间隔 6 日，调整低点 3.94 守住首板开 3.75，调整期缩量，二板量 2.66× 首板），且 12-18 再涨停走强，确认度居前；辨识度 73 分极高、当前妖股。定级依据：C1–C4 全过、二板后延续强势。</p>
-<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
-<span>EPS<b class="num">0.0521 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>归母净利<b class="num">33277671.5 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>扣非净利<b class="num">16202606.74 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>经营现金流<b class="num">-9490579.0 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>未分配利润<b class="num">186086392.85 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>PE(TTM)<b class="num">116.82 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>流动比率<b class="num">7.1532 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-</div>
-<div class="subh">情绪面</div>
-<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
-<div class="subh">题材</div>
-<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：人形机器人+精密传动+股权收购完成+房地产</li><li>催化：粤宏远Ａ:关于收购深圳市金旺达机电有限公司100%股权进展暨完成工商变更登记的公告（来源 东方财富公告，时间 2026-12-16）</li></ul>
-<div class="subh">近期走势</div>
-<ul class="rules"><li>均线：MA5 4.40 / MA10 4.20 / MA20 3.97（多头排列）</li><li>量比（对前5日均量）：2.06；距60日高回撤：0.00%</li><li>近5日涨跌：2026-12-14:0.5%、2026-12-15:1.23%、2026-12-16:2.2%、2026-12-17:10.02%、2026-12-18:9.98%</li></ul>
-<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
-<div class="flags">总分 73.0 / 100 · 极高<span class="flag on">当前妖股 · 是</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
-<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>19.0</b> / 30</span></div><div class="srow-bar"><i style="width:63%"></i></div><div class="srow-n">最高 6 连板（剔除新股上市连板）</div></div>
-<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>8.0</b> / 20</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">20 日最大收盘涨幅 90.72%</div></div>
-<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">3+ 连板段 6 段 · 上市以来涨停 100 次</div></div>
-<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>26.0</b> / 30</span></div><div class="srow-bar"><i style="width:87%"></i></div><div class="srow-n">近60日涨停 7 · 近20日 4 · 近5日 2</div></div>
-<p class="meta">历史区间：1994-08-15 起共 7798 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
-<div class="subh">后续走势推演（定性）</div>
-<ul class="rules"><li>情绪面：12-18 市场本地标签分化：涨停 57 / 跌停 21 / 炸板 21，最高 3 板，昨涨停今表现 +2.20%，炸板率 26.9%，上涨家数占比 30.2%，无题材线通过热度闸（组层最高封板仅 3 家）；机器人组当日封板 3 家、该股仅组内成员非前排，属分化日个股独立走强。</li><li>资金流动：12-18 换手 12.6%、封单额 4595 万元、4 次开板；12-17 二板成交 9568 万股为 12-08 首板3604 万股的 2.66 倍，12-18 再放量 7991 万股涨停，资金连续流入但分歧开板偏多。</li><li>龙头战法：当前妖股（2 天 2 板），历史最高 6 连板、涨停 100 次、3+ 连板段 6 段、20 日最大涨幅约 90.7%，辨识度 73 分极高；题材为机器人组非前排，地位属二板后加速的机构化题材股，未到市场总龙头层级。</li><li>定级依据：双响炮 的 C1 间隔 6 日、C2 守底、C3 缩量、C4 放量全部满足，二板后 12-18 涨停未走坏。</li><li>失效条件：若收盘跌破 12-17 二板收盘 4.61 元则双响炮成立后走坏；跌破首板开盘 3.75 元则形态失效。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
-<div class="subh">缺口与未知</div>
-<ul class="rules"><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
 </div></details>
 <details class="sec2"><summary><span><b class="num">#3</b> 东信和平 <span class="code">002017</span> · 恐慌洗盘承接 · 2026-12-16</span><span class="badge up">确定</span></summary><div class="sec">
 <div class="stk-meta"><a class="cd-link" href="个股详情_002017.html">查看 东信和平 个股详情 ›</a></div>
@@ -618,63 +607,124 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="subh">缺口与未知</div>
 <ul class="rules"><li>题材阶段：该线当日无板块阶段记录（完整口径：初现、分歧、回踩、二波、退潮）</li></ul>
 </div></details>
-<details class="sec2"><summary><span><b class="num">#4</b> 海马汽车 <span class="code">000572</span> · 底部天量启动 · 2026-12-16</span><span class="badge up">确定</span></summary><div class="sec">
-<div class="stk-meta"><a class="cd-link" href="个股详情_000572.html">查看 海马汽车 个股详情 ›</a></div>
-<p class="sc-reason"><b>结论</b>：底部 17 日窄幅地量横盘（振幅 8.9%、量比 0.54）后 12-16 放出 6.5× 横盘均量/4.9× 前 20 均量并向上突破 +9.5%，12-18 缩量涨停反包确认（0.79× 天量）；低位回撤 -26.7% 余量充足。定级依据：A–D 硬条件全过、确认状态已成立。</p>
+<details class="sec2"><summary><span><b class="num">#14</b> 峨眉山A <span class="code">000888</span> · 恐慌洗盘承接 · 2026-12-17</span><span class="badge up">较确定</span></summary><div class="sec">
+<div class="stk-meta"><a class="cd-link" href="个股详情_000888.html">查看 峨眉山A 个股详情 ›</a></div>
+<p class="sc-reason"><b>结论</b>：三连板段后 12-16 跌停恐慌、12-17 放量红柱承接（实体仅 +0.74%）、12-18 涨停反包确认，确认信号已兑现，但承接日实体偏薄、余量不足。定级依据：E 日实体仅 +0.74% 贴近弱承接，扣一档为较确定。</p>
 <div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
-<span>EPS<b class="num">-0.0679 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>归母净利<b class="num">-111735480.12 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>扣非净利<b class="num">-128434732.03 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>经营现金流<b class="num">23382878.87 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>未分配利润<b class="num">-4082235566.54 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>PE(TTM)<b>未知</b><i>未知：最近报告期亏损/滚动四季归母净利不超过 0，PE(TTM) 不适用</i></span>
-<span>流动比率<b class="num">1.0752 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>EPS<b class="num">0.4045 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>归母净利<b class="num">213161702.76 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>扣非净利<b class="num">214092252.28 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>经营现金流<b class="num">221325302.71 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>未分配利润<b class="num">1577197447.04 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>PE(TTM)<b class="num">39.62 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>流动比率<b class="num">3.1813 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
 </div>
 <div class="subh">情绪面</div>
 <ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
 <div class="subh">题材</div>
-<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：海南自贸港+氢能汽车+出口基地</li><li>催化：海马汽车:股票交易异常波动公告（来源 东方财富公告，时间 2026-12-16）</li></ul>
+<ul class="rules"><li>炒作线：旅游</li><li>龙位/角色：组内成员（非前排）</li><li>题材广度：封板 1 / 有动作 1 / 成员 53，最高 1 板</li><li>涨停原因标签：综艺+冰雪旅游+乐山机场通航+文旅产业</li><li>催化：峨眉山Ａ:峨眉山旅游股份有限公司股票交易异常波动公告（来源 东方财富公告，时间 2026-12-16）</li></ul>
 <div class="subh">近期走势</div>
-<ul class="rules"><li>均线：MA5 3.28 / MA10 3.03 / MA20 2.92（多头排列）</li><li>量比（对前5日均量）：1.24；距60日高回撤：-20.27%</li><li>近5日涨跌：2026-12-14:9.93%、2026-12-15:10.0%、2026-12-16:-5.57%、2026-12-17:-1.24%、2026-12-18:10.06%</li></ul>
+<ul class="rules"><li>均线：MA5 14.77 / MA10 13.48 / MA20 12.06（多头排列）</li><li>量比（对前5日均量）：0.43；距60日高回撤：-9.55%</li><li>近5日涨跌：2026-12-14:4.3%、2026-12-15:5.85%、2026-12-16:-9.99%、2026-12-17:-5.09%、2026-12-18:10.0%</li></ul>
 <div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
-<div class="flags">总分 67.0 / 100 · 高<span class="flag on">当前妖股 · 是</span><span class="flag off">历史妖股 · 否</span><span class="flag on">被炒过 · 是</span></div>
-<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>12.0</b> / 30</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">最高 4 连板（剔除新股上市连板）</div></div>
-<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>14.0</b> / 20</span></div><div class="srow-bar"><i style="width:70%"></i></div><div class="srow-n">20 日最大收盘涨幅 141.97%</div></div>
-<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">3+ 连板段 9 段 · 上市以来涨停 136 次</div></div>
-<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>21.0</b> / 30</span></div><div class="srow-bar"><i style="width:70%"></i></div><div class="srow-n">近60日涨停 3 · 近20日 3 · 近5日 3</div></div>
-<p class="meta">历史区间：1994-08-08 起共 7785 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
+<div class="flags">总分 41.0 / 100 · 中<span class="flag off">当前妖股 · 否</span><span class="flag off">历史妖股 · 否</span><span class="flag on">被炒过 · 是</span></div>
+<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>7.0</b> / 30</span></div><div class="srow-bar"><i style="width:23%"></i></div><div class="srow-n">最高 3 连板（剔除新股上市连板）</div></div>
+<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>4.0</b> / 20</span></div><div class="srow-bar"><i style="width:20%"></i></div><div class="srow-n">20 日最大收盘涨幅 56.69%</div></div>
+<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>12.0</b> / 20</span></div><div class="srow-bar"><i style="width:60%"></i></div><div class="srow-n">3+ 连板段 3 段 · 上市以来涨停 47 次</div></div>
+<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>18.0</b> / 30</span></div><div class="srow-bar"><i style="width:60%"></i></div><div class="srow-n">近60日涨停 5 · 近20日 4 · 近5日 1</div></div>
+<p class="meta">历史区间：1997-10-21 起共 6982 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
 <div class="subh">后续走势推演（定性）</div>
-<ul class="rules"><li>情绪面：12-16 市场本地标签退潮：涨停 34 / 最高 3 板 / 炸板率 44.3%；12-17 修复（50 涨停 / 最高 4 板）、12-18 分化（57 涨停 / 最高 3 板）；海南自贸港/氢能题材当日无组层归属，12-18 属情绪分化下的独立连板修复。</li><li>资金流动：12-18 换手 10.8%、封单额 6521 万元、0 次开板；天量日成交 2.25 亿股约为前 20 日均量4.88 倍，12-18 缩量至 1.77 亿股涨停，量价配合为典型天量后缩量确认。</li><li>龙头战法：当前妖股（5 天 3 板、近 5 日 3 涨停、最长连续 2 板），历史最高 4 连板、涨停 136 次、3+ 连板段 9 段，辨识度 67 分高；题材偏地图/重整线索，高度受限于 3 板梯队，属底部启动的活跃标的而非全场龙头。</li><li>定级依据：天量启动 的 A1–A5 与 B0–B3、C 涨停约束全部满足，D 状态为确认（12-18 缩量涨停反包）。</li><li>失效条件：若收盘跌破横盘上沿 2.94 元则 天量启动 确认结构失效；跌破启动基准 3.22 元附近视为走坏。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
+<ul class="rules"><li>情绪面：12-17 市场本地标签修复：涨停 50 / 最高 4 板 / 炸板率 37.5%，属超跌修复日；12-18 转为分化（涨停 57 / 最高 3 板 / 炸板率 26.9%）；旅游组 12-18 封板 1 家（组层成员），情绪分化下高标反包属超跌修复性质。</li><li>资金流动：12-18 换手 10.6%、封单额 2.35 亿元；E 日成交 1.78 亿股为 D 日 8159 万股的 2.19 倍，F 日缩量 5568 万股涨停，量能结构健康但 E 日实体小。</li><li>龙头战法：历史被炒过（涨停 47 次、最高 3 连板），当前非妖股；辨识度 41 分中，属文旅高标修复，非市场龙头。</li><li>定级依据：恐慌承接 的 A–E 与 F 确认均成立，E 日实体 +0.74% 余量薄，列较确定。</li><li>失效条件：若收盘跌破 12-17 承接日最低 13.60 元附近则失效；跌破 12-16 跌停价则形态破坏。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
 <div class="subh">缺口与未知</div>
-<ul class="rules"><li>基本面 · PE(TTM)：亏损，PE(TTM) 不适用</li><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
+<ul class="rules"><li>题材阶段：该线当日无板块阶段记录（完整口径：初现、分歧、回踩、二波、退潮）</li></ul>
 </div></details>
-<details class="sec2"><summary><span><b class="num">#5</b> 华光环能 <span class="code">600475</span> · 首板缩量蓄势 · 2026-12-18</span><span class="badge up">确定</span></summary><div class="sec">
-<div class="stk-meta"><a class="cd-link" href="个股详情_600475.html">查看 华光环能 个股详情 ›</a></div>
-<p class="sc-reason"><b>结论</b>：首板 12-14 后近 4 日收盘振幅仅 -1.13%~+0.72%、量能节奏为 V3 最低后回升，首板前 20 日仍跌 15.68%、距 60 日高回撤 24.77%、首板量 1.71× 前 5 日均量，缩量蓄势 全部硬条件成立；辨识度 52 分高、历史妖股。定级依据：首板位置、地量横盘、量能节奏均有余量，无资格缺口。</p>
+<details class="sec2"><summary><span><b class="num">#16</b> 南宁百货 <span class="code">600712</span> · 恐慌洗盘承接 · 2026-12-17</span><span class="badge up">待确认</span></summary><div class="sec">
+<div class="stk-meta"><a class="cd-link" href="个股详情_600712.html">查看 南宁百货 个股详情 ›</a></div>
+<p class="sc-reason"><b>结论</b>：两连板段后 12-16 跌停恐慌、12-17 红柱承接实体 +4.93%，但 12-18 未出现涨停反包（仅 +4.08%），确认信号未发生；辨识度 81 分极高、历史妖股。定级依据：A–E 成立但 F 未确认，列待确认。</p>
 <div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
-<span>EPS<b class="num">0.37 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>归母净利<b class="num">344521487.65 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>扣非净利<b class="num">316491813.62 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>经营现金流<b class="num">14848446.55 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>未分配利润<b class="num">5573071384.12 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>PE(TTM)<b class="num">27.49 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>流动比率<b class="num">1.0755 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>EPS<b class="num">-0.0096 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>归母净利<b class="num">-5235435.39 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>扣非净利<b class="num">-8985134.25 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>经营现金流<b class="num">-12677647.23 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>未分配利润<b class="num">-223523482.35 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>PE(TTM)<b>未知</b><i>未知：最近报告期亏损/滚动四季归母净利不超过 0，PE(TTM) 不适用</i></span>
+<span>流动比率<b class="num">0.7011 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
 </div>
 <div class="subh">情绪面</div>
 <ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
 <div class="subh">题材</div>
-<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：算力+氢能+微电网+无锡国资</li><li>催化：华光环能:无锡华光环保能源集团股份有限公司关于子公司项目中标的公告（来源 东方财富公告，时间 2026-12-08）</li></ul>
+<ul class="rules"><li>炒作线：大消费</li><li>龙位/角色：组内成员（非前排）</li><li>题材广度：封板 2 / 有动作 3 / 成员 88，最高 1 板</li><li>涨停原因标签：百货零售+中华老字号+平陆运河</li><li>催化：南宁百货:南宁百货大楼股份有限公司关于公开挂牌转让参股公司股权的进展公告（来源 东方财富公告，时间 2026-12-16）</li><li>催化：南宁百货:南宁产投集团关于南宁百货股票交易异常波动的复函（来源 东方财富公告，时间 2026-12-12）</li><li>催化：南宁百货:南宁百货大楼股份有限公司股票交易异常波动公告（来源 东方财富公告，时间 2026-12-12）</li></ul>
 <div class="subh">近期走势</div>
-<ul class="rules"><li>均线：MA5 11.30 / MA10 10.91 / MA20 10.74（非多头排列）</li><li>量比（对前5日均量）：0.88；距60日高回撤：-26.92%</li><li>近5日涨跌：2026-12-14:10.01%、2026-12-15:-1.13%、2026-12-16:-1.67%、2026-12-17:-0.8%、2026-12-18:0.72%</li></ul>
+<ul class="rules"><li>均线：MA5 5.10 / MA10 4.82 / MA20 4.51（非多头排列）</li><li>量比（对前5日均量）：1.01；距60日高回撤：-15.56%</li><li>近5日涨跌：2026-12-14:-1.95%、2026-12-15:9.96%、2026-12-16:-9.96%、2026-12-17:-1.41%、2026-12-18:4.08%</li></ul>
 <div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
-<div class="flags">总分 52.0 / 100 · 高<span class="flag off">当前妖股 · 否</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
-<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>19.0</b> / 30</span></div><div class="srow-bar"><i style="width:63%"></i></div><div class="srow-n">最高 6 连板（剔除新股上市连板）</div></div>
-<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>5.0</b> / 20</span></div><div class="srow-bar"><i style="width:25%"></i></div><div class="srow-n">20 日最大收盘涨幅 80.0%</div></div>
-<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>16.0</b> / 20</span></div><div class="srow-bar"><i style="width:80%"></i></div><div class="srow-n">3+ 连板段 3 段 · 上市以来涨停 65 次</div></div>
-<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>12.0</b> / 30</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">近60日涨停 1 · 近20日 1 · 近5日 1</div></div>
-<p class="meta">历史区间：2003-07-21 起共 5498 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
+<div class="flags">总分 81.0 / 100 · 极高<span class="flag off">当前妖股 · 否</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
+<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>26.0</b> / 30</span></div><div class="srow-bar"><i style="width:87%"></i></div><div class="srow-n">最高 9 连板（剔除新股上市连板）</div></div>
+<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>17.0</b> / 20</span></div><div class="srow-bar"><i style="width:85%"></i></div><div class="srow-n">20 日最大收盘涨幅 195.79%</div></div>
+<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">3+ 连板段 5 段 · 上市以来涨停 130 次</div></div>
+<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>18.0</b> / 30</span></div><div class="srow-bar"><i style="width:60%"></i></div><div class="srow-n">近60日涨停 6 · 近20日 4 · 近5日 1</div></div>
+<p class="meta">历史区间：1996-06-26 起共 7295 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
 <div class="subh">后续走势推演（定性）</div>
-<ul class="rules"><li>情绪面：12-18 市场本地标签分化：涨停 57 / 跌停 21 / 炸板 21，最高 3 板，昨涨停今表现 +2.20%，炸板率 26.9%，上涨家数占比 30.2%，无题材线通过热度闸（组层最高封板仅 3 家）；算力/氢能题材无组层成员归属，当日属分化日低位首板缩量蓄势的个股行为。</li><li>资金流动：12-18 成交 1354 万股、量比 0.879，缩量横盘特征明确；12-14 首板封单额5179 万元（换手 0.96%），涨停后 4 日量能逐级收缩未放量出逃。</li><li>龙头战法：历史妖股（最高 6 连板、涨停 65 次、3+ 连板段 3 段），当前非妖股（近 5 日 1 涨停）；题材为算力+氢能+微电网区域国资，辨识度 52 分高但无连板高度，属低位蓄势观察标的，不具备龙头地位。</li><li>定级依据：缩量蓄势 的首板、前 20 日涨幅、60 日回撤、首板量比、四日横盘振幅与量能节奏全部满足。</li><li>失效条件：若跌破首板日开盘 10.62 元或横盘低点 11.13 元，蓄势结构失效；放量跌破 10.5 元视为走坏。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
+<ul class="rules"><li>情绪面：12-17 市场本地标签修复：涨停 50 / 最高 4 板 / 炸板率 37.5%，属超跌修复日；12-18 转为分化（涨停 57 / 最高 3 板 / 炸板率 26.9%）；大消费组 12-18 封板 2 家（组层成员），该股 6 天 4 板后断板调整，情绪修复日局部回流但未形成反包。</li><li>资金流动：12-15 涨停换手 19.3%、封单额 1137 万元、1 次开板；12-17 承接日成交 8009 万股为 12-16 跌停日 4318 万股的 1.85 倍，12-18 缩量 8051 万股收 +4.08%。</li><li>龙头战法：历史妖股（最高 9 连板、涨停 130 次、3+ 连板段 5 段、20 日最大涨幅约 195.8%），当前非妖股（近 5 日 1 涨停）；辨识度 81 分极高，属大消费人气高标修复，但当日无连板身位，龙头地位待确认。</li><li>定级依据：恐慌承接 的 A–E 成立、无资格缺口；F 反包涨停截至 12-18 未出现，列待确认。</li><li>失效条件：若 12-19 起 1–2 日内仍无涨停反包或收盘跌破 12-17 承接日最低，则形态失效。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
+<div class="subh">缺口与未知</div>
+<ul class="rules"><li>基本面 · PE(TTM)：亏损，PE(TTM) 不适用</li><li>题材阶段：该线当日无板块阶段记录（完整口径：初现、分歧、回踩、二波、退潮）</li></ul>
+</div></details>
+<details class="sec2"><summary><span><b class="num">#19</b> 会稽山 <span class="code">601579</span> · 恐慌洗盘承接 · 2026-12-16</span><span class="badge up">待确认</span></summary><div class="sec">
+<div class="stk-meta"><a class="cd-link" href="个股详情_601579.html">查看 会稽山 个股详情 ›</a></div>
+<p class="sc-reason"><b>结论</b>：四连板段后 12-15 缩量跌停、12-16 红柱承接实体 +5.09%，但 12-17、12-18 均未涨停反包（+3.38%、-3.31%），确认信号未发生且已回落。定级依据：A–E 成立但 F 未确认，列待确认。</p>
+<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
+<span>EPS<b class="num">0.3 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>归母净利<b class="num">143009607.57 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>扣非净利<b class="num">146968926.8 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>经营现金流<b class="num">87935354.38 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>未分配利润<b class="num">1539922166.92 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>PE(TTM)<b class="num">42.31 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>流动比率<b class="num">3.2206 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+</div>
+<div class="subh">情绪面</div>
+<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
+<div class="subh">题材</div>
+<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：中高端黄酒+兰亭+酿酒</li><li>催化：会稽山:会稽山绍兴酒股份有限公司股票交易异常波动公告（来源 东方财富公告，时间 2026-12-11）</li></ul>
+<div class="subh">近期走势</div>
+<ul class="rules"><li>均线：MA5 25.23 / MA10 25.60 / MA20 22.75（非多头排列）</li><li>量比（对前5日均量）：0.68；距60日高回撤：-42.76%</li><li>近5日涨跌：2026-12-14:1.55%、2026-12-15:-9.99%、2026-12-16:-5.37%、2026-12-17:3.38%、2026-12-18:-3.31%</li></ul>
+<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
+<div class="flags">总分 59.0 / 100 · 高<span class="flag off">当前妖股 · 否</span><span class="flag off">历史妖股 · 否</span><span class="flag on">被炒过 · 是</span></div>
+<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>12.0</b> / 30</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">最高 4 连板（剔除新股上市连板）</div></div>
+<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>11.0</b> / 20</span></div><div class="srow-bar"><i style="width:55%"></i></div><div class="srow-n">20 日最大收盘涨幅 118.38%</div></div>
+<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>16.0</b> / 20</span></div><div class="srow-bar"><i style="width:80%"></i></div><div class="srow-n">3+ 连板段 4 段 · 上市以来涨停 59 次</div></div>
+<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>20.0</b> / 30</span></div><div class="srow-bar"><i style="width:67%"></i></div><div class="srow-n">近60日涨停 7 · 近20日 4 · 近5日 0</div></div>
+<p class="meta">历史区间：2014-08-25 起共 2972 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
+<div class="subh">后续走势推演（定性）</div>
+<ul class="rules"><li>情绪面：12-16 市场本地标签退潮：涨停 34 / 最高 3 板 / 炸板率 44.3%；12-17 修复（50 涨停 / 最高 4 板）、12-18 分化（57 涨停 / 最高 3 板）；黄酒/酿酒题材无组层归属，退潮日后修复乏力，12-18 分化日继续收跌。</li><li>资金流动：12-10 末板换手 17.2%、封单额 4936 万元；12-16 承接日成交 6528 万股为 D 日 3686 万股的1.77 倍，12-17 放量 4946 万股收 +3.38%，12-18 缩量 4436 万股收 -3.31%。</li><li>龙头战法：历史被炒过（涨停 59 次、3+ 连板段 4 段、最高 4 连板），当前非妖股；辨识度 59 分高，属黄酒题材独苗，无板块梯队与龙头地位。</li><li>定级依据：恐慌承接 的 A–E 成立；F 反包涨停未出现（且已距承接日 2 日），列待确认。</li><li>失效条件：若收盘跌破 12-16 承接日最低价则失效；跌破 12-15 跌停价 25.32 元确认走坏。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
+<div class="subh">缺口与未知</div>
+<ul class="rules"><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
+</div></details>
+<div class="cat-h">涨停双响炮<small>最高 #2 · 6 只 · 确定 2 · 组内按 #排名 排序</small></div>
+<details class="sec2"><summary><span><b class="num">#2</b> 粤宏远A <span class="code">000573</span> · 涨停双响炮 · 2026-12-17</span><span class="badge up">确定</span></summary><div class="sec">
+<div class="stk-meta"><a class="cd-link" href="个股详情_000573.html">查看 粤宏远A 个股详情 ›</a></div>
+<p class="sc-reason"><b>结论</b>：双响炮四条件全成立（首板 12-08、二板 12-17 间隔 6 日，调整低点 3.94 守住首板开 3.75，调整期缩量，二板量 2.66× 首板），且 12-18 再涨停走强，确认度居前；辨识度 73 分极高、当前妖股。定级依据：C1–C4 全过、二板后延续强势。</p>
+<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
+<span>EPS<b class="num">0.0521 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>归母净利<b class="num">33277671.5 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>扣非净利<b class="num">16202606.74 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>经营现金流<b class="num">-9490579.0 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>未分配利润<b class="num">186086392.85 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>PE(TTM)<b class="num">116.82 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>流动比率<b class="num">7.1532 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+</div>
+<div class="subh">情绪面</div>
+<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
+<div class="subh">题材</div>
+<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：人形机器人+精密传动+股权收购完成+房地产</li><li>催化：粤宏远Ａ:关于收购深圳市金旺达机电有限公司100%股权进展暨完成工商变更登记的公告（来源 东方财富公告，时间 2026-12-16）</li></ul>
+<div class="subh">近期走势</div>
+<ul class="rules"><li>均线：MA5 4.40 / MA10 4.20 / MA20 3.97（多头排列）</li><li>量比（对前5日均量）：2.06；距60日高回撤：0.00%</li><li>近5日涨跌：2026-12-14:0.5%、2026-12-15:1.23%、2026-12-16:2.2%、2026-12-17:10.02%、2026-12-18:9.98%</li></ul>
+<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
+<div class="flags">总分 73.0 / 100 · 极高<span class="flag on">当前妖股 · 是</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
+<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>19.0</b> / 30</span></div><div class="srow-bar"><i style="width:63%"></i></div><div class="srow-n">最高 6 连板（剔除新股上市连板）</div></div>
+<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>8.0</b> / 20</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">20 日最大收盘涨幅 90.72%</div></div>
+<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">3+ 连板段 6 段 · 上市以来涨停 100 次</div></div>
+<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>26.0</b> / 30</span></div><div class="srow-bar"><i style="width:87%"></i></div><div class="srow-n">近60日涨停 7 · 近20日 4 · 近5日 2</div></div>
+<p class="meta">历史区间：1994-08-15 起共 7798 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
+<div class="subh">后续走势推演（定性）</div>
+<ul class="rules"><li>情绪面：12-18 市场本地标签分化：涨停 57 / 跌停 21 / 炸板 21，最高 3 板，昨涨停今表现 +2.20%，炸板率 26.9%，上涨家数占比 30.2%，无题材线通过热度闸（组层最高封板仅 3 家）；机器人组当日封板 3 家、该股仅组内成员非前排，属分化日个股独立走强。</li><li>资金流动：12-18 换手 12.6%、封单额 4595 万元、4 次开板；12-17 二板成交 9568 万股为 12-08 首板3604 万股的 2.66 倍，12-18 再放量 7991 万股涨停，资金连续流入但分歧开板偏多。</li><li>龙头战法：当前妖股（2 天 2 板），历史最高 6 连板、涨停 100 次、3+ 连板段 6 段、20 日最大涨幅约 90.7%，辨识度 73 分极高；题材为机器人组非前排，地位属二板后加速的机构化题材股，未到市场总龙头层级。</li><li>定级依据：双响炮 的 C1 间隔 6 日、C2 守底、C3 缩量、C4 放量全部满足，二板后 12-18 涨停未走坏。</li><li>失效条件：若收盘跌破 12-17 二板收盘 4.61 元则双响炮成立后走坏；跌破首板开盘 3.75 元则形态失效。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
 <div class="subh">缺口与未知</div>
 <ul class="rules"><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
 </div></details>
@@ -708,66 +758,6 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="subh">缺口与未知</div>
 <ul class="rules"><li>题材阶段：该线当日无板块阶段记录（完整口径：初现、分歧、回踩、二波、退潮）</li></ul>
 </div></details>
-<details class="sec2"><summary><span><b class="num">#7</b> 贵州燃气 <span class="code">600903</span> · 底部天量启动 · 2026-12-16</span><span class="badge up">较确定</span></summary><div class="sec">
-<div class="stk-meta"><a class="cd-link" href="个股详情_600903.html">查看 贵州燃气 个股详情 ›</a></div>
-<p class="sc-reason"><b>结论</b>：底部 18 日窄幅横盘（振幅 9.2%、量比 0.37）后 12-16 放 7.9× 横盘均量/7.4× 前 20 均量，突破上沿 +11.8%、低位回撤 -16.1%，硬条件成立；但 12-16 后天量日状态仍为待确认（12-18 +5.96% 未形成缩量涨停反包）。定级依据：硬条件过关，确认信号未完成。</p>
-<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
-<span>EPS<b class="num">0.004 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>归母净利<b class="num">4008009.67 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>扣非净利<b class="num">-8111013.37 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>经营现金流<b class="num">701827486.52 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>未分配利润<b class="num">1446752119.36 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>PE(TTM)<b class="num">1060.34 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>流动比率<b class="num">0.5868 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-</div>
-<div class="subh">情绪面</div>
-<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
-<div class="subh">题材</div>
-<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：城市燃气+页岩气并购+高纯氦气+贵州国资</li><li>催化：贵州燃气:贵州燃气集团股份有限公司2026年第四次临时股东会会议资料（来源 东方财富公告，时间 2026-12-12）</li><li>催化：贵州燃气:贵州燃气集团股份有限公司关于召开2026年第四次临时股东会的通知（来源 东方财富公告，时间 2026-12-12）</li><li>催化：贵州燃气:贵州燃气集团股份有限公司关于签署管道燃气特许经营补充协议的公告（来源 东方财富公告，时间 2026-12-12）</li></ul>
-<div class="subh">近期走势</div>
-<ul class="rules"><li>均线：MA5 6.09 / MA10 5.70 / MA20 5.50（多头排列）</li><li>量比（对前5日均量）：1.62；距60日高回撤：-9.48%</li><li>近5日涨跌：2026-12-14:3.14%、2026-12-15:10.02%、2026-12-16:1.63%、2026-12-17:-3.36%、2026-12-18:5.96%</li></ul>
-<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
-<div class="flags">总分 76.0 / 100 · 极高<span class="flag off">当前妖股 · 否</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
-<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>26.0</b> / 30</span></div><div class="srow-bar"><i style="width:87%"></i></div><div class="srow-n">最高 8 连板（剔除新股上市连板）</div></div>
-<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">20 日最大收盘涨幅 257.63%</div></div>
-<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>18.0</b> / 20</span></div><div class="srow-bar"><i style="width:90%"></i></div><div class="srow-n">3+ 连板段 5 段 · 上市以来涨停 58 次</div></div>
-<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>12.0</b> / 30</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">近60日涨停 1 · 近20日 1 · 近5日 1</div></div>
-<p class="meta">历史区间：2017-11-07 起共 2202 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
-<div class="subh">后续走势推演（定性）</div>
-<ul class="rules"><li>情绪面：12-16 市场本地标签退潮：涨停 34 / 最高 3 板 / 炸板率 44.3%；12-17 修复（50 涨停 / 最高 4 板）、12-18 分化（57 涨停 / 最高 3 板）；城市燃气/页岩气题材无组层归属，12-18 分化日该股 +5.96% 属独立修复。</li><li>资金流动：12-15 首板封单 5918 万元；12-16 天量 1.28 亿股为前 20 均量 7.4 倍，12-17 缩量 -3.36%，12-18 回升 +5.96% 成交 9956 万股，量能维持但未缩至天量 0.8 倍以下。</li><li>龙头战法：历史妖股（最高 8 连板、涨停 58 次、20 日最大涨幅约 257.6%），当前非妖股（近 5 日 1 涨停）；辨识度 76 分极高但本次为底部首板启动后的天量待确认阶段，尚无连板身位。</li><li>定级依据：天量启动 的 A/B/C 全部满足、低位回撤 -16.1% 有余量；D 状态待确认，故降为较确定。</li><li>失效条件：若收盘跌破横盘上沿 5.59 元则结构失效；12-16 后 3 日窗口内未出现缩量涨停反包则确认失败。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
-<div class="subh">缺口与未知</div>
-<ul class="rules"><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
-</div></details>
-<details class="sec2"><summary><span><b class="num">#8</b> 大连热电 <span class="code">600719</span> · 底部天量启动 · 2026-12-16</span><span class="badge up">较确定</span></summary><div class="sec">
-<div class="stk-meta"><a class="cd-link" href="个股详情_600719.html">查看 大连热电 个股详情 ›</a></div>
-<p class="sc-reason"><b>结论</b>：底部 15 日窄幅横盘（振幅 8.7%、量比 0.49）后 12-16 天量 14.9× 横盘均量/15.3× 前 20 均量，突破上沿 +37.2%、低位回撤 -17.1%，硬条件强；但 12-16 后状态为待确认（12-18 涨停量 1.32 亿股高于天量 0.8 倍阈值，未构成缩量反包）。定级依据：硬条件余量充足，确认信号未完成。</p>
-<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
-<span>EPS<b class="num">-0.034 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>归母净利<b class="num">-13604534.08 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>扣非净利<b class="num">-20369515.28 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>经营现金流<b class="num">-204642567.93 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>未分配利润<b class="num">-389177503.9 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>PE(TTM)<b class="num">779.97 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>流动比率<b class="num">0.3438 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-</div>
-<div class="subh">情绪面</div>
-<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
-<div class="subh">题材</div>
-<ul class="rules"><li>炒作线：电力/公用</li><li>龙位/角色：组内成员（非前排）</li><li>题材广度：封板 2 / 有动作 2 / 成员 5，最高 1 板</li><li>涨停原因标签：电力+寒潮+热电联产+大连国资</li><li>催化：大连热电:大连热电股份有限公司股票交易异常波动公告（来源 东方财富公告，时间 2026-12-15）</li><li>催化：大连热电:大连热电股份有限公司关于2026年第三季度业绩说明会召开情况的公告（来源 东方财富公告，时间 2026-12-12）</li><li>催化：大连热电:大连热电股份有限公司关于召开2026年第四次临时股东会的通知（来源 东方财富公告，时间 2026-12-12）</li></ul>
-<div class="subh">近期走势</div>
-<ul class="rules"><li>均线：MA5 7.53 / MA10 6.58 / MA20 6.01（多头排列）</li><li>量比（对前5日均量）：2.55；距60日高回撤：-8.89%</li><li>近5日涨跌：2026-12-14:10.06%、2026-12-15:10.03%、2026-12-16:3.75%、2026-12-17:-3.75%、2026-12-18:10.07%</li></ul>
-<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
-<div class="flags">总分 75.0 / 100 · 极高<span class="flag on">当前妖股 · 是</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
-<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>23.0</b> / 30</span></div><div class="srow-bar"><i style="width:77%"></i></div><div class="srow-n">最高 7 连板（剔除新股上市连板）</div></div>
-<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>8.0</b> / 20</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">20 日最大收盘涨幅 87.73%</div></div>
-<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">3+ 连板段 5 段 · 上市以来涨停 99 次</div></div>
-<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>24.0</b> / 30</span></div><div class="srow-bar"><i style="width:80%"></i></div><div class="srow-n">近60日涨停 5 · 近20日 4 · 近5日 3</div></div>
-<p class="meta">历史区间：1996-07-16 起共 7108 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
-<div class="subh">后续走势推演（定性）</div>
-<ul class="rules"><li>情绪面：12-16 市场本地标签退潮：涨停 34 / 最高 3 板 / 炸板率 44.3%；12-17 修复（50 涨停 / 最高 4 板）、12-18 分化（57 涨停 / 最高 3 板）；电力/公用组当日封板 2 家（组层成员），寒潮/热电题材有局部一致性但当日最高仅 3 板，情绪修复受限。</li><li>资金流动：12-18 换手 32.5%、封单额 493 万元、11 次开板；12-16 天量 1.24 亿股为前 20 均量 15.3 倍，12-18 涨停成交 1.32 亿股仍未缩量，分歧较大。</li><li>龙头战法：当前妖股（6 天 4 板、近 5 日 3 涨停、最长连续 2 板）兼历史妖股（最高 7 连板、涨停 99 次），辨识度 75 分极高；电力组内属高标之一，但 11 次开板显示承接分歧，未形成稳定龙头地位。</li><li>定级依据：天量启动 的 A/B/C 全过且量能倍数、突破幅度余量大；D 待确认。</li><li>失效条件：若收盘跌破横盘上沿 5.64 元则结构失效；确认窗口内未缩量涨停反包则降级为失效。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
-<div class="subh">缺口与未知</div>
-<ul class="rules"><li>题材阶段：该线当日无板块阶段记录（完整口径：初现、分歧、回踩、二波、退潮）</li></ul>
-</div></details>
 <details class="sec2"><summary><span><b class="num">#9</b> 东信和平 <span class="code">002017</span> · 涨停双响炮 · 2026-12-18</span><span class="badge up">较确定</span></summary><div class="sec">
 <div class="stk-meta"><a class="cd-link" href="个股详情_002017.html">查看 东信和平 个股详情 ›</a></div>
 <p class="sc-reason"><b>结论</b>：双响炮四条件成立（首板 12-11、二板 12-18 间隔 4 日，调整低点 14.10 守首板开 13.09，调整期缩量，二板量 1.16× 首板），但 C4 放量倍数仅 1.16 倍贴近 1.0 阈值，余量薄，同股已有 恐慌承接 确定性更高的主线命中。定级依据：条件全过但 C4 贴阈值，降为较确定。</p>
@@ -797,36 +787,6 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <ul class="rules"><li>情绪面：12-16 市场本地标签退潮：涨停 34 / 最高 3 板 / 炸板率 44.3%；12-17 修复（50 涨停 / 最高 4 板）、12-18 分化（57 涨停 / 最高 3 板）；量子科技组 12-18 封板 2 家（组层成员），情绪分歧日靠个股反包引领。</li><li>资金流动：12-18 换手 15.6%、封单额 4170 万元、0 次开板；E 日成交 9786 万股约前 20 日均量2634 万股的 3.7 倍，F 日缩量 9040 万股涨停，承接与反包量能结构健康。</li><li>龙头战法：历史妖股（最高 6 连板、涨停 110 次、3+ 连板段 6 段、20 日最大涨幅约 128.3%），当前非连续连板妖股（近 5 日 1 涨停）；量子科技组内辨识度极高，属题材内高标修复，但当日市场连板高度仅 3 板，尚非全场总龙头。</li><li>定级依据：恐慌承接 的 A–E 与 F 反包确认均满足；12-18 涨停同时构成 双响炮 二板。</li><li>失效条件：若收盘跌破 12-16 承接日最低价，或失守 12-15 跌停价附近支撑，则反包结构失效。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
 <div class="subh">缺口与未知</div>
 <ul class="rules"><li>题材阶段：该线当日无板块阶段记录（完整口径：初现、分歧、回踩、二波、退潮）</li></ul>
-</div></details>
-<details class="sec2"><summary><span><b class="num">#10</b> 梅雁吉祥 <span class="code">600868</span> · 底部天量启动 · 2026-12-18</span><span class="badge up">较确定</span></summary><div class="sec">
-<div class="stk-meta"><a class="cd-link" href="个股详情_600868.html">查看 梅雁吉祥 个股详情 ›</a></div>
-<p class="sc-reason"><b>结论</b>：底部 24 日窄幅横盘（振幅 9.6%、量比 0.68）后 12-18 放 5.6× 横盘均量/5.6× 前 20 均量涨停，低位回撤 -18.3%；天量日当天涨停构成确认，但突破上沿幅度仅 +3.59% 贴近阈值。定级依据：硬条件过关、突破余量薄。</p>
-<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
-<span>EPS<b class="num">-0.0043 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>归母净利<b class="num">-8162845.55 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>扣非净利<b class="num">-30387936.06 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>经营现金流<b class="num">75740439.06 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>未分配利润<b class="num">-280062471.6 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>PE(TTM)<b>未知</b><i>未知：最近报告期亏损/滚动四季归母净利不超过 0，PE(TTM) 不适用</i></span>
-<span>流动比率<b class="num">2.5095 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-</div>
-<div class="subh">情绪面</div>
-<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
-<div class="subh">题材</div>
-<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：水电+锑银矿+BPO</li><li>催化：未知（本地无带催化标签的公告/新闻）</li></ul>
-<div class="subh">近期走势</div>
-<ul class="rules"><li>均线：MA5 2.39 / MA10 2.35 / MA20 2.36（非多头排列）</li><li>量比（对前5日均量）：4.68；距60日高回撤：-9.72%</li><li>近5日涨跌：2026-12-14:0.85%、2026-12-15:-1.69%、2026-12-16:-1.72%、2026-12-17:3.06%、2026-12-18:10.17%</li></ul>
-<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
-<div class="flags">总分 66.0 / 100 · 高<span class="flag off">当前妖股 · 否</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
-<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>23.0</b> / 30</span></div><div class="srow-bar"><i style="width:77%"></i></div><div class="srow-n">最高 7 连板（剔除新股上市连板）</div></div>
-<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>11.0</b> / 20</span></div><div class="srow-bar"><i style="width:55%"></i></div><div class="srow-n">20 日最大收盘涨幅 113.67%</div></div>
-<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">3+ 连板段 7 段 · 上市以来涨停 119 次</div></div>
-<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>12.0</b> / 30</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">近60日涨停 1 · 近20日 1 · 近5日 1</div></div>
-<p class="meta">历史区间：1994-09-12 起共 7687 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
-<div class="subh">后续走势推演（定性）</div>
-<ul class="rules"><li>情绪面：12-18 市场本地标签分化：涨停 57 / 跌停 21 / 炸板 21，最高 3 板，昨涨停今表现 +2.20%，炸板率 26.9%，上涨家数占比 30.2%，无题材线通过热度闸（组层最高封板仅 3 家）；水电/锑银矿题材无组层归属，分化日独立首板，情绪联动弱。</li><li>资金流动：12-18 换手 8.5%、封单额 4300 万元、0 次开板；成交量 1.62 亿股为前 20 日均量 5.6 倍，缩量横盘后单日爆量特征清晰。</li><li>龙头战法：历史妖股（最高 7 连板、涨停 119 次、3+ 连板段 7 段），当前非妖股（近 5 日 1 涨停）；辨识度 66 分高，属底部首板异动，无连板身位。</li><li>定级依据：天量启动 的 A/B/C 成立且 D 状态为确认（天量日涨停），但 B3 突破上沿仅 +3.59%，故列较确定。</li><li>失效条件：若收盘跌破横盘上沿 2.51 元则失效；回落跌破 2.37 元附近启动位视为走坏。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
-<div class="subh">缺口与未知</div>
-<ul class="rules"><li>基本面 · PE(TTM)：亏损，PE(TTM) 不适用</li><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li><li>题材 · 催化公告：无催化公告（东财公告无催化标签）</li></ul>
 </div></details>
 <details class="sec2"><summary><span><b class="num">#11</b> 森特股份 <span class="code">603098</span> · 涨停双响炮 · 2026-12-16</span><span class="badge up">较确定</span></summary><div class="sec">
 <div class="stk-meta"><a class="cd-link" href="个股详情_603098.html">查看 森特股份 个股详情 ›</a></div>
@@ -918,35 +878,157 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="subh">缺口与未知</div>
 <ul class="rules"><li>题材 · 催化公告：无催化公告（东财公告无催化标签）</li><li>题材阶段：该线当日无板块阶段记录（完整口径：初现、分歧、回踩、二波、退潮）</li></ul>
 </div></details>
-<details class="sec2"><summary><span><b class="num">#14</b> 峨眉山A <span class="code">000888</span> · 恐慌洗盘承接 · 2026-12-17</span><span class="badge up">较确定</span></summary><div class="sec">
-<div class="stk-meta"><a class="cd-link" href="个股详情_000888.html">查看 峨眉山A 个股详情 ›</a></div>
-<p class="sc-reason"><b>结论</b>：三连板段后 12-16 跌停恐慌、12-17 放量红柱承接（实体仅 +0.74%）、12-18 涨停反包确认，确认信号已兑现，但承接日实体偏薄、余量不足。定级依据：E 日实体仅 +0.74% 贴近弱承接，扣一档为较确定。</p>
+<div class="cat-h">底部天量启动<small>最高 #4 · 4 只 · 确定 1 · 组内按 #排名 排序</small></div>
+<details class="sec2"><summary><span><b class="num">#4</b> 海马汽车 <span class="code">000572</span> · 底部天量启动 · 2026-12-16</span><span class="badge up">确定</span></summary><div class="sec">
+<div class="stk-meta"><a class="cd-link" href="个股详情_000572.html">查看 海马汽车 个股详情 ›</a></div>
+<p class="sc-reason"><b>结论</b>：底部 17 日窄幅地量横盘（振幅 8.9%、量比 0.54）后 12-16 放出 6.5× 横盘均量/4.9× 前 20 均量并向上突破 +9.5%，12-18 缩量涨停反包确认（0.79× 天量）；低位回撤 -26.7% 余量充足。定级依据：A–D 硬条件全过、确认状态已成立。</p>
 <div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
-<span>EPS<b class="num">0.4045 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>归母净利<b class="num">213161702.76 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>扣非净利<b class="num">214092252.28 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>经营现金流<b class="num">221325302.71 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>未分配利润<b class="num">1577197447.04 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>PE(TTM)<b class="num">39.62 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>流动比率<b class="num">3.1813 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>EPS<b class="num">-0.0679 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>归母净利<b class="num">-111735480.12 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>扣非净利<b class="num">-128434732.03 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>经营现金流<b class="num">23382878.87 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>未分配利润<b class="num">-4082235566.54 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>PE(TTM)<b>未知</b><i>未知：最近报告期亏损/滚动四季归母净利不超过 0，PE(TTM) 不适用</i></span>
+<span>流动比率<b class="num">1.0752 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
 </div>
 <div class="subh">情绪面</div>
 <ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
 <div class="subh">题材</div>
-<ul class="rules"><li>炒作线：旅游</li><li>龙位/角色：组内成员（非前排）</li><li>题材广度：封板 1 / 有动作 1 / 成员 53，最高 1 板</li><li>涨停原因标签：综艺+冰雪旅游+乐山机场通航+文旅产业</li><li>催化：峨眉山Ａ:峨眉山旅游股份有限公司股票交易异常波动公告（来源 东方财富公告，时间 2026-12-16）</li></ul>
+<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：海南自贸港+氢能汽车+出口基地</li><li>催化：海马汽车:股票交易异常波动公告（来源 东方财富公告，时间 2026-12-16）</li></ul>
 <div class="subh">近期走势</div>
-<ul class="rules"><li>均线：MA5 14.77 / MA10 13.48 / MA20 12.06（多头排列）</li><li>量比（对前5日均量）：0.43；距60日高回撤：-9.55%</li><li>近5日涨跌：2026-12-14:4.3%、2026-12-15:5.85%、2026-12-16:-9.99%、2026-12-17:-5.09%、2026-12-18:10.0%</li></ul>
+<ul class="rules"><li>均线：MA5 3.28 / MA10 3.03 / MA20 2.92（多头排列）</li><li>量比（对前5日均量）：1.24；距60日高回撤：-20.27%</li><li>近5日涨跌：2026-12-14:9.93%、2026-12-15:10.0%、2026-12-16:-5.57%、2026-12-17:-1.24%、2026-12-18:10.06%</li></ul>
 <div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
-<div class="flags">总分 41.0 / 100 · 中<span class="flag off">当前妖股 · 否</span><span class="flag off">历史妖股 · 否</span><span class="flag on">被炒过 · 是</span></div>
-<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>7.0</b> / 30</span></div><div class="srow-bar"><i style="width:23%"></i></div><div class="srow-n">最高 3 连板（剔除新股上市连板）</div></div>
-<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>4.0</b> / 20</span></div><div class="srow-bar"><i style="width:20%"></i></div><div class="srow-n">20 日最大收盘涨幅 56.69%</div></div>
-<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>12.0</b> / 20</span></div><div class="srow-bar"><i style="width:60%"></i></div><div class="srow-n">3+ 连板段 3 段 · 上市以来涨停 47 次</div></div>
-<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>18.0</b> / 30</span></div><div class="srow-bar"><i style="width:60%"></i></div><div class="srow-n">近60日涨停 5 · 近20日 4 · 近5日 1</div></div>
-<p class="meta">历史区间：1997-10-21 起共 6982 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
+<div class="flags">总分 67.0 / 100 · 高<span class="flag on">当前妖股 · 是</span><span class="flag off">历史妖股 · 否</span><span class="flag on">被炒过 · 是</span></div>
+<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>12.0</b> / 30</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">最高 4 连板（剔除新股上市连板）</div></div>
+<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>14.0</b> / 20</span></div><div class="srow-bar"><i style="width:70%"></i></div><div class="srow-n">20 日最大收盘涨幅 141.97%</div></div>
+<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">3+ 连板段 9 段 · 上市以来涨停 136 次</div></div>
+<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>21.0</b> / 30</span></div><div class="srow-bar"><i style="width:70%"></i></div><div class="srow-n">近60日涨停 3 · 近20日 3 · 近5日 3</div></div>
+<p class="meta">历史区间：1994-08-08 起共 7785 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
 <div class="subh">后续走势推演（定性）</div>
-<ul class="rules"><li>情绪面：12-17 市场本地标签修复：涨停 50 / 最高 4 板 / 炸板率 37.5%，属超跌修复日；12-18 转为分化（涨停 57 / 最高 3 板 / 炸板率 26.9%）；旅游组 12-18 封板 1 家（组层成员），情绪分化下高标反包属超跌修复性质。</li><li>资金流动：12-18 换手 10.6%、封单额 2.35 亿元；E 日成交 1.78 亿股为 D 日 8159 万股的 2.19 倍，F 日缩量 5568 万股涨停，量能结构健康但 E 日实体小。</li><li>龙头战法：历史被炒过（涨停 47 次、最高 3 连板），当前非妖股；辨识度 41 分中，属文旅高标修复，非市场龙头。</li><li>定级依据：恐慌承接 的 A–E 与 F 确认均成立，E 日实体 +0.74% 余量薄，列较确定。</li><li>失效条件：若收盘跌破 12-17 承接日最低 13.60 元附近则失效；跌破 12-16 跌停价则形态破坏。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
+<ul class="rules"><li>情绪面：12-16 市场本地标签退潮：涨停 34 / 最高 3 板 / 炸板率 44.3%；12-17 修复（50 涨停 / 最高 4 板）、12-18 分化（57 涨停 / 最高 3 板）；海南自贸港/氢能题材当日无组层归属，12-18 属情绪分化下的独立连板修复。</li><li>资金流动：12-18 换手 10.8%、封单额 6521 万元、0 次开板；天量日成交 2.25 亿股约为前 20 日均量4.88 倍，12-18 缩量至 1.77 亿股涨停，量价配合为典型天量后缩量确认。</li><li>龙头战法：当前妖股（5 天 3 板、近 5 日 3 涨停、最长连续 2 板），历史最高 4 连板、涨停 136 次、3+ 连板段 9 段，辨识度 67 分高；题材偏地图/重整线索，高度受限于 3 板梯队，属底部启动的活跃标的而非全场龙头。</li><li>定级依据：天量启动 的 A1–A5 与 B0–B3、C 涨停约束全部满足，D 状态为确认（12-18 缩量涨停反包）。</li><li>失效条件：若收盘跌破横盘上沿 2.94 元则 天量启动 确认结构失效；跌破启动基准 3.22 元附近视为走坏。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
+<div class="subh">缺口与未知</div>
+<ul class="rules"><li>基本面 · PE(TTM)：亏损，PE(TTM) 不适用</li><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
+</div></details>
+<details class="sec2"><summary><span><b class="num">#7</b> 贵州燃气 <span class="code">600903</span> · 底部天量启动 · 2026-12-16</span><span class="badge up">较确定</span></summary><div class="sec">
+<div class="stk-meta"><a class="cd-link" href="个股详情_600903.html">查看 贵州燃气 个股详情 ›</a></div>
+<p class="sc-reason"><b>结论</b>：底部 18 日窄幅横盘（振幅 9.2%、量比 0.37）后 12-16 放 7.9× 横盘均量/7.4× 前 20 均量，突破上沿 +11.8%、低位回撤 -16.1%，硬条件成立；但 12-16 后天量日状态仍为待确认（12-18 +5.96% 未形成缩量涨停反包）。定级依据：硬条件过关，确认信号未完成。</p>
+<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
+<span>EPS<b class="num">0.004 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>归母净利<b class="num">4008009.67 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>扣非净利<b class="num">-8111013.37 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>经营现金流<b class="num">701827486.52 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>未分配利润<b class="num">1446752119.36 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>PE(TTM)<b class="num">1060.34 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>流动比率<b class="num">0.5868 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+</div>
+<div class="subh">情绪面</div>
+<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
+<div class="subh">题材</div>
+<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：城市燃气+页岩气并购+高纯氦气+贵州国资</li><li>催化：贵州燃气:贵州燃气集团股份有限公司2026年第四次临时股东会会议资料（来源 东方财富公告，时间 2026-12-12）</li><li>催化：贵州燃气:贵州燃气集团股份有限公司关于召开2026年第四次临时股东会的通知（来源 东方财富公告，时间 2026-12-12）</li><li>催化：贵州燃气:贵州燃气集团股份有限公司关于签署管道燃气特许经营补充协议的公告（来源 东方财富公告，时间 2026-12-12）</li></ul>
+<div class="subh">近期走势</div>
+<ul class="rules"><li>均线：MA5 6.09 / MA10 5.70 / MA20 5.50（多头排列）</li><li>量比（对前5日均量）：1.62；距60日高回撤：-9.48%</li><li>近5日涨跌：2026-12-14:3.14%、2026-12-15:10.02%、2026-12-16:1.63%、2026-12-17:-3.36%、2026-12-18:5.96%</li></ul>
+<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
+<div class="flags">总分 76.0 / 100 · 极高<span class="flag off">当前妖股 · 否</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
+<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>26.0</b> / 30</span></div><div class="srow-bar"><i style="width:87%"></i></div><div class="srow-n">最高 8 连板（剔除新股上市连板）</div></div>
+<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">20 日最大收盘涨幅 257.63%</div></div>
+<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>18.0</b> / 20</span></div><div class="srow-bar"><i style="width:90%"></i></div><div class="srow-n">3+ 连板段 5 段 · 上市以来涨停 58 次</div></div>
+<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>12.0</b> / 30</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">近60日涨停 1 · 近20日 1 · 近5日 1</div></div>
+<p class="meta">历史区间：2017-11-07 起共 2202 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
+<div class="subh">后续走势推演（定性）</div>
+<ul class="rules"><li>情绪面：12-16 市场本地标签退潮：涨停 34 / 最高 3 板 / 炸板率 44.3%；12-17 修复（50 涨停 / 最高 4 板）、12-18 分化（57 涨停 / 最高 3 板）；城市燃气/页岩气题材无组层归属，12-18 分化日该股 +5.96% 属独立修复。</li><li>资金流动：12-15 首板封单 5918 万元；12-16 天量 1.28 亿股为前 20 均量 7.4 倍，12-17 缩量 -3.36%，12-18 回升 +5.96% 成交 9956 万股，量能维持但未缩至天量 0.8 倍以下。</li><li>龙头战法：历史妖股（最高 8 连板、涨停 58 次、20 日最大涨幅约 257.6%），当前非妖股（近 5 日 1 涨停）；辨识度 76 分极高但本次为底部首板启动后的天量待确认阶段，尚无连板身位。</li><li>定级依据：天量启动 的 A/B/C 全部满足、低位回撤 -16.1% 有余量；D 状态待确认，故降为较确定。</li><li>失效条件：若收盘跌破横盘上沿 5.59 元则结构失效；12-16 后 3 日窗口内未出现缩量涨停反包则确认失败。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
+<div class="subh">缺口与未知</div>
+<ul class="rules"><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
+</div></details>
+<details class="sec2"><summary><span><b class="num">#8</b> 大连热电 <span class="code">600719</span> · 底部天量启动 · 2026-12-16</span><span class="badge up">较确定</span></summary><div class="sec">
+<div class="stk-meta"><a class="cd-link" href="个股详情_600719.html">查看 大连热电 个股详情 ›</a></div>
+<p class="sc-reason"><b>结论</b>：底部 15 日窄幅横盘（振幅 8.7%、量比 0.49）后 12-16 天量 14.9× 横盘均量/15.3× 前 20 均量，突破上沿 +37.2%、低位回撤 -17.1%，硬条件强；但 12-16 后状态为待确认（12-18 涨停量 1.32 亿股高于天量 0.8 倍阈值，未构成缩量反包）。定级依据：硬条件余量充足，确认信号未完成。</p>
+<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
+<span>EPS<b class="num">-0.034 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>归母净利<b class="num">-13604534.08 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>扣非净利<b class="num">-20369515.28 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>经营现金流<b class="num">-204642567.93 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>未分配利润<b class="num">-389177503.9 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>PE(TTM)<b class="num">779.97 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>流动比率<b class="num">0.3438 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+</div>
+<div class="subh">情绪面</div>
+<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
+<div class="subh">题材</div>
+<ul class="rules"><li>炒作线：电力/公用</li><li>龙位/角色：组内成员（非前排）</li><li>题材广度：封板 2 / 有动作 2 / 成员 5，最高 1 板</li><li>涨停原因标签：电力+寒潮+热电联产+大连国资</li><li>催化：大连热电:大连热电股份有限公司股票交易异常波动公告（来源 东方财富公告，时间 2026-12-15）</li><li>催化：大连热电:大连热电股份有限公司关于2026年第三季度业绩说明会召开情况的公告（来源 东方财富公告，时间 2026-12-12）</li><li>催化：大连热电:大连热电股份有限公司关于召开2026年第四次临时股东会的通知（来源 东方财富公告，时间 2026-12-12）</li></ul>
+<div class="subh">近期走势</div>
+<ul class="rules"><li>均线：MA5 7.53 / MA10 6.58 / MA20 6.01（多头排列）</li><li>量比（对前5日均量）：2.55；距60日高回撤：-8.89%</li><li>近5日涨跌：2026-12-14:10.06%、2026-12-15:10.03%、2026-12-16:3.75%、2026-12-17:-3.75%、2026-12-18:10.07%</li></ul>
+<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
+<div class="flags">总分 75.0 / 100 · 极高<span class="flag on">当前妖股 · 是</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
+<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>23.0</b> / 30</span></div><div class="srow-bar"><i style="width:77%"></i></div><div class="srow-n">最高 7 连板（剔除新股上市连板）</div></div>
+<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>8.0</b> / 20</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">20 日最大收盘涨幅 87.73%</div></div>
+<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">3+ 连板段 5 段 · 上市以来涨停 99 次</div></div>
+<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>24.0</b> / 30</span></div><div class="srow-bar"><i style="width:80%"></i></div><div class="srow-n">近60日涨停 5 · 近20日 4 · 近5日 3</div></div>
+<p class="meta">历史区间：1996-07-16 起共 7108 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
+<div class="subh">后续走势推演（定性）</div>
+<ul class="rules"><li>情绪面：12-16 市场本地标签退潮：涨停 34 / 最高 3 板 / 炸板率 44.3%；12-17 修复（50 涨停 / 最高 4 板）、12-18 分化（57 涨停 / 最高 3 板）；电力/公用组当日封板 2 家（组层成员），寒潮/热电题材有局部一致性但当日最高仅 3 板，情绪修复受限。</li><li>资金流动：12-18 换手 32.5%、封单额 493 万元、11 次开板；12-16 天量 1.24 亿股为前 20 均量 15.3 倍，12-18 涨停成交 1.32 亿股仍未缩量，分歧较大。</li><li>龙头战法：当前妖股（6 天 4 板、近 5 日 3 涨停、最长连续 2 板）兼历史妖股（最高 7 连板、涨停 99 次），辨识度 75 分极高；电力组内属高标之一，但 11 次开板显示承接分歧，未形成稳定龙头地位。</li><li>定级依据：天量启动 的 A/B/C 全过且量能倍数、突破幅度余量大；D 待确认。</li><li>失效条件：若收盘跌破横盘上沿 5.64 元则结构失效；确认窗口内未缩量涨停反包则降级为失效。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
 <div class="subh">缺口与未知</div>
 <ul class="rules"><li>题材阶段：该线当日无板块阶段记录（完整口径：初现、分歧、回踩、二波、退潮）</li></ul>
+</div></details>
+<details class="sec2"><summary><span><b class="num">#10</b> 梅雁吉祥 <span class="code">600868</span> · 底部天量启动 · 2026-12-18</span><span class="badge up">较确定</span></summary><div class="sec">
+<div class="stk-meta"><a class="cd-link" href="个股详情_600868.html">查看 梅雁吉祥 个股详情 ›</a></div>
+<p class="sc-reason"><b>结论</b>：底部 24 日窄幅横盘（振幅 9.6%、量比 0.68）后 12-18 放 5.6× 横盘均量/5.6× 前 20 均量涨停，低位回撤 -18.3%；天量日当天涨停构成确认，但突破上沿幅度仅 +3.59% 贴近阈值。定级依据：硬条件过关、突破余量薄。</p>
+<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
+<span>EPS<b class="num">-0.0043 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>归母净利<b class="num">-8162845.55 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>扣非净利<b class="num">-30387936.06 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>经营现金流<b class="num">75740439.06 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>未分配利润<b class="num">-280062471.6 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>PE(TTM)<b>未知</b><i>未知：最近报告期亏损/滚动四季归母净利不超过 0，PE(TTM) 不适用</i></span>
+<span>流动比率<b class="num">2.5095 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+</div>
+<div class="subh">情绪面</div>
+<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
+<div class="subh">题材</div>
+<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：水电+锑银矿+BPO</li><li>催化：未知（本地无带催化标签的公告/新闻）</li></ul>
+<div class="subh">近期走势</div>
+<ul class="rules"><li>均线：MA5 2.39 / MA10 2.35 / MA20 2.36（非多头排列）</li><li>量比（对前5日均量）：4.68；距60日高回撤：-9.72%</li><li>近5日涨跌：2026-12-14:0.85%、2026-12-15:-1.69%、2026-12-16:-1.72%、2026-12-17:3.06%、2026-12-18:10.17%</li></ul>
+<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
+<div class="flags">总分 66.0 / 100 · 高<span class="flag off">当前妖股 · 否</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
+<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>23.0</b> / 30</span></div><div class="srow-bar"><i style="width:77%"></i></div><div class="srow-n">最高 7 连板（剔除新股上市连板）</div></div>
+<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>11.0</b> / 20</span></div><div class="srow-bar"><i style="width:55%"></i></div><div class="srow-n">20 日最大收盘涨幅 113.67%</div></div>
+<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">3+ 连板段 7 段 · 上市以来涨停 119 次</div></div>
+<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>12.0</b> / 30</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">近60日涨停 1 · 近20日 1 · 近5日 1</div></div>
+<p class="meta">历史区间：1994-09-12 起共 7687 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
+<div class="subh">后续走势推演（定性）</div>
+<ul class="rules"><li>情绪面：12-18 市场本地标签分化：涨停 57 / 跌停 21 / 炸板 21，最高 3 板，昨涨停今表现 +2.20%，炸板率 26.9%，上涨家数占比 30.2%，无题材线通过热度闸（组层最高封板仅 3 家）；水电/锑银矿题材无组层归属，分化日独立首板，情绪联动弱。</li><li>资金流动：12-18 换手 8.5%、封单额 4300 万元、0 次开板；成交量 1.62 亿股为前 20 日均量 5.6 倍，缩量横盘后单日爆量特征清晰。</li><li>龙头战法：历史妖股（最高 7 连板、涨停 119 次、3+ 连板段 7 段），当前非妖股（近 5 日 1 涨停）；辨识度 66 分高，属底部首板异动，无连板身位。</li><li>定级依据：天量启动 的 A/B/C 成立且 D 状态为确认（天量日涨停），但 B3 突破上沿仅 +3.59%，故列较确定。</li><li>失效条件：若收盘跌破横盘上沿 2.51 元则失效；回落跌破 2.37 元附近启动位视为走坏。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
+<div class="subh">缺口与未知</div>
+<ul class="rules"><li>基本面 · PE(TTM)：亏损，PE(TTM) 不适用</li><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li><li>题材 · 催化公告：无催化公告（东财公告无催化标签）</li></ul>
+</div></details>
+<div class="cat-h">首板缩量蓄势<small>最高 #5 · 2 只 · 确定 1 · 组内按 #排名 排序</small></div>
+<details class="sec2"><summary><span><b class="num">#5</b> 华光环能 <span class="code">600475</span> · 首板缩量蓄势 · 2026-12-18</span><span class="badge up">确定</span></summary><div class="sec">
+<div class="stk-meta"><a class="cd-link" href="个股详情_600475.html">查看 华光环能 个股详情 ›</a></div>
+<p class="sc-reason"><b>结论</b>：首板 12-14 后近 4 日收盘振幅仅 -1.13%~+0.72%、量能节奏为 V3 最低后回升，首板前 20 日仍跌 15.68%、距 60 日高回撤 24.77%、首板量 1.71× 前 5 日均量，缩量蓄势 全部硬条件成立；辨识度 52 分高、历史妖股。定级依据：首板位置、地量横盘、量能节奏均有余量，无资格缺口。</p>
+<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
+<span>EPS<b class="num">0.37 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>归母净利<b class="num">344521487.65 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>扣非净利<b class="num">316491813.62 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>经营现金流<b class="num">14848446.55 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>未分配利润<b class="num">5573071384.12 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>PE(TTM)<b class="num">27.49 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+<span>流动比率<b class="num">1.0755 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
+</div>
+<div class="subh">情绪面</div>
+<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
+<div class="subh">题材</div>
+<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：算力+氢能+微电网+无锡国资</li><li>催化：华光环能:无锡华光环保能源集团股份有限公司关于子公司项目中标的公告（来源 东方财富公告，时间 2026-12-08）</li></ul>
+<div class="subh">近期走势</div>
+<ul class="rules"><li>均线：MA5 11.30 / MA10 10.91 / MA20 10.74（非多头排列）</li><li>量比（对前5日均量）：0.88；距60日高回撤：-26.92%</li><li>近5日涨跌：2026-12-14:10.01%、2026-12-15:-1.13%、2026-12-16:-1.67%、2026-12-17:-0.8%、2026-12-18:0.72%</li></ul>
+<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
+<div class="flags">总分 52.0 / 100 · 高<span class="flag off">当前妖股 · 否</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
+<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>19.0</b> / 30</span></div><div class="srow-bar"><i style="width:63%"></i></div><div class="srow-n">最高 6 连板（剔除新股上市连板）</div></div>
+<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>5.0</b> / 20</span></div><div class="srow-bar"><i style="width:25%"></i></div><div class="srow-n">20 日最大收盘涨幅 80.0%</div></div>
+<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>16.0</b> / 20</span></div><div class="srow-bar"><i style="width:80%"></i></div><div class="srow-n">3+ 连板段 3 段 · 上市以来涨停 65 次</div></div>
+<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>12.0</b> / 30</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">近60日涨停 1 · 近20日 1 · 近5日 1</div></div>
+<p class="meta">历史区间：2003-07-21 起共 5498 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
+<div class="subh">后续走势推演（定性）</div>
+<ul class="rules"><li>情绪面：12-18 市场本地标签分化：涨停 57 / 跌停 21 / 炸板 21，最高 3 板，昨涨停今表现 +2.20%，炸板率 26.9%，上涨家数占比 30.2%，无题材线通过热度闸（组层最高封板仅 3 家）；算力/氢能题材无组层成员归属，当日属分化日低位首板缩量蓄势的个股行为。</li><li>资金流动：12-18 成交 1354 万股、量比 0.879，缩量横盘特征明确；12-14 首板封单额5179 万元（换手 0.96%），涨停后 4 日量能逐级收缩未放量出逃。</li><li>龙头战法：历史妖股（最高 6 连板、涨停 65 次、3+ 连板段 3 段），当前非妖股（近 5 日 1 涨停）；题材为算力+氢能+微电网区域国资，辨识度 52 分高但无连板高度，属低位蓄势观察标的，不具备龙头地位。</li><li>定级依据：缩量蓄势 的首板、前 20 日涨幅、60 日回撤、首板量比、四日横盘振幅与量能节奏全部满足。</li><li>失效条件：若跌破首板日开盘 10.62 元或横盘低点 11.13 元，蓄势结构失效；放量跌破 10.5 元视为走坏。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
+<div class="subh">缺口与未知</div>
+<ul class="rules"><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
 </div></details>
 <details class="sec2"><summary><span><b class="num">#15</b> 日辰股份 <span class="code">603755</span> · 首板缩量蓄势 · 2026-12-18</span><span class="badge up">较确定</span></summary><div class="sec">
 <div class="stk-meta"><a class="cd-link" href="个股详情_603755.html">查看 日辰股份 个股详情 ›</a></div>
@@ -978,36 +1060,7 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="subh">缺口与未知</div>
 <ul class="rules"><li>题材 · 催化公告：无催化公告（东财公告无催化标签）</li><li>题材阶段：该线当日无板块阶段记录（完整口径：初现、分歧、回踩、二波、退潮）</li></ul>
 </div></details>
-<details class="sec2"><summary><span><b class="num">#16</b> 南宁百货 <span class="code">600712</span> · 恐慌洗盘承接 · 2026-12-17</span><span class="badge up">待确认</span></summary><div class="sec">
-<div class="stk-meta"><a class="cd-link" href="个股详情_600712.html">查看 南宁百货 个股详情 ›</a></div>
-<p class="sc-reason"><b>结论</b>：两连板段后 12-16 跌停恐慌、12-17 红柱承接实体 +4.93%，但 12-18 未出现涨停反包（仅 +4.08%），确认信号未发生；辨识度 81 分极高、历史妖股。定级依据：A–E 成立但 F 未确认，列待确认。</p>
-<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
-<span>EPS<b class="num">-0.0096 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>归母净利<b class="num">-5235435.39 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>扣非净利<b class="num">-8985134.25 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>经营现金流<b class="num">-12677647.23 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>未分配利润<b class="num">-223523482.35 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>PE(TTM)<b>未知</b><i>未知：最近报告期亏损/滚动四季归母净利不超过 0，PE(TTM) 不适用</i></span>
-<span>流动比率<b class="num">0.7011 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-</div>
-<div class="subh">情绪面</div>
-<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
-<div class="subh">题材</div>
-<ul class="rules"><li>炒作线：大消费</li><li>龙位/角色：组内成员（非前排）</li><li>题材广度：封板 2 / 有动作 3 / 成员 88，最高 1 板</li><li>涨停原因标签：百货零售+中华老字号+平陆运河</li><li>催化：南宁百货:南宁百货大楼股份有限公司关于公开挂牌转让参股公司股权的进展公告（来源 东方财富公告，时间 2026-12-16）</li><li>催化：南宁百货:南宁产投集团关于南宁百货股票交易异常波动的复函（来源 东方财富公告，时间 2026-12-12）</li><li>催化：南宁百货:南宁百货大楼股份有限公司股票交易异常波动公告（来源 东方财富公告，时间 2026-12-12）</li></ul>
-<div class="subh">近期走势</div>
-<ul class="rules"><li>均线：MA5 5.10 / MA10 4.82 / MA20 4.51（非多头排列）</li><li>量比（对前5日均量）：1.01；距60日高回撤：-15.56%</li><li>近5日涨跌：2026-12-14:-1.95%、2026-12-15:9.96%、2026-12-16:-9.96%、2026-12-17:-1.41%、2026-12-18:4.08%</li></ul>
-<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
-<div class="flags">总分 81.0 / 100 · 极高<span class="flag off">当前妖股 · 否</span><span class="flag on">历史妖股 · 是</span><span class="flag on">被炒过 · 是</span></div>
-<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>26.0</b> / 30</span></div><div class="srow-bar"><i style="width:87%"></i></div><div class="srow-n">最高 9 连板（剔除新股上市连板）</div></div>
-<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>17.0</b> / 20</span></div><div class="srow-bar"><i style="width:85%"></i></div><div class="srow-n">20 日最大收盘涨幅 195.79%</div></div>
-<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>20.0</b> / 20</span></div><div class="srow-bar"><i style="width:100%"></i></div><div class="srow-n">3+ 连板段 5 段 · 上市以来涨停 130 次</div></div>
-<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>18.0</b> / 30</span></div><div class="srow-bar"><i style="width:60%"></i></div><div class="srow-n">近60日涨停 6 · 近20日 4 · 近5日 1</div></div>
-<p class="meta">历史区间：1996-06-26 起共 7295 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
-<div class="subh">后续走势推演（定性）</div>
-<ul class="rules"><li>情绪面：12-17 市场本地标签修复：涨停 50 / 最高 4 板 / 炸板率 37.5%，属超跌修复日；12-18 转为分化（涨停 57 / 最高 3 板 / 炸板率 26.9%）；大消费组 12-18 封板 2 家（组层成员），该股 6 天 4 板后断板调整，情绪修复日局部回流但未形成反包。</li><li>资金流动：12-15 涨停换手 19.3%、封单额 1137 万元、1 次开板；12-17 承接日成交 8009 万股为 12-16 跌停日 4318 万股的 1.85 倍，12-18 缩量 8051 万股收 +4.08%。</li><li>龙头战法：历史妖股（最高 9 连板、涨停 130 次、3+ 连板段 5 段、20 日最大涨幅约 195.8%），当前非妖股（近 5 日 1 涨停）；辨识度 81 分极高，属大消费人气高标修复，但当日无连板身位，龙头地位待确认。</li><li>定级依据：恐慌承接 的 A–E 成立、无资格缺口；F 反包涨停截至 12-18 未出现，列待确认。</li><li>失效条件：若 12-19 起 1–2 日内仍无涨停反包或收盘跌破 12-17 承接日最低，则形态失效。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
-<div class="subh">缺口与未知</div>
-<ul class="rules"><li>基本面 · PE(TTM)：亏损，PE(TTM) 不适用</li><li>题材阶段：该线当日无板块阶段记录（完整口径：初现、分歧、回踩、二波、退潮）</li></ul>
-</div></details>
+<div class="cat-h">回调修复<small>最高 #17 · 4 只 · 组内按 #排名 排序</small></div>
 <details class="sec2"><summary><span><b class="num">#17</b> 宜宾纸业 <span class="code">600793</span> · 回调修复 · 下探抬高 · 2026-12-18</span><span class="badge up">待确认</span></summary><div class="sec">
 <div class="stk-meta"><a class="cd-link" href="个股详情_600793.html">查看 宜宾纸业 个股详情 ›</a></div>
 <p class="sc-reason"><b>结论</b>：实验形态 下探抬高：12-16 首板巨量后 12-17 回踩、12-18 缩量阳线低点抬高，且属 A 类（前排留存持续收缩）分组；但严格 严格修复 七项中「两板」「昨日阴平」未过，且资格/除权未核；辨识度 76 分极高、历史妖股。定级依据：实验形态 + 资格待核，列待确认。</p>
@@ -1067,36 +1120,6 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <ul class="rules"><li>情绪面：12-18 市场本地标签分化：涨停 57 / 跌停 21 / 炸板 21，最高 3 板，昨涨停今表现 +2.20%，炸板率 26.9%，上涨家数占比 30.2%，无题材线通过热度闸（组层最高封板仅 3 家）；锂盐/固态电池题材无组层归属，12-18 分化日个股独立修复，无板块梯队。</li><li>资金流动：12-16 首板换手 9.6%、封单额 8009 万元、1 次开板；12-17 放量 8252 万股收 -1.68%，12-18 成交 7562 万股收 +3.98% 收复末板。</li><li>龙头战法：历史被炒过（涨停 96 次、3+ 连板段 5 段、最高 5 连板），当前非妖股；辨识度 59 分高，属锂电材料超跌反弹，无龙头地位。</li><li>定级依据：断板收复 实验形态成立（收复末板）；严格 严格修复 两板条件未过、资格除权待核。</li><li>失效条件：若收盘跌破 12-16 首板开盘 9.69 元则形态失效；跌回末板收盘 10.74 元下方则修复失败。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
 <div class="subh">缺口与未知</div>
 <ul class="rules"><li>基本面 · PE(TTM)：数据源字段为空</li><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
-</div></details>
-<details class="sec2"><summary><span><b class="num">#19</b> 会稽山 <span class="code">601579</span> · 恐慌洗盘承接 · 2026-12-16</span><span class="badge up">待确认</span></summary><div class="sec">
-<div class="stk-meta"><a class="cd-link" href="个股详情_601579.html">查看 会稽山 个股详情 ›</a></div>
-<p class="sc-reason"><b>结论</b>：四连板段后 12-15 缩量跌停、12-16 红柱承接实体 +5.09%，但 12-17、12-18 均未涨停反包（+3.38%、-3.31%），确认信号未发生且已回落。定级依据：A–E 成立但 F 未确认，列待确认。</p>
-<div class="subh">基本面（东财 F10 三季报）</div><div class="dstat">
-<span>EPS<b class="num">0.3 元/股</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>归母净利<b class="num">143009607.57 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>扣非净利<b class="num">146968926.8 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>经营现金流<b class="num">87935354.38 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>未分配利润<b class="num">1539922166.92 元</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>PE(TTM)<b class="num">42.31 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-<span>流动比率<b class="num">3.2206 倍</b><i>2026-09-30 · 东方财富 F10（三季报）</i></span>
-</div>
-<div class="subh">情绪面</div>
-<ul class="rules"><li>涨停家数：57</li><li>跌停家数：21</li><li>炸板数：21</li><li>最高连板：3</li><li>上涨家数占比：30.2%</li><li>昨涨停今表现：2.2%</li><li>炸板率：26.9%</li><li>本地辅助标签：分化</li></ul>
-<div class="subh">题材</div>
-<ul class="rules"><li>炒作线：未知</li><li>龙位/角色：—</li><li>涨停原因标签：中高端黄酒+兰亭+酿酒</li><li>催化：会稽山:会稽山绍兴酒股份有限公司股票交易异常波动公告（来源 东方财富公告，时间 2026-12-11）</li></ul>
-<div class="subh">近期走势</div>
-<ul class="rules"><li>均线：MA5 25.23 / MA10 25.60 / MA20 22.75（非多头排列）</li><li>量比（对前5日均量）：0.68；距60日高回撤：-42.76%</li><li>近5日涨跌：2026-12-14:1.55%、2026-12-15:-9.99%、2026-12-16:-5.37%、2026-12-17:3.38%、2026-12-18:-3.31%</li></ul>
-<div class="subh">妖股属性与市场辨识度（排名第二排序键）</div>
-<div class="flags">总分 59.0 / 100 · 高<span class="flag off">当前妖股 · 否</span><span class="flag off">历史妖股 · 否</span><span class="flag on">被炒过 · 是</span></div>
-<div class="srow"><div class="srow-t"><span>A 历史连板高度</span><span class="srow-v"><b>12.0</b> / 30</span></div><div class="srow-bar"><i style="width:40%"></i></div><div class="srow-n">最高 4 连板（剔除新股上市连板）</div></div>
-<div class="srow"><div class="srow-t"><span>B 历史爆发力</span><span class="srow-v"><b>11.0</b> / 20</span></div><div class="srow-bar"><i style="width:55%"></i></div><div class="srow-n">20 日最大收盘涨幅 118.38%</div></div>
-<div class="srow"><div class="srow-t"><span>C 被炒深度</span><span class="srow-v"><b>16.0</b> / 20</span></div><div class="srow-bar"><i style="width:80%"></i></div><div class="srow-n">3+ 连板段 4 段 · 上市以来涨停 59 次</div></div>
-<div class="srow"><div class="srow-t"><span>D 当前活性</span><span class="srow-v"><b>20.0</b> / 30</span></div><div class="srow-bar"><i style="width:67%"></i></div><div class="srow-n">近60日涨停 7 · 近20日 4 · 近5日 0</div></div>
-<p class="meta">历史区间：2014-08-25 起共 2972 根日线（腾讯不复权全历史，涨跌停幅度 0.1）；仅作第二排序键与标注，不换算概率/胜率/收益。</p>
-<div class="subh">后续走势推演（定性）</div>
-<ul class="rules"><li>情绪面：12-16 市场本地标签退潮：涨停 34 / 最高 3 板 / 炸板率 44.3%；12-17 修复（50 涨停 / 最高 4 板）、12-18 分化（57 涨停 / 最高 3 板）；黄酒/酿酒题材无组层归属，退潮日后修复乏力，12-18 分化日继续收跌。</li><li>资金流动：12-10 末板换手 17.2%、封单额 4936 万元；12-16 承接日成交 6528 万股为 D 日 3686 万股的1.77 倍，12-17 放量 4946 万股收 +3.38%，12-18 缩量 4436 万股收 -3.31%。</li><li>龙头战法：历史被炒过（涨停 59 次、3+ 连板段 4 段、最高 4 连板），当前非妖股；辨识度 59 分高，属黄酒题材独苗，无板块梯队与龙头地位。</li><li>定级依据：恐慌承接 的 A–E 成立；F 反包涨停未出现（且已距承接日 2 日），列待确认。</li><li>失效条件：若收盘跌破 12-16 承接日最低价则失效；跌破 12-15 跌停价 25.32 元确认走坏。</li><li>免责声明：以上为定性推演，非预测、非买点、无仓位建议；不构成投资建议。</li></ul>
-<div class="subh">缺口与未知</div>
-<ul class="rules"><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
 </div></details>
 <details class="sec2"><summary><span><b class="num">#20</b> 青山纸业 <span class="code">600103</span> · 回调修复 · 下探抬高 · 2026-12-18</span><span class="badge up">待确认</span></summary><div class="sec">
 <div class="stk-meta"><a class="cd-link" href="个股详情_600103.html">查看 青山纸业 个股详情 ›</a></div>
@@ -1158,6 +1181,7 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="subh">缺口与未知</div>
 <ul class="rules"><li>基本面 · PE(TTM)：亏损，PE(TTM) 不适用</li><li>题材：当日不在题材成员表/组层成员表（无炒作线归属）</li></ul>
 </div></details>
+<div class="cat-h">首板天量分歧反包<small>最高 #22 · 1 只 · 组内按 #排名 排序</small></div>
 <details class="sec2"><summary><span><b class="num">#22</b> 公元股份 <span class="code">002641</span> · 首板天量分歧反包 · 2026-12-18</span><span class="badge up">待确认</span></summary><div class="sec">
 <div class="stk-meta"><a class="cd-link" href="个股详情_002641.html">查看 公元股份 个股详情 ›</a></div>
 <p class="sc-reason"><b>结论</b>：天量反包 首板天量分歧反包处于「预备」：12-16 首板（量 1.49×20 均）、12-17 天量分歧（5.82× 首板/8.65× 20 均，冲高 +9.9% 收 -1.42%）、12-18 缩量回踩（0.75×）且低点 3.24守住启动位 3.21，距 120 日高回撤 -23.0%；但缩量涨停反包确认信号尚未出现。定级依据：前置条件成立、确认未发生，列待确认。</p>
