@@ -520,6 +520,18 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 .intra-list .sc-meta{margin-top:5px;gap:2px 8px;font-size:10.5px}
 .intra-list .rail{margin-top:8px}
 .intra-list .multi-note{display:none}
+.bin-strip{margin-top:9px;padding:9px 10px;border-radius:11px;background:var(--surface-sunk);border:1px solid var(--bd)}
+.bin-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:10.5px;color:var(--tx-3);line-height:1.5}
+.bin-head b{color:var(--tx-1);font-weight:800}
+.bin-chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.bin-chip{display:inline-flex;align-items:baseline;gap:4px;padding:2px 7px;border-radius:6px;background:var(--surface);border:1px solid var(--bd);font-size:10px;color:var(--tx-3);white-space:nowrap;font-variant-numeric:tabular-nums}
+.bin-chip i{font-style:normal}
+.bin-chip b{font-size:11.5px;font-weight:800;color:var(--tx-1)}
+.bin-chip em{font-style:normal;font-size:9.5px;color:var(--tx-3)}
+.grp-fold{margin-top:8px;background:transparent;border-style:dashed;box-shadow:none}
+.grp-fold>summary{min-height:0;padding:7px 9px;font-size:11px;color:var(--tx-3);font-weight:800;letter-spacing:.01em}
+.grp-fold>.fold-b{padding:0 0 2px}
+.grp-fold .intra-list{margin-top:0}
 .ml-fold{margin-top:5px;font-size:10px;color:var(--tx-3)}
 .ml-fold>summary{list-style:none;cursor:pointer;display:inline-block;color:var(--brand-deep);font-weight:700;padding:1px 0;line-height:1.5}
 .ml-fold>summary::-webkit-details-marker{display:none}
@@ -540,7 +552,7 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="nav"><div class="nav-in"><div class="nav-tt"><b>A股智能研究</b><span>七日复盘 · 四维</span></div><a class="homebtn" href="index.html">首页</a></div>
 <div class="mbar"><span><a href="#sec-emo7">情绪周期</a></span><span><a href="#sec-line7">题材轮动</a></span><span><a href="#sec-cand7">候选触发</a></span><span><a href="#sec-judge7">预判对照</a></span></div></div>
 <div class="wrap" id="top">
-<div class="hero"><div class="h-top"><h1><span class="h-tt">七日复盘</span><span class="h-dt">2026-12-21</span></h1><span class="h-meta"><span class="h-date">数据时刻 07:36</span></span></div>
+<div class="hero"><div class="h-top"><h1><span class="h-tt">七日复盘</span><span class="h-dt">2026-12-21</span></h1><span class="h-meta"><span class="h-date">数据时刻 11:38</span></span></div>
 <p class="h-lead">窗口 <b>2026-12-11 ~ 2026-12-21</b>（7 个交易日） · 四维复盘</p></div>
 <section class="sec" id="sec-emo7"><div class="sec-t"><h3>一、情绪周期（7 日）</h3><span class="badge ghost">事实列示</span></div>
 <div class="r7row"><div class="r7date"><b>12-11</b><span>2026</span><span class="badge brand">加速</span></div><div class="r7main"><div class="sc-meta"><span class="tag-red">涨停 57</span><span class="tag-green">跌停 7</span><span class="tag-gray">炸板率 26.9%</span><span class="tag-gray">市场高度 5 板</span><span class="tag up">昨涨停今表现 +2.16%</span></div><div class="r7split"><i class="u" style="width:89%"></i><i class="d" style="width:11%"></i></div></div></div>
@@ -562,22 +574,22 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="r7row"><div class="r7date"><b>12-21</b><span>2026</span></div><div class="r7main"><div class="sc-meta"><span class="tag-red">机器人 · 3 板</span><span class="tag-red">量子科技 · 3 板</span><span class="tag-red">AI应用 · 4 板</span></div></div></div>
 </section>
 <section class="sec" id="sec-cand7"><div class="sec-t"><h3>三、候选触发情况（7 日窗口）</h3></div>
-<div class="gateok">窗口内候选 29 只（32 条形态） · 已触发 5 只 · 重点 6 只</div>
+<div class="gateok">窗口内候选 29 只（32 条形态） · 已触发 14 只 · 重点 6 只</div>
 <div class="trig"><a class="trig-code" href="个股详情_603728.html">603728</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">严格修复</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_603266.html">603266</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">严格修复</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_603051.html">603051</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">严格修复</span><span class="badge ghost">双响炮</span><span class="trig-when">12-21 选 → 12-22 观察</span><span class="badge up">重点</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600877.html">600877</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">严格修复</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_600868.html">600868</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_600850.html">600850</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">严格修复</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
+<div class="trig"><a class="trig-code" href="个股详情_600868.html">600868</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge up">已触发</span></div>
+<div class="trig"><a class="trig-code" href="个股详情_600850.html">600850</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">严格修复</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600712.html">600712</a><div class="trig-main"><span class="badge ghost">恐慌洗盘承接</span><span class="trig-when">12-21 选 → 12-22 观察</span><span class="badge up">重点</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_600650.html">600650</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_600376.html">600376</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">严格修复</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
+<div class="trig"><a class="trig-code" href="个股详情_600650.html">600650</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge up">已触发</span></div>
+<div class="trig"><a class="trig-code" href="个股详情_600376.html">600376</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">严格修复</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_002968.html">002968</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">严格修复</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_002682.html">002682</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_002641.html">002641</a><div class="trig-main"><span class="badge ghost">首板天量分歧反包</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_002617.html">002617</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
+<div class="trig"><a class="trig-code" href="个股详情_002682.html">002682</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge up">已触发</span></div>
+<div class="trig"><a class="trig-code" href="个股详情_002641.html">002641</a><div class="trig-main"><span class="badge ghost">首板天量分歧反包</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge up">已触发</span></div>
+<div class="trig"><a class="trig-code" href="个股详情_002617.html">002617</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_002530.html">002530</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_002320.html">002320</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge ghost">观察中</span></div>
+<div class="trig"><a class="trig-code" href="个股详情_002320.html">002320</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-21 选 → 12-22 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_002017.html">002017</a><div class="trig-main"><span class="badge ghost">涨停双响炮</span><span class="trig-when">12-21 选 → 12-22 观察</span><span class="badge up">重点</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_000888.html">000888</a><div class="trig-main"><span class="badge ghost">涨停双响炮</span><span class="badge ghost">恐慌承接</span><span class="trig-when">12-21 选 → 12-22 观察</span><span class="badge up">重点</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_000721.html">000721</a><div class="trig-main"><span class="badge ghost">恐慌洗盘承接</span><span class="trig-when">12-21 选 → 12-22 观察</span><span class="badge up">重点</span></div><span class="badge ghost">观察中</span></div>
@@ -587,7 +599,7 @@ body::before{background:linear-gradient(180deg,rgba(79,140,255,.14),rgba(79,140,
 <div class="trig"><a class="trig-code" href="个股详情_603098.html">603098</a><div class="trig-main"><span class="badge ghost">涨停双响炮</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_601908.html">601908</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">严格修复</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_601579.html">601579</a><div class="trig-main"><span class="badge ghost">恐慌洗盘承接</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
-<div class="trig"><a class="trig-code" href="个股详情_600903.html">600903</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
+<div class="trig"><a class="trig-code" href="个股详情_600903.html">600903</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600793.html">600793</a><div class="trig-main"><span class="badge ghost">回调修复</span><span class="badge ghost">下探抬高</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge up">已触发</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600719.html">600719</a><div class="trig-main"><span class="badge ghost">底部天量启动</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge ghost">观察中</span></div>
 <div class="trig"><a class="trig-code" href="个股详情_600475.html">600475</a><div class="trig-main"><span class="badge ghost">首板缩量蓄势</span><span class="trig-when">12-18 选 → 12-21 观察</span></div><span class="badge up">已触发</span></div>
